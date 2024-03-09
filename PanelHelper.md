@@ -69,3 +69,7 @@ panel.CloseButtonWithAction("Ajouter", async () =>
 ```
 
 ## Affichage
+Une fois que votre panel est prêt, il ne vous reste plus qu'à l'afficher à votre joueur;
+```c#
+panel.Display();
+```

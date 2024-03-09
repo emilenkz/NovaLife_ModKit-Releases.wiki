@@ -12,7 +12,7 @@ public void WelcomePanel(Player player)
 ```
 
 ## Corps
-Globalement, rien ne change concernant le corp de votre panel hormis l'ajout d'une fonction permettant d'écrire du texte sur plusieurs lignes.
+Globalement, rien ne change concernant le corp de votre panel hormis l'ajout d'une propriété ${\color{NavyBlue}\normalsize{\textsf{TextLines}}}$.
 ```c#
 //utiliser panel.TextLines.Add à chaque fois que vous voulez sauter une ligne.
 panel.TextLines.Add(TextFormattingHelper.Bold("Bienvenue sur le serveur !"));
@@ -21,10 +21,15 @@ panel.TextLines.Add("Bon jeu à tous.");
 
 ## Boutons
 Divers boutons sont à votre disposition et prêt à l'emploi.
+
+${\color{Goldenrod}\normalsize{\textsf{Fermer}}}$
 ```c#
 //Fermer le panel
 panel.CloseButton();
+```
 
+${\color{Goldenrod}\normalsize{\textsf{Précédent}}}$
+```c#
 //revenir au précédent panel
 panel.PreviousButton();
 
@@ -35,7 +40,7 @@ panel.AddButton("Retour", ui =>
 });
 ```
 
-D'autres boutons/actions sont également disponible:
+${\color{Goldenrod}\normalsize{\textsf{Suivant}}}$
 ```c#
 //Passer au panel suivant
 panel.NextButton("Suivant", () =>
@@ -43,24 +48,36 @@ panel.NextButton("Suivant", () =>
     //votre code perso
     FunctionDuPanelSuivant(player);
 });
+```
 
+${\color{Goldenrod}\normalsize{\textsf{Rafraîchir}}}$
+```c#
 //Recharger le panel en cours pour l'utilisateur courant
 panel.AddButton("Refresh", ui => {
     panel.Refresh();
 });
+```
 
+${\color{Goldenrod}\normalsize{\textsf{Rafraîchir pour tous}}}$
+```c#
 //Recharger le panel en cours pour l'ensemble des utilisateurs actuellement dessus
 panel.AddButton("RefreshAll", ui => {
     panel.OnRefreshAll();
 });
+```
 
+${\color{Goldenrod}\normalsize{\textsf{Précédent (sous condition)}}}$
+```c#
 //Revenir au panel précédent SI votre code retourne TRUE
 //Très utile si vous souhaitez ajouter un élément à une liste par exemple
 panel.PreviousButtonWithAction("Ajouter", async () =>
 {
     return await MyFunction();
 });
+```
 
+${\color{Goldenrod}\normalsize{\textsf{Fermer (sous condition)}}}$
+```c#
 //Ferme le panel courant SI votre code retourne TRUE
 panel.CloseButtonWithAction("Ajouter", async () =>
 {

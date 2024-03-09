@@ -12,5 +12,5 @@ Par exemple, les points qui sont généré avec PointHelper ont une propriété 
 ```
 
 ## KeyCodeConverter
-Cette classe utilitaire fournit la fonction "TryGetKeyCode" permettant de traiter des entrées utilisateur où les touches sont représentées par des caractères spéciaux ou des chiffres.
+Cette classe utilitaire fournit la fonction ${\color{NavyBlue}\normalsize{\textsf{TryGetKeyCode}}}$ permettant de traiter des entrées utilisateur où les touches sont représentées par des caractères spéciaux ou des chiffres.
 La fonction retournera le KeyCode approprié ou la valeur booléen false dans le cas où la touche n'à pas pu être convertit.

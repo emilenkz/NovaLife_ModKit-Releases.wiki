@@ -1,6 +1,6 @@
 ## Introduction
 
-SkinHelper est une classe utilitaire introduisant une façon différente de gérer les vêtements des joueurs.
+SkinHelper est une classe utilitaire introduisant une façon différente de gérer les vêtements des joueurs.  
 Dans la base de données de ModKit, vous y trouverez une table ${\color{LimeGreen}\normalsize{\textsf{Cloth}}}$ dans laquelle nous allons stocker:
 - les vêtements achetable en jeu
 - les vêtements non-achetable (exemple: tenue de pompier)

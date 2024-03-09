@@ -35,7 +35,6 @@ Voici une explication simple de chaque énumération :
 - ${\color{ForestGreen}\normalsize{\textsf{Center}}}$ : Centre le texte horizontalement.
 
 #### Emojis
-Ces énumérations représentent différents emojis :
 
 - ${\color{Goldenrod}\normalsize{\textsf{SmilingFaceWithSmilingEyes}}}$ : Visage souriant avec des yeux souriants.
 - ${\color{Goldenrod}\normalsize{\textsf{FaceSavoringFood}}}$ : Visage appréciant la nourriture.

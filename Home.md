@@ -13,6 +13,12 @@ public class MyPlugin: ModKit.ModKit
     {
         PluginInformations = new PluginInformations(AssemblyHelper.GetName(), "1.0.0", "Aarnow");
     }
+
+    public override void OnPluginInit()
+    {
+        base.OnPluginInit();
+        Logger.LogSuccess($"{PluginInformations.SourceName} v{PluginInformations.Version}", "initialisé");
+    }
 }
 ```
 

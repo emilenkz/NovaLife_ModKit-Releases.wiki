@@ -7,5 +7,20 @@ Voici les différents types de messages
 
 ${\color{Goldenrod}\normalsize{\textsf{Erreur}}}$
 ```c#
-Logger.LogError($"{PluginInformations.SourceName} v{PluginInformations.Version}", "initialisé");
+Logger.LogError($"sourceName", "message");
+```
+
+${\color{Goldenrod}\normalsize{\textsf{Succès}}}$
+```c#
+Logger.LogSuccess($"sourceName", "message");
+```
+
+${\color{Goldenrod}\normalsize{\textsf{Avertissement}}}$
+```c#
+Logger.LogWarning($"sourceName", "message");
+```
+
+${\color{Goldenrod}\normalsize{\textsf{Détails}}}$
+```c#
+Logger.LogVerbose($"sourceName", "message");
 ```

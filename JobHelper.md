@@ -6,15 +6,16 @@ Dans la base de données de ModKit, vous y trouverez:
 - une table ${\color{LimeGreen}\normalsize{\textsf{CustomBiz}}}$ (jointure entre la société et l'activité personnalisées)
 
 ## Ajouter une activité personnalisées
-Pour ajouter votre activité personnalisée, utiliser la méthode ${\color{NavyBlue}\normalsize{\textsf{AddCustomActivity}}}$
+Pour ajouter votre activité personnalisée, utiliser la méthode ${\color{NavyBlue}\normalsize{\textsf{AddCustomActivity}}}$  
+Nous vous recommandons d'avoir une propriété de type ${\color{LimeGreen}\normalsize{\textsf{CustomActivity}}}$ et de réutiliser cette propriété dès que vous avez besoin de récupérer le nom de votre activité.
 ```c#
-public class JobTailor : ModKit.ModKit
+public class MyPlugin: ModKit.ModKit
 {
     private CustomActivity _customActivity = new CustomActivity();
 
-    public JobTailor(IGameAPI api) : base(api)
+    public MyPlugin(IGameAPI api) : base(api)
     {
-        _customActivity.Name = "Tailleur";
+        _customActivity.Name = "Nom de votre activité";
     }
 
     public override void OnPluginInit()

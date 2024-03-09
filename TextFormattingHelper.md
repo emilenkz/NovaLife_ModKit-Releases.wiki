@@ -18,7 +18,7 @@
 - NoParse(string text) : Permet d'exempter le texte de l'interprétation par d'autres fonctions de formatage.
 - Rotate(string text, int percent) : Permet de faire pivoter le texte d'un pourcentage spécifié.
 
-### ${{\color{purple}\Huge{\textsf{Enum\}}}}\$
+### Enum
 
 Ces énumérations définissent des types spécifiques de valeurs pour être utilisées dans d'autres parties du code. Voici une explication simple de chaque énumération :
 

@@ -1,22 +1,22 @@
 > Cette classe fournit des fonctions pour formater du texte avec des balises de mise en forme HTML pour Unity.
 
 ### Fonctions
-- ${\color{Goldenrod}\normalsize{\textsf{Color(string text, Colors color)}}}$ : Permet de coloriser le texte avec une couleur prédéfinie.
-- ${\color{Goldenrod}\normalsize{\textsf{Color(string text, string customColor)}}}$ : Permet de coloriser le texte avec une couleur personnalisée en format hexadécimal.
-- ${\color{Goldenrod}\normalsize{\textsf{Bold(string text)}}}$ : Permet de mettre en gras le texte.
-- ${\color{Goldenrod}\normalsize{\textsf{Italic(string text)}}}$ : Permet de mettre en italique le texte.
-- ${\color{Goldenrod}\normalsize{\textsf{Underline(string text)}}}$ : Permet de souligner le texte.
-- ${\color{Goldenrod}\normalsize{\textsf{Strikethrough(string text)}}}$ : Permet de barrer le texte.
-- ${\color{Goldenrod}\normalsize{\textsf{Size(string text, int textSize)}}}$ : Permet d'ajuster la taille du texte.
-- ${\color{Goldenrod}\normalsize{\textsf{LineHeight(string text, int lineHeight)}}}$ : Permet d'ajuster la hauteur de ligne du texte.
-- ${\color{Goldenrod}\normalsize{\textsf{Align(string text, Aligns align)}}}$ : Permet d'aligner le texte à gauche, à droite ou au centre.
-- ${\color{Goldenrod}\normalsize{\textsf{Emoji(Emojis emoji)}}}$ : Permet d'insérer un emoji dans le texte.
-- ${\color{Goldenrod}\normalsize{\textsf{Pos(string text, int percent)}}}$ : Permet d'ajuster la position horizontale du texte.
-- ${\color{Goldenrod}\normalsize{\textsf{Indent(string text, int percent)}}}$ : Permet d'ajuster l'indentation du texte.
-- ${\color{Goldenrod}\normalsize{\textsf{Mark(string text, Colors color, int percent)}}}$ : Permet de marquer le texte avec une couleur spécifiée et une opacité.
-- ${\color{Goldenrod}\normalsize{\textsf{Mark(string text, string customColor, int percent)}}}$ : Permet de marquer le texte avec une couleur personnalisée et une opacité.
-- ${\color{Goldenrod}\normalsize{\textsf{NoParse(string text)}}}$ : Permet d'exempter le texte de l'interprétation par d'autres fonctions de formatage.
-- ${\color{Goldenrod}\normalsize{\textsf{Rotate(string text, int percent)}}}$ : Permet de faire pivoter le texte d'un pourcentage spécifié.
+- ${\color{NavyBlue}\normalsize{\textsf{Color(string text, Colors color)}}}$ : Permet de coloriser le texte avec une couleur prédéfinie.
+- ${\color{NavyBlue}\normalsize{\textsf{Color(string text, string customColor)}}}$ : Permet de coloriser le texte avec une couleur personnalisée en format hexadécimal.
+- ${\color{NavyBlue}\normalsize{\textsf{Bold(string text)}}}$ : Permet de mettre en gras le texte.
+- ${\color{NavyBlue}\normalsize{\textsf{Italic(string text)}}}$ : Permet de mettre en italique le texte.
+- ${\color{NavyBlue}\normalsize{\textsf{Underline(string text)}}}$ : Permet de souligner le texte.
+- ${\color{NavyBlue}\normalsize{\textsf{Strikethrough(string text)}}}$ : Permet de barrer le texte.
+- ${\color{NavyBlue}\normalsize{\textsf{Size(string text, int textSize)}}}$ : Permet d'ajuster la taille du texte.
+- ${\color{NavyBlue}\normalsize{\textsf{LineHeight(string text, int lineHeight)}}}$ : Permet d'ajuster la hauteur de ligne du texte.
+- ${\color{NavyBlue}\normalsize{\textsf{Align(string text, Aligns align)}}}$ : Permet d'aligner le texte à gauche, à droite ou au centre.
+- ${\color{NavyBlue}\normalsize{\textsf{Emoji(Emojis emoji)}}}$ : Permet d'insérer un emoji dans le texte.
+- ${\color{NavyBlue}\normalsize{\textsf{Pos(string text, int percent)}}}$ : Permet d'ajuster la position horizontale du texte.
+- ${\color{NavyBlue}\normalsize{\textsf{Indent(string text, int percent)}}}$ : Permet d'ajuster l'indentation du texte.
+- ${\color{NavyBlue}\normalsize{\textsf{Mark(string text, Colors color, int percent)}}}$ : Permet de marquer le texte avec une couleur spécifiée et une opacité.
+- ${\color{NavyBlue}\normalsize{\textsf{Mark(string text, string customColor, int percent)}}}$ : Permet de marquer le texte avec une couleur personnalisée et une opacité.
+- ${\color{NavyBlue}\normalsize{\textsf{NoParse(string text)}}}$ : Permet d'exempter le texte de l'interprétation par d'autres fonctions de formatage.
+- ${\color{NavyBlue}\normalsize{\textsf{Rotate(string text, int percent)}}}$ : Permet de faire pivoter le texte d'un pourcentage spécifié.
 
 ### Enum
 

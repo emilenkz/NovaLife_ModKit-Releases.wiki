@@ -7,7 +7,7 @@ Avec ModKit, vous allez utiliser la méthode ${\color{NavyBlue}\normalsize{\text
 public void WelcomePanel(Player player)
 {
     //déclaration du panel
-    Panel panel = PanelHelper.Create("Bienvenue", UIPanel.PanelType.Text, player, () => Premier(player));
+    Panel panel = PanelHelper.Create("Bienvenue", UIPanel.PanelType.Text, player, () => WelcomePanel(player));
 }
 ```
 
@@ -89,4 +89,25 @@ panel.CloseButtonWithAction("Ajouter", async () =>
 Une fois que votre panel est prêt, il ne vous reste plus qu'à l'afficher à votre joueur;
 ```c#
 panel.Display();
+```
+
+## Exemple d'un panel
+Pour faciliter votre compréhension, voici à quoi pourrait ressembler un panel de A à Z:
+```c#
+public void WelcomePanel(Player player)
+{
+    //Déclaration
+    Panel panel = PanelHelper.Create("Bienvenue", UIPanel.PanelType.Text, player, () => WelcomePanel(player));
+
+    //Corps
+    panel.TextLines.Add(TextFormattingHelper.Bold("Bienvenue sur le serveur !"));
+    panel.TextLines.Add("Bon jeu.");
+
+    //Boutons
+    panel.NextButton("Reglement", () => Rules(player));
+    panel.CloseButton();
+
+    //Affichage
+    panel.Display();
+}
 ```

@@ -31,5 +31,11 @@ Vous pouvez utiliser la méthode ${\color{NavyBlue}\normalsize{\textsf{AddCustom
 Mais aussi, passer par le module externe AAMenu qui comprend déjà dans la section admin un gestionnaire des activités personnalisées.
 ```c#
 //renseigner l'ID de la société à associer à l'ID de l'activité custom
-await AddCustomBiz(bizId, customActivityId)
+await JobHelper.AddCustomBiz(bizId, customActivityId)
+```
+
+## Connaitre l'activité d'un joueur
+Dans le cas où vous auriez besoin de savoir si un joueur est dans une société personnalisées, la méthode ${\color{NavyBlue}\normalsize{\textsf{GetCustomActivityByPlayer(Player player)}}}$ retourne l'instance de l'activité OU null.
+```c#
+CustomActivity playerCustomActivity = await JobHelper.GetCustomActivityByPlayer(player);
 ```

@@ -20,18 +20,19 @@
 
 ### Enum
 
-Ces énumérations définissent des types spécifiques de valeurs pour être utilisées dans d'autres parties du code. Voici une explication simple de chaque énumération :
+> Ces énumérations définissent des types spécifiques de valeurs pour être utilisées dans d'autres parties du code.
+Voici une explication simple de chaque énumération :
 
 #### Colors
-- Success : Représente la couleur du succès, généralement utilisée pour indiquer une opération réussie.
-- Error : Représente la couleur de l'erreur, généralement utilisée pour indiquer une opération échouée.
-- Warning : Représente la couleur de l'avertissement, généralement utilisée pour indiquer une situation potentiellement dangereuse ou non souhaitée.
-- Info : Représente la couleur de l'information, généralement utilisée pour indiquer des informations importantes ou des messages informatifs.
+- ${\color{BrickRed}\normalsize{\textsf{Success }}}$: Représente la couleur du succès, généralement utilisée pour indiquer une opération réussie.
+- ${\color{BrickRed}\normalsize{\textsf{Error }}}$: Représente la couleur de l'erreur, généralement utilisée pour indiquer une opération échouée.
+- ${\color{BrickRed}\normalsize{\textsf{Warning}}}$: Représente la couleur de l'avertissement, généralement utilisée pour indiquer une situation potentiellement dangereuse ou non souhaitée.
+- ${\color{BrickRed}\normalsize{\textsf{Info}}}$: Représente la couleur de l'information, généralement utilisée pour indiquer des informations importantes ou des messages informatifs.
 
 #### Aligns
-- Left : Aligne le texte à gauche.
-- Right : Aligne le texte à droite.
-- Center : Centre le texte horizontalement.
+- ${\color{ForestGreen}\normalsize{\textsf{Left}}}$: Aligne le texte à gauche.
+- ${\color{ForestGreen}\normalsize{\textsf{Right}}}$: Aligne le texte à droite.
+- ${\color{ForestGreen}\normalsize{\textsf{Center}}}$: Centre le texte horizontalement.
 
 #### Emojis
 Ces énumérations représentent différents emojis :

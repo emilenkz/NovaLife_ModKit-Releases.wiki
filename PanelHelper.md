@@ -11,7 +11,11 @@ public void WelcomePanel(Player player)
 }
 ```
 
-
-## Ecrire sur plusieurs lignes
-
+## Corp du panel
+Globalement, rien ne change concernant le corp de votre panel hormis l'ajout d'une fonction permettant d'écrire du texte sur plusieurs lignes.
+```c#
+//utiliser panel.TextLines.Add à chaque fois que vous voulez sauter une ligne.
+panel.TextLines.Add(TextFormattingHelper.Bold("Bienvenue sur le serveur !"));
+panel.TextLines.Add("Bon jeu à tous.");
+```
 ## Boutons

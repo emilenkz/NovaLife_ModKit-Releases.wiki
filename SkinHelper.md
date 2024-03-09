@@ -7,6 +7,7 @@ Dans la base de données de ModKit, vous y trouverez une table "Cloth" dans lequ
 - les vêtements personnalisés
 
 L'autre particularité c'est que vous pouvez personnalisé et enregistrer n'importe quel tshirt ou pantalon (H/F).
+D'autres fonctionnalités sont à votre disposition pour vos plugins respectifs.
 
 ## Peupler la base de données
 
@@ -41,4 +42,8 @@ Cette fonction ne fonctionne que pour les vêtements considérés comme "virtuel
 ```c#
 SkinHelper.EquipCloth(player, clothId);
 ```
+## Afficher les vêtements selon leurs type
 
+## Acquérir un vêtement
+
+## Retirer/Vendre un vêtement

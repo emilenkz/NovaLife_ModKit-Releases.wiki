@@ -22,4 +22,16 @@ Voici les paramètres de cette fonction.
 - clothName : Le nom du vêtement.
 - price : Le prix du vêtement (optionnel, par défaut à 0).
 - usedClothDataUrl : L'URL du vêtement vers le flocage du vêtement endommagé (optionnel).
+```c#
+//admettons que l'ID du Marcel = 10
+//Nous voulons créer une variante du Marcel qui serait Noir et au prix de 10.99€
+SkinHelper.CreateCloth(10, url_image_pixel_noir, "Marcel noir", 10.99, url_image_pixel_noir_avec_tache_de_cafe);
+```
+
+## Equiper un vêtement
+Pour qu'un joueur puisse s'équiper d'un vêtement présent dans la table Cloth de notre base de données, vous pouvez utiliser la fonction EquipCloth(Player player, int clothId).
+Cette fonction ne fonctionne que pour les vêtements considérés comme "virtuel" (qui ne se stockent pas dans l'inventaire).
+```c#
+SkinHelper.EquipCloth(player, clothId);
+```
 

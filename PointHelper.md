@@ -3,13 +3,9 @@ Sur Nova Life, ce que nous appelons "les points" sont les cercles bleus avec les
 PointHelper simplifie la création, la gestion et leurs enregistrement en base de données permettant aux développeurs de se concentrer d'avantage sur l'événement à déclencher lors d'une collision.
 
 ## Getting Started
-Nous allons commencer par créer la classe chargée de représenter la structure de notre point.  
-Cette classe va agir comme un modèle.  
-
-## Fonctions
-Votre classe doit respecter l'interface "PatternData" dont elle hérite.
-Parmi les quelques propriétés vous y retrouverez les fonctions suivantes:
-- `SetProperties(int patternId)`
+Nous allons commencer par créer la classe chargée de représenter la structure de notre point.
+Cette classe va agir comme un modèle.
+Pour l'exemple à suivre, nous voulons qu'au déclenchement du point, le joueur soit notifié avec un message personnalisé.
 
 ## Classe de base pour un modèle de point
 Vous pouvez copier/coller ce code pour chaque modèle de point que vous souhaitez réaliser.

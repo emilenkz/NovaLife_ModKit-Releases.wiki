@@ -6,12 +6,19 @@ Dans la base de données de ModKit, vous y trouverez une table "Cloth" dans lequ
 - les vêtements non-achetable (exemple: tenue de pompier)
 - les vêtements personnalisés
 
-L'autre particularité c'est que vous pouvez personnalisé n'importe quel tshirt ou pantalon.
+L'autre particularité c'est que vous pouvez personnalisé et enregistrer n'importe quel tshirt ou pantalon (H/F).
 
 ## Peupler la base de données
 
 Si vous réalisez un plugin nécessitant la présence des différents vêtements natif au jeu dans votre table Cloth, vous devriez créer une commande exécutant la fonction PopulateDb (Les gérants du serveur n'auront qu'à la lancer une seule fois pour peupler la base de données)
 Si votre plugin dépend du module externe AAMenu, celui-ci s'occupe de peupler la base de données automatiquement à son lancement.
+```c#
+ new SChatCommand("/mkclothmyplugin", new string[] { "/mkcmyplugin" }, "Permet d'ajouter les vêtements de base dans la table \"Cloth\" en base de données.", "/mkcmyplugin", (player, arg) =>
+ {
+     if (player.IsAdmin) SkinHelper.PopulateDb();
+     else player.Notify("Stop!", "Vous n'avez pas l'autorisation d'exécuter cette commande.", NotificationManager.Type.Error);
+ }).Register();
+```
 
 ## Créer un vêtement personnalisés
 

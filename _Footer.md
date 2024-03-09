@@ -1,1 +1,1 @@
-footer test
+[Besoin d'aide ? Rejoignez le discord MOD](https://discord.gg/8j2suEE9Mf)

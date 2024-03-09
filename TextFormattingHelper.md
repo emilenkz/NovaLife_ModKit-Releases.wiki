@@ -1,6 +1,6 @@
 > Cette classe fournit des fonctions pour formater du texte avec des balises de mise en forme HTML pour Unity.
 
-### ${{\color{Goldenrod}\Huge{\textsf{Fonctions\}}}}\$
+### Fonctions
 - Color(string text, Colors color) : Permet de coloriser le texte avec une couleur prédéfinie.
 - Color(string text, string customColor) : Permet de coloriser le texte avec une couleur personnalisée en format hexadécimal.
 - Bold(string text) : Permet de mettre en gras le texte.
@@ -22,18 +22,18 @@
 
 Ces énumérations définissent des types spécifiques de valeurs pour être utilisées dans d'autres parties du code. Voici une explication simple de chaque énumération :
 
-#### ${{\color{orange}\Huge{\textsf{Colors\}}}}\$
+#### Colors
 - Success : Représente la couleur du succès, généralement utilisée pour indiquer une opération réussie.
 - Error : Représente la couleur de l'erreur, généralement utilisée pour indiquer une opération échouée.
 - Warning : Représente la couleur de l'avertissement, généralement utilisée pour indiquer une situation potentiellement dangereuse ou non souhaitée.
 - Info : Représente la couleur de l'information, généralement utilisée pour indiquer des informations importantes ou des messages informatifs.
 
-#### ${{\color{cyan}\Huge{\textsf{Aligns\}}}}\$
+#### Aligns
 - Left : Aligne le texte à gauche.
 - Right : Aligne le texte à droite.
 - Center : Centre le texte horizontalement.
 
-#### ${{\color{yellow}\Huge{\textsf{Emoji\}}}}\$
+#### Emojis
 Ces énumérations représentent différents emojis :
 
 - SmilingFaceWithSmilingEyes : Visage souriant avec des yeux souriants.

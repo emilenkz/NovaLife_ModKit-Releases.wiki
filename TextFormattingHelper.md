@@ -24,10 +24,10 @@
 Voici une explication simple de chaque énumération :
 
 #### Colors
-- ${\color{BrickRed}\normalsize{\textsf{Success }}}$: Représente la couleur du succès, généralement utilisée pour indiquer une opération réussie.
-- ${\color{BrickRed}\normalsize{\textsf{Error }}}$: Représente la couleur de l'erreur, généralement utilisée pour indiquer une opération échouée.
-- ${\color{BrickRed}\normalsize{\textsf{Warning}}}$: Représente la couleur de l'avertissement, généralement utilisée pour indiquer une situation potentiellement dangereuse ou non souhaitée.
-- ${\color{BrickRed}\normalsize{\textsf{Info}}}$: Représente la couleur de l'information, généralement utilisée pour indiquer des informations importantes ou des messages informatifs.
+- ${\color{BrickRed}\normalsize{\textsf{Success }}}$ : Représente la couleur du succès, généralement utilisée pour indiquer une opération réussie.
+- ${\color{BrickRed}\normalsize{\textsf{Error }}}$ : Représente la couleur de l'erreur, généralement utilisée pour indiquer une opération échouée.
+- ${\color{BrickRed}\normalsize{\textsf{Warning}}}$ : Représente la couleur de l'avertissement, généralement utilisée pour indiquer une situation potentiellement dangereuse ou non souhaitée.
+- ${\color{BrickRed}\normalsize{\textsf{Info}}}$ : Représente la couleur de l'information, généralement utilisée pour indiquer des informations importantes ou des messages informatifs.
 
 #### Aligns
 - ${\color{ForestGreen}\normalsize{\textsf{Left}}}$: Aligne le texte à gauche.
@@ -38,17 +38,17 @@ Voici une explication simple de chaque énumération :
 Ces énumérations représentent différents emojis :
 
 - ${\color{Goldenrod}\normalsize{\textsf{SmilingFaceWithSmilingEyes}}}$ : Visage souriant avec des yeux souriants.
-- ${\color{Goldenrod}\normalsize{\textsf{FaceSavoringFood}}}$: Visage appréciant la nourriture.
-- ${\color{Goldenrod}\normalsize{\textsf{SmilingFaceWithHeartEyes}}}$: Visage souriant avec des yeux en forme de cœur.
-- ${\color{Goldenrod}\normalsize{\textsf{SmilingFaceWithSunglasses}}}$: Visage souriant avec des lunettes de soleil.
-- ${\color{Goldenrod}\normalsize{\textsf{GrinningFace}}}$: Visage grimaçant.
-- ${\color{Goldenrod}\normalsize{\textsf{GrinningFaceWithSmilingEyes}}}$: Visage grimaçant avec des yeux souriants.
-- ${\color{Goldenrod}\normalsize{\textsf{FaceWithTearsOfJoy}}}$: Visage avec des larmes de joie.
-- ${\color{Goldenrod}\normalsize{\textsf{GrinningFaceWithBigEyes}}}$: Visage grimaçant avec de grands yeux.
-- ${\color{Goldenrod}\normalsize{\textsf{GrinningFaceWithSweat}}}$: Visage grimaçant avec de la sueur.
-- ${\color{Goldenrod}\normalsize{\textsf{TiredFace}}}$: Visage fatigué.
-- ${\color{Goldenrod}\normalsize{\textsf{WinkingFaceWithTongue}}}$: Visage clin d'œil avec la langue.
+- ${\color{Goldenrod}\normalsize{\textsf{FaceSavoringFood}}}$ : Visage appréciant la nourriture.
+- ${\color{Goldenrod}\normalsize{\textsf{SmilingFaceWithHeartEyes}}}$ : Visage souriant avec des yeux en forme de cœur.
+- ${\color{Goldenrod}\normalsize{\textsf{SmilingFaceWithSunglasses}}}$ : Visage souriant avec des lunettes de soleil.
+- ${\color{Goldenrod}\normalsize{\textsf{GrinningFace}}}$ : Visage grimaçant.
+- ${\color{Goldenrod}\normalsize{\textsf{GrinningFaceWithSmilingEyes}}}$ : Visage grimaçant avec des yeux souriants.
+- ${\color{Goldenrod}\normalsize{\textsf{FaceWithTearsOfJoy}}}$ : Visage avec des larmes de joie.
+- ${\color{Goldenrod}\normalsize{\textsf{GrinningFaceWithBigEyes}}}$ : Visage grimaçant avec de grands yeux.
+- ${\color{Goldenrod}\normalsize{\textsf{GrinningFaceWithSweat}}}$ : Visage grimaçant avec de la sueur.
+- ${\color{Goldenrod}\normalsize{\textsf{TiredFace}}}$ : Visage fatigué.
+- ${\color{Goldenrod}\normalsize{\textsf{WinkingFaceWithTongue}}}$ : Visage clin d'œil avec la langue.
 - ${\color{Goldenrod}\normalsize{\textsf{FaceBlowingAKiss}}}$ : Visage envoyant un baiser.
-- ${\color{Goldenrod}\normalsize{\textsf{BowedFaceWithTearsOfJoy}}}$: Visage incliné avec des larmes de joie.
-- ${\color{Goldenrod}\normalsize{\textsf{SlightlySmilingFace}}}$: Visage légèrement souriant.
-- ${\color{Goldenrod}\normalsize{\textsf{FrowningFace}}}$: Visage fronçant les sourcils.
+- ${\color{Goldenrod}\normalsize{\textsf{BowedFaceWithTearsOfJoy}}}$ : Visage incliné avec des larmes de joie.
+- ${\color{Goldenrod}\normalsize{\textsf{SlightlySmilingFace}}}$ : Visage légèrement souriant.
+- ${\color{Goldenrod}\normalsize{\textsf{FrowningFace}}}$ : Visage fronçant les sourcils.

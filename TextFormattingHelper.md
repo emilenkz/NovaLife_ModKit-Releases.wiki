@@ -30,9 +30,9 @@ Voici une explication simple de chaque énumération :
 - ${\color{BrickRed}\normalsize{\textsf{Info}}}$ : Représente la couleur de l'information, généralement utilisée pour indiquer des informations importantes ou des messages informatifs.
 
 #### Aligns
-- ${\color{ForestGreen}\normalsize{\textsf{Left}}}$: Aligne le texte à gauche.
-- ${\color{ForestGreen}\normalsize{\textsf{Right}}}$: Aligne le texte à droite.
-- ${\color{ForestGreen}\normalsize{\textsf{Center}}}$: Centre le texte horizontalement.
+- ${\color{ForestGreen}\normalsize{\textsf{Left}}}$ : Aligne le texte à gauche.
+- ${\color{ForestGreen}\normalsize{\textsf{Right}}}$ : Aligne le texte à droite.
+- ${\color{ForestGreen}\normalsize{\textsf{Center}}}$ : Centre le texte horizontalement.
 
 #### Emojis
 Ces énumérations représentent différents emojis :

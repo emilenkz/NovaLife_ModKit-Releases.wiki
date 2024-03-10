@@ -67,7 +67,7 @@ namespace MyPlugin
         /// <param name="player">The player initiating the creation of the new model.</param>
         public void SetPatternData(Player player)
         {
-            //Il s'agit du point de départ lorsque vous voulez définir un nouveau modèle de votre point
+            //Il s'agit du point de départ lorsque vous voulez définir un nouveau modèle avec AAMenu
         }
 
         /// <summary>
@@ -77,8 +77,10 @@ namespace MyPlugin
         /// <param name="configuring">A flag indicating if the user is configuring.</param>
         public async Task GetPatternDatas(Player player, bool configuring)
         {
+            //ne pas modifier cette fonction
+            //Il s'agit du point de départ permettant à AAMenu de récupérer vos modèles afin de sélectionner l'un d'entre eux
             var patterns = await QueryAll();
-            //Add your panel
+            SelectPattern(player, patterns, configuring);
         }
 
         /// <summary>

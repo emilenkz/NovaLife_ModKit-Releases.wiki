@@ -3,9 +3,10 @@ Sur Nova Life, ce que nous appelons "les points" sont les cercles bleus avec les
 PointHelper simplifie la création, la gestion et l'enregistrement de point dynamique en base de données.  
 
 Avant de poursuivre, il est important de comprendre la logique sur laquelle je me suis basé pour concevoir PointHelper.  
-Nous avons des types de points (votre classe), des modèles (vos instances) puis les points eux-mêmes (les instances de NPoints).   
+Nous avons des types de points (votre classe), des modèles (vos instances) puis les points eux-mêmes (les instances de ${\color{LimeGreen}\normalsize{\textsf{NPoints}}}$).   
 
-Si nous voulons créer un point qui permet d'ouvrir un panel affichant un texte (nommons cette classe TextPoint pour l'exemple) nous pourrons avoir des points exécutant le même code mais avec des valeurs différentes, ce seront les modèles de TextPoint.  
+Si nous voulons créer un point qui permet d'ouvrir un panel affichant un texte (nommons cette classe ${\color{LimeGreen}\normalsize{\textsf{TextPoint}}}$ pour l'exemple)  
+Nous pourrons avoir des points exécutant le même code mais avec des valeurs différentes, ce seront les modèles de ${\color{LimeGreen}\normalsize{\textsf{TextPoint}}}$.  
 
 ## Getting Started
 Nous allons commencer par créer la classe chargée de représenter la structure de notre point.  

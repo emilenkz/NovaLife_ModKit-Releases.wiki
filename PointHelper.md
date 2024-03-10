@@ -8,12 +8,8 @@ Nous avons des types de points (votre classe), des modèles (vos instances) puis
 Si nous voulons créer un point qui permet d'ouvrir un panel affichant un texte (nommons cette classe ${\color{LimeGreen}\normalsize{\textsf{TextPoint}}}$ pour l'exemple)  
 Nous pourrons avoir des points exécutant le même code mais avec des valeurs différentes, ce seront les modèles de ${\color{LimeGreen}\normalsize{\textsf{TextPoint}}}$.  
 
-## Getting Started
-Nous allons commencer par créer la classe chargée de représenter la structure de notre point.  
-Cette classe va agir comme un modèle.
-
-## Classe de base pour un modèle de point
-Vous pouvez copier/coller ce code pour chaque modèle de point que vous souhaitez réaliser.  
+## Classe de base
+Vous pouvez copier/coller ce code pour chaque type de point que vous souhaitez réaliser.  
 Le code peut sembler massif mais ne prenez pas peur, il est relativement simple et assure une bonne structure.
 
 ```c#

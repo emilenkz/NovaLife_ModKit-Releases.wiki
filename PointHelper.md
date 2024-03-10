@@ -1,12 +1,48 @@
 ## Introduction
 Sur Nova Life, ce que nous appelons "les points" sont les cercles bleus avec lesquels les joueurs peuvent interagir dès que leur personnage entre en collision avec ceux-ci.  
-PointHelper simplifie la création, la gestion et l'enregistrement de point dynamique en base de données.  
+PointHelper simplifie la création, la gestion et l'enregistrement de point dynamique en base de données en passant par le module externe AAMenu.  
 
-Avant de poursuivre, il est important de comprendre la logique sur laquelle je me suis basé pour concevoir PointHelper.  
-Nous avons des types de points (votre classe), des modèles (vos instances) puis les points eux-mêmes (les instances de ${\color{LimeGreen}\normalsize{\textsf{NPoints}}}$).   
+## PatternData
+Pour commencer, il est crucial de comprendre la logique sur laquelle je me suis appuyé pour concevoir PointHelper.  
+Nous avons des type de points (votre classe), des modèles (vos instances), puis les points eux-mêmes.  
+Chacune de vos classes doit hériter de l'interface ${\color{LimeGreen}\normalsize{\textsf{PatternData}}}$.  
+Cette interface garantit à ModKit que votre classe respecte une certaine structure:
 
-Si nous voulons créer un point qui permet d'ouvrir un panel affichant un texte (nommons cette classe ${\color{LimeGreen}\normalsize{\textsf{TextPoint}}}$ pour l'exemple)  
-Nous pourrons avoir des points exécutant le même code mais avec des valeurs différentes, ce seront les modèles de ${\color{LimeGreen}\normalsize{\textsf{TextPoint}}}$.  
+```c#
+public interface PatternData
+{
+    //Identifiant unique de l'instance de votre modèle
+    int Id { get; set; }
+
+    //Nom du type de point
+    string TypeName{ get; set; }
+
+    //Nom du modèle
+    string PatternName{ get; set; }
+
+    //Référence à ModKit pour profiter de ses fonctionnalités depuis votre classe
+    ModKit Context { get; set; }
+
+    //Action à effectuer lorsqu'un joueur interagit avec le point
+    void OnPlayerTrigger(Player player);
+
+    //Applique les valeurs récupérés en base de données lors de la génération du point
+    Task SetProperties(int id);
+
+    //Récupère les NPoints du type en cours.
+    //Cette fonction doit ensuite rediriger vers la fonction "SelectNPoint" listant les NPoints
+    Task GetNPoints(Player player);
+
+    //Création d'un nouveau modèle depuis AAMenu
+    void SetPatternData(Player player);
+
+    //Sélection d'un modèle depuis AAMenu avant de rediriger vers  SelectPattern
+    Task GetPatternData(Player player, bool forEdit);
+
+    //Panel permettant au joueur de créer ou générer un point depuis un modèle existant
+    void CreateOrGenerate(Player player);
+}
+```
 
 ## Classe de base
 Vous pouvez copier/coller ce code pour chaque type de point que vous souhaitez réaliser.  

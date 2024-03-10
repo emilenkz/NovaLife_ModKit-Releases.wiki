@@ -1,14 +1,20 @@
 ## Introduction
 Sur Nova Life, ce que nous appelons "les points" sont les cercles bleus avec lesquels les joueurs peuvent interagir dès que leur personnage entre en collision avec ceux-ci.  
-PointHelper simplifie la création, la gestion et leurs enregistrement en base de données permettant aux développeurs de se concentrer d'avantage sur l'événement à déclencher lors d'une collision.
+PointHelper simplifie la création, la gestion et l'enregistrement de point dynamique en base de données.  
+
+Avant de poursuivre, il est important de comprendre la logique sur laquelle je me suis basé pour concevoir PointHelper.  
+Nous avons des types de points (votre classe), des modèles (vos instances) puis les points eux-mêmes (les instances de NPoints).   
+
+Si nous voulons créer un point qui permet d'ouvrir un panel affichant un texte (nommons cette classe TextPoint pour l'exemple) nous pourrons avoir des points exécutant le même code mais avec des valeurs différentes, ce seront les modèles de TextPoint.  
 
 ## Getting Started
 Nous allons commencer par créer la classe chargée de représenter la structure de notre point.  
-Cette classe va agir comme un modèle.  
-Pour l'exemple à suivre, nous voulons qu'au déclenchement du point, le joueur soit notifié avec un message personnalisé.
+Cette classe va agir comme un modèle.
 
 ## Classe de base pour un modèle de point
-Vous pouvez copier/coller ce code pour chaque modèle de point que vous souhaitez réaliser.
+Vous pouvez copier/coller ce code pour chaque modèle de point que vous souhaitez réaliser.  
+Le code peut sembler massif mais ne prenez pas peur, il est relativement simple et assure une bonne structure.
+
 ```c#
 using Life.Network;
 using Life.UI;
@@ -55,6 +61,7 @@ namespace MyPlugin
         /// <param name="player">The player interacting with the point.</param>
         public void OnPlayerTrigger(Player player)
         {
+            //Votre code lorsque le joueur entre en collision avec votre point.
         }
 
         /// <summary>
@@ -63,7 +70,7 @@ namespace MyPlugin
         /// <param name="player">The player initiating the creation of the new model.</param>
         public void SetPatternData(Player player)
         {
-            //Add your panel
+            //Il s'agit du point de départ lorsque vous voulez définir un nouveau modèle de votre point
         }
 
         /// <summary>

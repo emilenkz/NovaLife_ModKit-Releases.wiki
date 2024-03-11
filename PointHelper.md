@@ -98,6 +98,7 @@ public class MyPointPattern : ModKit.ORM.ModEntity<MyPointPattern>, PatternData
     public void SetPatternData(Player player)
     {
         //Set the function to be called when a player clicks on the “create new model” button
+        SetName(player);
     }
 
     /// <summary>

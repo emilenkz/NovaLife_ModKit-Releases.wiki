@@ -1,6 +1,6 @@
 ## Introduction
 Sur Nova Life, ce que nous appelons "les points" sont les cercles bleus avec lesquels les joueurs peuvent interagir dès que leur personnage entre en collision avec ceux-ci.  
-PointHelper simplifie la création, la gestion et l'enregistrement de point dynamique en base de données en passant par le module externe AAMenu.  
+PointHelper simplifie la création, la gestion et l'enregistrement de point dynamique en base de données en passant par le module externe ${\color{Magenta}\normalsize{\textsf{AAMenu}}}$.  
 
 ## PatternData
 Pour commencer, il est crucial de comprendre la logique sur laquelle je me suis appuyé pour concevoir PointHelper.  

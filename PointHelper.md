@@ -427,3 +427,5 @@ Dans le code partagé précédemment, les fonctions en dehors des regions doiven
 - ${\color{NavyBlue}\normalsize{\textsf{SetPatternData(Player player)}}}$ : Déclenche la fonction pour commencer à créer un nouveau modèle.
 - ${\color{NavyBlue}\normalsize{\textsf{EditPattern(Player player, int patternId)}}}$ : L'utilisateur peut sélectionner l'une des propriétés pour effectuer des modifications à des fins d'édition.
 - ${\color{NavyBlue}\normalsize{\textsf{SetName(Player player, bool isEditing = false)}}}$ : Permet au joueur de définir le nom du modèle, soit lors de la création, soit lors de la modification selon la valeur du flag (isEditing) en paramètre.
+
+Vous devrez très probablement créer d'autres fonctions similaire à ${\color{NavyBlue}\normalsize{\textsf{SetName}}$ pour compléter la configuration de vos modèles au travers du module externe ${\color{Magenta}\normalsize{\textsf{AAMenu}}}$.

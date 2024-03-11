@@ -5,7 +5,7 @@ PointHelper simplifie la création, la gestion et l'enregistrement de point dyna
 ## PatternData
 Pour commencer, il est crucial de comprendre la logique sur laquelle je me suis appuyé pour concevoir PointHelper.  
 Nous avons des type de points (votre classe), des modèles (vos instances), puis les points eux-mêmes.  
-Chacune de vos classes doit hériter de l'interface ${\color{Magenta}\normalsize{\textsf{PatternData}}}$.  
+Chacune de vos classes doit hériter de l'interface ${\color{LimeGreen}\normalsize{\textsf{PatternData}}}$.  
 Cette interface garantit à ModKit que votre classe respecte une certaine structure:
 
 ```c#
@@ -46,9 +46,9 @@ public interface PatternData
 
 ## Classe de base
 Ne prenez pas peur, le code peut sembler massif mais il est relativement simple et assure une bonne structure.
-La majorité permet d'indiquer à ModKit et plus précisément au module externe ${\color{LimeGreen}\normalsize{\textsf{AAMenu}}}$ comme interagir avec vos modèles et vos points.  
+La majorité permet d'indiquer à ModKit et plus précisément au module externe ${\color{Magenta}\normalsize{\textsf{AAMenu}}}$ comme interagir avec vos modèles et vos points.  
 Les fonctions englobés dans la ${\color{Goldenrod}\normalsize{\textsf{region DO NOT EDIT}}}$ sont prête et n'ont pas besoin d'être modifié.  
-Les fonctions englobés dans la ${\color{Goldenrod}\normalsize{\textsf{region REPLACE YOUR CLASS/TYPE AS PARAMETER}}}$ nécessite le remplacement du paramètre de type MyPointPattern par votre Type.
+Les fonctions englobés dans la ${\color{Goldenrod}\normalsize{\textsf{region REPLACE YOUR CLASS/TYPE AS PARAMETER}}}$ nécessite le remplacement du paramètre de type ${\color{LimeGreen}\normalsize{\textsf{PatternData}}}$ par votre Type.
 Vous pouvez copier/coller ce code pour chaque type de point que vous souhaitez réaliser.  
 
 ```c#

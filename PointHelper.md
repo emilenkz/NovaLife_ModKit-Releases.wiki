@@ -47,8 +47,8 @@ public interface PatternData
 ## Classe de base
 Ne prenez pas peur, le code peut sembler massif mais il est relativement simple et assure une bonne structure.
 La majorité permet d'indiquer à ModKit et plus précisément au module externe AAMenu comme interagir avec vos modèles et vos points.  
-Les fonctions englobés dans la #region DO NOT EDIT sont prête et n'ont pas besoin d'être modifié.  
-Les fonctions englobés dans la #region REPLACE YOUR CLASS/TYPE AS PARAMETER nécéssite le remplacement du paramètre de type MyPointPattern par votre Type.
+Les fonctions englobés dans la ${\color{Goldenrod}\normalsize{\textsf{region DO NOT EDIT}}}$ sont prête et n'ont pas besoin d'être modifié.  
+Les fonctions englobés dans la ${\color{Goldenrod}\normalsize{\textsf{region REPLACE YOUR CLASS/TYPE AS PARAMETER}}}$ nécessite le remplacement du paramètre de type MyPointPattern par votre Type.
 Vous pouvez copier/coller ce code pour chaque type de point que vous souhaitez réaliser.  
 
 ```c#
@@ -419,3 +419,11 @@ public class MyPointPattern : ModKit.ORM.ModEntity<MyPointPattern>, PatternData
     #endregion
 }
 ```
+
+## Fonctions à compléter ou créer
+Dans le code partagé précédemment, les fonctions en dehors des regions doivent être complétés.
+- ${\color{NavyBlue}\normalsize{\textsf{SetProperties(int patternId)}}}$ : Applique les propriétés récupérées en base de données lors de la génération d'un point dans le jeu.  
+- ${\color{NavyBlue}\normalsize{\textsf{OnPlayerTrigger(Player player)}}}$ : Applique les propriétés récupérées en base de données lors de la génération d'un point dans le jeu.
+- ${\color{NavyBlue}\normalsize{\textsf{SetPatternData(Player player)}}}$ : Applique les propriétés récupérées en base de données lors de la génération d'un point dans le jeu.
+- ${\color{NavyBlue}\normalsize{\textsf{EditPattern(Player player, int patternId)}}}$ : L'utilisateur peut sélectionner l'une des propriétés pour effectuer des modifications à des fins d'édition.
+- ${\color{NavyBlue}\normalsize{\textsf{SetName(Player player, bool isEditing = false)}}}$ : Permet au joueur de définir le nom du modèle, soit lors de la création, soit lors de la modification selon la valeur du flag (isEditing) en paramètre.

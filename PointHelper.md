@@ -58,7 +58,6 @@ using ModKit.Helper.PointHelper;
 using mk = ModKit.Helper.TextFormattingHelper;
 using System.Collections.Generic;
 
-
 namespace MyPlugin
 {
     public class MyPointPattern : ModKit.ORM.ModEntity<MyPointPattern>, PatternData

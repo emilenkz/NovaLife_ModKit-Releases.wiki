@@ -423,7 +423,7 @@ public class MyPointPattern : ModKit.ORM.ModEntity<MyPointPattern>, PatternData
 ## Fonctions à compléter ou créer
 Dans le code partagé précédemment, les fonctions en dehors des regions doivent être complétés.
 - ${\color{NavyBlue}\normalsize{\textsf{SetProperties(int patternId)}}}$ : Applique les propriétés récupérées en base de données lors de la génération d'un point dans le jeu.  
-- ${\color{NavyBlue}\normalsize{\textsf{OnPlayerTrigger(Player player)}}}$ : Applique les propriétés récupérées en base de données lors de la génération d'un point dans le jeu.
-- ${\color{NavyBlue}\normalsize{\textsf{SetPatternData(Player player)}}}$ : Applique les propriétés récupérées en base de données lors de la génération d'un point dans le jeu.
+- ${\color{NavyBlue}\normalsize{\textsf{OnPlayerTrigger(Player player)}}}$ : Contient l'action à effectuer lorsqu'un joueur interagit avec le point.
+- ${\color{NavyBlue}\normalsize{\textsf{SetPatternData(Player player)}}}$ : Déclenche la fonction pour commencer à créer un nouveau modèle.
 - ${\color{NavyBlue}\normalsize{\textsf{EditPattern(Player player, int patternId)}}}$ : L'utilisateur peut sélectionner l'une des propriétés pour effectuer des modifications à des fins d'édition.
 - ${\color{NavyBlue}\normalsize{\textsf{SetName(Player player, bool isEditing = false)}}}$ : Permet au joueur de définir le nom du modèle, soit lors de la création, soit lors de la modification selon la valeur du flag (isEditing) en paramètre.

@@ -7,7 +7,6 @@ Il s'adresse aux développeurs et permet de gagner en productivité, flexibilit�
 ## Installation
 liens  
 
-
 ## Getting Started
 Si ModKit s'installe comme n'importe quel plugin, il ne s'utilise pas de la même manière.  
 En travaillant avec ModKit, vos plugins devront directement hériter de celui-ci !  

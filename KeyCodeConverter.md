@@ -1,0 +1,3 @@
+## KeyCodeConverter
+Cette classe utilitaire fournit la fonction ${\color{NavyBlue}\normalsize{\textsf{TryGetKeyCode}}}$ permettant de traiter des entrées utilisateur où les touches sont représentées par des caractères spéciaux ou des chiffres.  
+La fonction retournera une valeur de type ${\color{NavyBlue}\normalsize{\textsf{KeyCode}}}$ approprié ou une valeur booléenne ${\color{Redbrick}\normalsize{\textsf{false}}}$ dans le cas où la touche n'à pas pu être convertit.

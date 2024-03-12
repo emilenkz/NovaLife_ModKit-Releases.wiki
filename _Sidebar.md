@@ -1,5 +1,6 @@
 ## ModKit
 - [README](https://github.com/Aarnow/NovaLife_ModKit/wiki)
+- [AAMenu](https://github.com/Aarnow/NovaLife_ModKit/wiki/AAMenu)
 
 ## Helpers
 - [ORM](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM)
@@ -11,3 +12,4 @@
 
 ## Utilitaires
 - [Utils](https://github.com/Aarnow/NovaLife_ModKit/wiki/Utils)
+- [Logger](https://github.com/Aarnow/NovaLife_ModKit/wiki/Logger)

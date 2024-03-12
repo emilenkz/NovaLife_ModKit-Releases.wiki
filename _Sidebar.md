@@ -11,5 +11,6 @@
 - [TextFormattingHelper](https://github.com/Aarnow/NovaLife_ModKit/wiki/TextFormattingHelper)
 
 ## Utilitaires
-- [Utils](https://github.com/Aarnow/NovaLife_ModKit/wiki/Utils)
 - [Logger](https://github.com/Aarnow/NovaLife_ModKit/wiki/Logger)
+- [Vector3Converter](https://github.com/Aarnow/NovaLife_ModKit/wiki/Vector3Converter)
+- [KeyCodeConverter](https://github.com/Aarnow/NovaLife_ModKit/wiki/KeyCodeConverter)

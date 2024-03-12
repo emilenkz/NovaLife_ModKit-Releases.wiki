@@ -24,7 +24,7 @@ public class MyPlugin : ModKit.ModKit
 }
 ```
 
-## Ajouter des compétences métier
+## Ajouter une compétence métier
 Ajoute une nouvelle TabLine pour les entreprises dont les activités sont autorisées.  ${\color{NavyBlue}\normalsize{\textsf{AddBizTabLine(PluginInformations pluginInformations, List<Activity.Type> activitiesAllowed, CustomActivity customActivity, string name, Action<UIPanel> action)}}}$  
 - ${\color{Goldenrod}\normalsize{\textsf{pluginInformations}}}$ : Informations sur le plugin
 - ${\color{Goldenrod}\normalsize{\textsf{activitiesAllowed}}}$ : Liste des activités autorisées
@@ -49,7 +49,7 @@ public void InsertMenu()
 }
 ```
 
-## Ajouter d'une interaction
+## Ajouter une interaction
 Ajoute une nouvelle TabLine pour intéragir avec les joueurs ou l'environnement.  
 ${\color{NavyBlue}\normalsize{\textsf{AddInteractionTabLine(PluginInformations, string, action)}}}$  
 - ${\color{Goldenrod}\normalsize{\textsf{pluginInformations}}}$ : Informations sur le plugin

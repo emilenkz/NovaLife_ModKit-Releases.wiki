@@ -68,18 +68,6 @@ public void InsertMenu()
 ```
 
 ## Ajouter une action pour les admins
-```c#
-public void InsertMenu()
-{
-    _menu.AddAdminTabLine(PluginInformations, 5, "Nom de l'action", (ui) =>
-    {
-        Player player = PanelHelper.ReturnPlayerFromPanel(ui);
-        //votre code
-    });
-}
-```
-
-## Ajouter une action pour les admins
 Ajoute une nouvelle TabLine pour les admins selon leurs niveau.
 ${\color{NavyBlue}\normalsize{\textsf{AddAdminTabLine(PluginInformations, int, string, Action<UIPanel>)}}}$  
 - ${\color{Goldenrod}\normalsize{\textsf{pluginInformations}}}$ : Informations sur le plugin

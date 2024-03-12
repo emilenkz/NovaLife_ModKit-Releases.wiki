@@ -45,10 +45,10 @@ public interface PatternData
 ```
 
 ## Classe de base
-Ne prenez pas peur, le code peut sembler massif mais il est relativement simple et assure une bonne structure.
-La majorité permet d'indiquer à ModKit et plus précisément au module externe ${\color{Magenta}\normalsize{\textsf{AAMenu}}}$ comme interagir avec vos modèles et vos points.  
+Ne prenez pas peur, le code peut sembler massif mais il est relativement simple et assure une bonne structure.  
+La majorité permet d'indiquer à ModKit et plus précisément au module externe ${\color{Magenta}\normalsize{\textsf{AAMenu}}}$ comme interagir avec vos modèles et vos points.   
 Les fonctions englobés dans la ${\color{Goldenrod}\normalsize{\textsf{region DO NOT EDIT}}}$ sont prête et n'ont pas besoin d'être modifié.  
-Les fonctions englobés dans la ${\color{Goldenrod}\normalsize{\textsf{region REPLACE YOUR CLASS/TYPE AS PARAMETER}}}$ nécessite le remplacement du paramètre de type ${\color{LimeGreen}\normalsize{\textsf{PatternData}}}$ par votre Type.
+Les fonctions englobés dans la ${\color{Goldenrod}\normalsize{\textsf{region REPLACE YOUR CLASS/TYPE AS PARAMETER}}}$ nécessite le remplacement du paramètre de type ${\color{LimeGreen}\normalsize{\textsf{PatternData}}}$ par votre Type.  
 Vous pouvez copier/coller ce code pour chaque type de point que vous souhaitez réaliser.  
 
 ```c#
@@ -432,7 +432,7 @@ Dans le code partagé précédemment, les fonctions en dehors des regions doiven
 Vous devrez très probablement créer d'autres fonctions similaire à ${\color{NavyBlue}\normalsize{\textsf{SetName}}}$ pour compléter la configuration de vos modèles au travers du module externe ${\color{Magenta}\normalsize{\textsf{AAMenu}}}$.  
 
 ## Enregistrer votre type de point en base de données
-Utilisons l'ORM de ModKit en appelant la méthode RegisterTable<T> pour créer votre table stockant les modèles de votre point.  
+Utilisons l'ORM de ModKit en appelant la méthode ${\color{NavyBlue}\normalsize{\textsf{RegisterTable<T>}}}$ afin de créer la table qui va stocker les modèles de votre point.  
 ```c#
 public override void OnPluginInit()
 {
@@ -441,4 +441,12 @@ public override void OnPluginInit()
 }
 ```
 
-## Intégrer votre modèle de point à AAMenu
+## Intégrer votre type de point à AAMenu
+Avec la fonction ${\color{NavyBlue}\normalsize{\textsf{AddBuilder}}}$, votre type de point sera accessible depuis le menu administration.  
+Les admins de votre serveurs pourront facilement créer/modifier/supprimer les modèles et les points associés à votre type de point.  
+```cs
+public override void OnPluginInit()
+{
+    AAMenu.AAMenu.menu.AddBuilder(PluginInformations, "TextPoint", new TextPoint(false), this);
+}
+```

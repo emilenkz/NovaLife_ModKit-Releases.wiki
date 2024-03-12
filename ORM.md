@@ -24,12 +24,6 @@ this.Orm.RegisterTable<TestClassOrm>();
 this.Orm.RegisterTable<ChildTestClassOrm>();
 ```
 La méthode `RegisterTable<VotreClasse>();` permet elle de créer la représentation de votre classe auprès de la base de données.
-Si vous souhaitez utiliser votre propre fichier Sqlite, vous devrez l'initialiser:
-```c#
-this.Orm.InitDb("./testSqlite/test.sqlite");
-```
-
-Ici la méthode InitDb permet de créer le fichier de la base de données. TestSqlite étant un dossier auto-créer, il est conseillé d'y mettre le nom de son plugin.
 
 ## Manipuler la donnée
 

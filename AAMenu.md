@@ -22,7 +22,12 @@ public class MyPlugin : ModKit.ModKit
 ```
 
 ## Ajouter des compétences métier
-AddBizTabLine(PluginInformations pluginInformations, List<Activity.Type> activitiesAllowed, CustomActivity customActivity, string name, Action<UIPanel> action)
+Ajoute une nouvelle ligne d'onglet pour les entreprises dont les activités sont autorisées: ${\color{NavyBlue}\normalsize{\textsf{AddBizTabLine(PluginInformations pluginInformations, List<Activity.Type> activitiesAllowed, CustomActivity customActivity, string name, Action<UIPanel> action)}}}$  
+- ${\color{Goldenrod}\normalsize{\textsf{pluginInformations}}}$ : Informations sur le plugin
+- ${\color{Goldenrod}\normalsize{\textsf{activitiesAllowed}}}$ : Liste des activités autorisées
+- ${\color{Goldenrod}\normalsize{\textsf{name}}}$ : Nom de la ligne de l'onglet
+- ${\color{Goldenrod}\normalsize{\textsf{action}}}$ : Action à exécuter lorsque la ligne de l'onglet est sélectionné
+
 ```c#
 public void InsertMenu()
 {

@@ -440,3 +440,5 @@ public override void OnPluginInit()
     Orm.RegisterTable<MyPointsPattern>();
 }
 ```
+
+## Intégrer votre modèle de point à AAMenu

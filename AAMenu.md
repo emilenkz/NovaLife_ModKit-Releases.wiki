@@ -1,4 +1,7 @@
 ## Getting Started
+Commencer par importer ${\color{LimeGreen}\normalsize{\textsf{AAMenu.Menu}}}$, vous en aurez besoin pour ajouter vos TabLines.  
+Ensuite, je vous recommande de créer une fonction dans laquelle vous y référencer toute vos insertions dans le menu de manière à ne pas surcharger votre fonction ${\color{NavyBlue}\normalsize{\textsf{OnPluginInit()}}}$;
+
 ```c#
 using _menu = AAMenu.Menu;
 
@@ -22,10 +25,10 @@ public class MyPlugin : ModKit.ModKit
 ```
 
 ## Ajouter des compétences métier
-Ajoute une nouvelle ligne d'onglet pour les entreprises dont les activités sont autorisées: ${\color{NavyBlue}\normalsize{\textsf{AddBizTabLine(PluginInformations pluginInformations, List<Activity.Type> activitiesAllowed, CustomActivity customActivity, string name, Action<UIPanel> action)}}}$  
+Ajoute une nouvelle TabLine pour les entreprises dont les activités sont autorisées.  ${\color{NavyBlue}\normalsize{\textsf{AddBizTabLine(PluginInformations pluginInformations, List<Activity.Type> activitiesAllowed, CustomActivity customActivity, string name, Action<UIPanel> action)}}}$  
 - ${\color{Goldenrod}\normalsize{\textsf{pluginInformations}}}$ : Informations sur le plugin
 - ${\color{Goldenrod}\normalsize{\textsf{activitiesAllowed}}}$ : Liste des activités autorisées
-- ${\color{Goldenrod}\normalsize{\textsf{name}}}$ : Nom de la ligne de l'onglet
+- ${\color{Goldenrod}\normalsize{\textsf{name}}}$ : Nom de l'action
 - ${\color{Goldenrod}\normalsize{\textsf{action}}}$ : Action à exécuter lorsque la ligne de l'onglet est sélectionné
 
 ```c#
@@ -47,7 +50,12 @@ public void InsertMenu()
 ```
 
 ## Ajouter d'une interaction
-AddInteractionTabLine(PluginInformations pluginInformations, string name, Action<UIPanel> action)
+Ajoute une nouvelle TabLine pour intéragir avec les joueurs ou l'environnement.  
+${\color{NavyBlue}\normalsize{\textsf{AddInteractionTabLine(PluginInformations, string, action)}}}$  
+- ${\color{Goldenrod}\normalsize{\textsf{pluginInformations}}}$ : Informations sur le plugin
+- ${\color{Goldenrod}\normalsize{\textsf{name}}}$ : Nom de l'action
+- ${\color{Goldenrod}\normalsize{\textsf{action}}}$ : Action à exécuter lorsque la ligne de l'onglet est sélectionné
+
 ```c#
 public void InsertMenu()
 {
@@ -72,7 +80,12 @@ public void InsertMenu()
 ```
 
 ## Ajouter une action pour les admins
-AddAdminTabLine(PluginInformations pluginInformations, int minAdminLevel, string name, Action<UIPanel> action)
+Ajoute une nouvelle TabLine pour les admins selon leurs niveau.
+${\color{NavyBlue}\normalsize{\textsf{AddAdminTabLine(PluginInformations, int, string, Action<UIPanel>)}}}$  
+- ${\color{Goldenrod}\normalsize{\textsf{pluginInformations}}}$ : Informations sur le plugin
+- ${\color{Goldenrod}\normalsize{\textsf{minAdminLevel}}}$ : Niveau d'administrateur minimum requis
+- ${\color{Goldenrod}\normalsize{\textsf{name}}}$ : Nom de l'action
+- ${\color{Goldenrod}\normalsize{\textsf{action}}}$ : Action à exécuter lorsque la ligne de l'onglet est sélectionné
 ```c#
 public void InsertMenu()
 {

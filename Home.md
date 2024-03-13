@@ -5,7 +5,7 @@ Il s'adresse aux développeurs et permet de gagner en productivité, flexibilit�
 - Les serveurs souhaitant installer des plugins développés sous ModKit devront également formuler une demande via un ticket pour obtenir une licence d'exploitation.
 
 ## Installation
-[Retrouvez ModKit.dll et ainsi que le module externe AAMenu.dll](https://github.com/Aarnow/NovaLife_ModKit/releases/latest)
+[Retrouvez ModKit.dll ainsi que le module externe AAMenu.dll](https://github.com/Aarnow/NovaLife_ModKit/releases/latest)
 
 ## Getting Started
 Si ModKit s'installe comme n'importe quel plugin, il ne s'utilise pas de la même manière.  

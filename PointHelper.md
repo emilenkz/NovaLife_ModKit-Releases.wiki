@@ -48,7 +48,7 @@ public interface PatternData
 Ne prenez pas peur, le code peut sembler massif mais il est relativement simple et assure une bonne structure.  
 La majorité permet d'indiquer à ModKit et plus précisément au module externe ${\color{Magenta}\normalsize{\textsf{AAMenu}}}$ comme interagir avec vos modèles et vos points.   
 Les fonctions englobés dans la ${\color{Goldenrod}\normalsize{\textsf{region DO NOT EDIT}}}$ sont prête et n'ont pas besoin d'être modifié.  
-Les fonctions englobés dans la ${\color{Goldenrod}\normalsize{\textsf{region REPLACE YOUR CLASS/TYPE AS PARAMETER}}}$ nécessite le remplacement du paramètre de type ${\color{LimeGreen}\normalsize{\textsf{PatternData}}}$ par votre Type.  
+Les fonctions englobés dans la ${\color{Goldenrod}\normalsize{\textsf{region REPLACE YOUR CLASS/TYPE AS PARAMETER}}}$ nécessite le remplacement du paramètre de type ${\color{LimeGreen}\normalsize{\textsf{MyPointPattern}}}$ par votre Type.  
 Vous pouvez copier/coller ce code pour chaque type de point que vous souhaitez réaliser.  
 
 ```c#

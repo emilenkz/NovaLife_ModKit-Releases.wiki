@@ -5,19 +5,19 @@
   - [Installation](https://github.com/Aarnow/NovaLife_ModKit/wiki#installation)
   - [Getting Started](https://github.com/Aarnow/NovaLife_ModKit/wiki#getting-started)
 
-### AAMenu
+### 📋 AAMenu
   - [Getting Started](https://github.com/Aarnow/NovaLife_ModKit/wiki/AAMenu#getting-started)
   - [Ajouter une compétence métier](https://github.com/Aarnow/NovaLife_ModKit/wiki/AAMenu#ajouter-une-comp%C3%A9tence-m%C3%A9tier)
   - [Ajouter une interaction](https://github.com/Aarnow/NovaLife_ModKit/wiki/AAMenu#ajouter-une-interaction)
   - [Ajouter une action admin](https://github.com/Aarnow/NovaLife_ModKit/wiki/AAMenu#ajouter-une-action-pour-les-admins)
 
-### ORM
+### 📊 ORM
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM#introduction)
   - [Attributs optionnel](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM#les-attributs-optionnel)
   - [Getting Started](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM#getting-started)
   - [Manipuler la donnée](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM#manipuler-la-donn%C3%A9e)
 
-### JobHelper
+### 🧹 JobHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit/wiki/JobHelper#introduction)
   - [Ajouter une activité personnalisé](https://github.com/Aarnow/NovaLife_ModKit/wiki/JobHelper#ajouter-une-activit%C3%A9-personnalis%C3%A9es)
   - [Associer une société à une activité personnalisées](https://github.com/Aarnow/NovaLife_ModKit/wiki/JobHelper#associer-une-soci%C3%A9t%C3%A9-%C3%A0-une-activit%C3%A9-personnalis%C3%A9es)

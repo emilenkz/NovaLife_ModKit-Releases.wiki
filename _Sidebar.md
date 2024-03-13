@@ -1,7 +1,7 @@
 ![](https://cdn.discordapp.com/attachments/517055230756782095/1217251504315039774/logo-mk.png?ex=660358ce&is=65f0e3ce&hm=1af21f5014ca503aafe5689231373c8139305133824877b4bdc36255b63d1275&)
 ## ModKit
 
-#### Wiki
+### Wiki
   - [ModKit](https://github.com/Aarnow/NovaLife_ModKit/wiki#modkit)
   - [Installation](https://github.com/Aarnow/NovaLife_ModKit/wiki#installation)
   - [Getting Started](https://github.com/Aarnow/NovaLife_ModKit/wiki#getting-started)
@@ -12,37 +12,37 @@
   - [Ajouter une action admin](https://github.com/Aarnow/NovaLife_ModKit/wiki/AAMenu#ajouter-une-action-pour-les-admins)
 
 ## Helpers
-- [ORM](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM)
+### ORM
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM#introduction)
   - [Attributs optionnel](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM#les-attributs-optionnel)
   - [Getting Started](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM#getting-started)
   - [Manipuler la donnée](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM#manipuler-la-donn%C3%A9e)
-- [JobHelper](https://github.com/Aarnow/NovaLife_ModKit/wiki/JobHelper)
+### JobHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit/wiki/JobHelper#introduction)
   - [Ajouter une activité personnalisé](https://github.com/Aarnow/NovaLife_ModKit/wiki/JobHelper#ajouter-une-activit%C3%A9-personnalis%C3%A9es)
   - [Associer une société à une activité personnalisées](https://github.com/Aarnow/NovaLife_ModKit/wiki/JobHelper#associer-une-soci%C3%A9t%C3%A9-%C3%A0-une-activit%C3%A9-personnalis%C3%A9es)
   - [Connaitre l'activité d'un joueur](https://github.com/Aarnow/NovaLife_ModKit/wiki/JobHelper#connaitre-lactivit%C3%A9-dun-joueur)
-- [PointHelper](https://github.com/Aarnow/NovaLife_ModKit/wiki/PointHelper)
+### PointHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit/wiki/PointHelper#introduction)
   - [PatternData](https://github.com/Aarnow/NovaLife_ModKit/wiki/PointHelper#patterndata)
   - [Classe de base](https://github.com/Aarnow/NovaLife_ModKit/wiki/PointHelper#classe-de-base)
   - [Fonctions à compléter ou créer](https://github.com/Aarnow/NovaLife_ModKit/wiki/PointHelper#fonctions-%C3%A0-compl%C3%A9ter-ou-cr%C3%A9er)
   - [Enregistrer votre type de point en base de donées](https://github.com/Aarnow/NovaLife_ModKit/wiki/PointHelper#enregistrer-votre-type-de-point-en-base-de-donn%C3%A9es)
   - [Intégrer votre type de point à AAMenu](https://github.com/Aarnow/NovaLife_ModKit/wiki/PointHelper#int%C3%A9grer-votre-type-de-point-%C3%A0-aamenu)
-- [SkinHelper](https://github.com/Aarnow/NovaLife_ModKit/wiki/SkinHelper)
+### SkinHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit/wiki/SkinHelper#introduction)
   - [Peupler la base de donées](https://github.com/Aarnow/NovaLife_ModKit/wiki/SkinHelper#peupler-la-base-de-donn%C3%A9es)
   - [Créer un vêtement personnalisés](https://github.com/Aarnow/NovaLife_ModKit/wiki/SkinHelper#cr%C3%A9er-un-v%C3%AAtement-personnalis%C3%A9s)
   - [Equiper un vêtement](https://github.com/Aarnow/NovaLife_ModKit/wiki/SkinHelper#equiper-un-v%C3%AAtement)
   - [Afficher les vêtements selon leurs type](https://github.com/Aarnow/NovaLife_ModKit/wiki/SkinHelper#afficher-les-v%C3%AAtements-selon-leurs-type)
   - [Attribuer/Retirer un vêtement à un joueur](https://github.com/Aarnow/NovaLife_ModKit/wiki/SkinHelper#attribuerretirer-un-v%C3%AAtement-%C3%A0-un-joueur)
-- [PanelHelper](https://github.com/Aarnow/NovaLife_ModKit/wiki/PanelHelper)
+### PanelHelper
   - [Déclaration](https://github.com/Aarnow/NovaLife_ModKit/wiki/PanelHelper#d%C3%A9claration)
   - [Corps](https://github.com/Aarnow/NovaLife_ModKit/wiki/PanelHelper#corps)
   - [Boutons](https://github.com/Aarnow/NovaLife_ModKit/wiki/PanelHelper#boutons)
   - [Affichage](https://github.com/Aarnow/NovaLife_ModKit/wiki/PanelHelper#affichage)
   - [Exemple d'un panel](https://github.com/Aarnow/NovaLife_ModKit/wiki/PanelHelper#exemple-dun-panel)
-- [TextFormattingHelper](https://github.com/Aarnow/NovaLife_ModKit/wiki/TextFormattingHelper)
+### TextFformattingHelper
   - [Fonctions](https://github.com/Aarnow/NovaLife_ModKit/wiki/TextFormattingHelper#fonctions)
   - [Colors](https://github.com/Aarnow/NovaLife_ModKit/wiki/TextFormattingHelper#colors)
   - [Aligns](https://github.com/Aarnow/NovaLife_ModKit/wiki/TextFormattingHelper#aligns)

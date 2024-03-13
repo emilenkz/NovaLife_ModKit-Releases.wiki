@@ -5,25 +5,25 @@
   - [Installation](https://github.com/Aarnow/NovaLife_ModKit/wiki#installation)
   - [Getting Started](https://github.com/Aarnow/NovaLife_ModKit/wiki#getting-started)
 
-### 📋 AAMenu
+### 🧱 AAMenu
   - [Getting Started](https://github.com/Aarnow/NovaLife_ModKit/wiki/AAMenu#getting-started)
   - [Ajouter une compétence métier](https://github.com/Aarnow/NovaLife_ModKit/wiki/AAMenu#ajouter-une-comp%C3%A9tence-m%C3%A9tier)
   - [Ajouter une interaction](https://github.com/Aarnow/NovaLife_ModKit/wiki/AAMenu#ajouter-une-interaction)
   - [Ajouter une action admin](https://github.com/Aarnow/NovaLife_ModKit/wiki/AAMenu#ajouter-une-action-pour-les-admins)
 
-### 📊 ORM
+### 🔗 ORM
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM#introduction)
   - [Attributs optionnel](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM#les-attributs-optionnel)
   - [Getting Started](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM#getting-started)
   - [Manipuler la donnée](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM#manipuler-la-donn%C3%A9e)
 
-### 🧹 JobHelper
+### 🚚 JobHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit/wiki/JobHelper#introduction)
   - [Ajouter une activité personnalisé](https://github.com/Aarnow/NovaLife_ModKit/wiki/JobHelper#ajouter-une-activit%C3%A9-personnalis%C3%A9es)
   - [Associer une société à une activité personnalisées](https://github.com/Aarnow/NovaLife_ModKit/wiki/JobHelper#associer-une-soci%C3%A9t%C3%A9-%C3%A0-une-activit%C3%A9-personnalis%C3%A9es)
   - [Connaitre l'activité d'un joueur](https://github.com/Aarnow/NovaLife_ModKit/wiki/JobHelper#connaitre-lactivit%C3%A9-dun-joueur)
 
-### PointHelper
+### 🌀 PointHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit/wiki/PointHelper#introduction)
   - [PatternData](https://github.com/Aarnow/NovaLife_ModKit/wiki/PointHelper#patterndata)
   - [Classe de base](https://github.com/Aarnow/NovaLife_ModKit/wiki/PointHelper#classe-de-base)
@@ -31,7 +31,7 @@
   - [Enregistrer votre type de point en base de donées](https://github.com/Aarnow/NovaLife_ModKit/wiki/PointHelper#enregistrer-votre-type-de-point-en-base-de-donn%C3%A9es)
   - [Intégrer votre type de point à AAMenu](https://github.com/Aarnow/NovaLife_ModKit/wiki/PointHelper#int%C3%A9grer-votre-type-de-point-%C3%A0-aamenu)
 
-### SkinHelper
+### 🎭 SkinHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit/wiki/SkinHelper#introduction)
   - [Peupler la base de donées](https://github.com/Aarnow/NovaLife_ModKit/wiki/SkinHelper#peupler-la-base-de-donn%C3%A9es)
   - [Créer un vêtement personnalisés](https://github.com/Aarnow/NovaLife_ModKit/wiki/SkinHelper#cr%C3%A9er-un-v%C3%AAtement-personnalis%C3%A9s)
@@ -39,20 +39,20 @@
   - [Afficher les vêtements selon leurs type](https://github.com/Aarnow/NovaLife_ModKit/wiki/SkinHelper#afficher-les-v%C3%AAtements-selon-leurs-type)
   - [Attribuer/Retirer un vêtement à un joueur](https://github.com/Aarnow/NovaLife_ModKit/wiki/SkinHelper#attribuerretirer-un-v%C3%AAtement-%C3%A0-un-joueur)
 
-### PanelHelper
+### 📂 PanelHelper
   - [Déclaration](https://github.com/Aarnow/NovaLife_ModKit/wiki/PanelHelper#d%C3%A9claration)
   - [Corps](https://github.com/Aarnow/NovaLife_ModKit/wiki/PanelHelper#corps)
   - [Boutons](https://github.com/Aarnow/NovaLife_ModKit/wiki/PanelHelper#boutons)
   - [Affichage](https://github.com/Aarnow/NovaLife_ModKit/wiki/PanelHelper#affichage)
   - [Exemple d'un panel](https://github.com/Aarnow/NovaLife_ModKit/wiki/PanelHelper#exemple-dun-panel)
 
-### TextFformattingHelper
+### ✒️ TextFformattingHelper
   - [Fonctions](https://github.com/Aarnow/NovaLife_ModKit/wiki/TextFormattingHelper#fonctions)
   - [Colors](https://github.com/Aarnow/NovaLife_ModKit/wiki/TextFormattingHelper#colors)
   - [Aligns](https://github.com/Aarnow/NovaLife_ModKit/wiki/TextFormattingHelper#aligns)
   - [Emojis](https://github.com/Aarnow/NovaLife_ModKit/wiki/TextFormattingHelper#emojis)
 
-## Utilitaires
+## 📦 Utilitaires
 - [Logger](https://github.com/Aarnow/NovaLife_ModKit/wiki/Logger)
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit/wiki/Logger#introduction)
   - [Messages](https://github.com/Aarnow/NovaLife_ModKit/wiki/Logger#messages)

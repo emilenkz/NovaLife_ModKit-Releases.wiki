@@ -449,3 +449,6 @@ public override void OnPluginInit()
     AAMenu.AAMenu.menu.AddBuilder(PluginInformations, "TextPoint", new TextPoint(false), this);
 }
 ```
+
+## Permettre à un joueur de créer un point
+... en étude, merci de bien vouloir faire un ticket sur le discord MOD si cette section vous intéresse.

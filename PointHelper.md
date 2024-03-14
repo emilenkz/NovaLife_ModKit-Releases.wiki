@@ -226,7 +226,7 @@ public class MyPointPattern : ModKit.ORM.ModEntity<MyPointPattern>, PatternData
         panel.CloseButton();
 
         panel.Display();
-    } //PARAM
+    }
 
     /// <summary>
     /// Confirms the generation of a point with a previously saved pattern.
@@ -249,7 +249,7 @@ public class MyPointPattern : ModKit.ORM.ModEntity<MyPointPattern>, PatternData
         panel.CloseButton();
 
         panel.Display();
-    } //PARAM
+    }
     #endregion
 
     #region DO NOT EDIT

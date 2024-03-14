@@ -432,11 +432,13 @@ Vous devrez très probablement créer d'autres fonctions similaire à ${\color{N
 
 ## Enregistrer votre type de point en base de données
 Utilisons l'ORM de ModKit en appelant la méthode ${\color{NavyBlue}\normalsize{\textsf{RegisterTable<T>}}}$ afin de créer la table qui va stocker les modèles de votre point.  
+La méthode ${\color{NavyBlue}\normalsize{\textsf{AddPattern<T>}}}$ permet à ModKit de reconstruire vos points.
 ```c#
 public override void OnPluginInit()
 {
     base.OnPluginInit();
     Orm.RegisterTable<MyPointsPattern>();
+    PointHelper.AddPattern("MyPointsPattern", new MyPointsPattern(false));
 }
 ```
 

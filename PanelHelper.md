@@ -7,7 +7,8 @@ Avec ModKit, vous allez utiliser la méthode ${\color{NavyBlue}\normalsize{\text
 public void WelcomePanel(Player player)
 {
     //déclaration du panel
-    //Veillez à ce que vos panels aient des titres différents pour que PanelHelper puisse exécuter correctement la fonction Previous
+    //Veillez à ce que vos panels aient des titres différents
+    //pour que PanelHelper puisse exécuter correctement la fonction Previous
     Panel panel = PanelHelper.Create("Bienvenue", UIPanel.PanelType.Text, player, () => WelcomePanel(player));
 }
 ```

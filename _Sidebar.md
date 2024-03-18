@@ -17,6 +17,9 @@
   - [Getting Started](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM#getting-started)
   - [Manipuler la donnée](https://github.com/Aarnow/NovaLife_ModKit/wiki/ORM#manipuler-la-donn%C3%A9e)
 
+### ⚡️ EventHelper
+  - [en cours...](https://github.com/Aarnow/NovaLife_ModKit/wiki/EventHelper)
+
 ### 🚚 JobHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit/wiki/JobHelper#introduction)
   - [Ajouter une activité personnalisé](https://github.com/Aarnow/NovaLife_ModKit/wiki/JobHelper#ajouter-une-activit%C3%A9-personnalis%C3%A9es)

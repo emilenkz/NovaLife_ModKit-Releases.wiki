@@ -279,7 +279,7 @@ panel.TextLines.Add($"{mk.Align($"{mk.Color("Créer:", mk.Colors.Info)} définir
         });
         panel.AddButton("Retour", ui =>
         {
-            AAMenu.AAMenu.menu.InteractionPanel(player, AAMenu.AAMenu.menu.InteractionTabLines);
+            AAMenu.AAMenu.menu.AdminPointsPanel(player);
         });
         panel.CloseButton();
 

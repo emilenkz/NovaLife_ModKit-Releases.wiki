@@ -149,6 +149,9 @@ public class MyPointPattern : ModKit.ORM.ModEntity<MyPointPattern>, PatternData
                 {
                     PatternName = panel.inputText;
                     //function to call for the following property
+                    // If you want to generate your point
+                    // await Save();
+                    // ConfirmGeneratePoint(player, this);
                 }
                 else
                 {

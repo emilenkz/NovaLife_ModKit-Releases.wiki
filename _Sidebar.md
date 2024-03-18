@@ -60,5 +60,6 @@
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit/wiki/Logger#introduction)
   - [Messages](https://github.com/Aarnow/NovaLife_ModKit/wiki/Logger#messages)
 - [Vector3Converter](https://github.com/Aarnow/NovaLife_ModKit/wiki/Vector3Converter)
-- [en cours...](https://github.com/Aarnow/NovaLife_ModKit/wiki/ListConverter)
+- [ListConverter - en cours...](https://github.com/Aarnow/NovaLife_ModKit/wiki/ListConverter)
+- [ItemUtils - en cours...](https://github.com/Aarnow/NovaLife_ModKit/wiki/ItemUtils)
 - [KeyCodeConverter](https://github.com/Aarnow/NovaLife_ModKit/wiki/KeyCodeConverter)

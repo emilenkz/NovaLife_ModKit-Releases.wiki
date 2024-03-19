@@ -65,7 +65,7 @@ public class MyPointPattern : ModKit.ORM.ModEntity<MyPointPattern>, PatternData
     public MyPointPattern() { }
     public MyPointPattern(bool isCreated)
     {
-        TypeName = GetType().Name;
+        TypeName = nameof(MyPointPattern);
     }
 
     /// <summary>
@@ -77,7 +77,7 @@ public class MyPointPattern : ModKit.ORM.ModEntity<MyPointPattern>, PatternData
         var result = await Query(patternId);
 
         Id = patternId;
-        TypeName = GetType().Name;
+        TypeName = nameof(MyPointPattern);
         PatternName = result.PatternName;
 
         //Add your other properties here
@@ -344,7 +344,7 @@ panel.TextLines.Add($"{mk.Align($"{mk.Color("Créer:", mk.Colors.Info)} définir
     /// <param name="player">The player retrieving the NPoints.</param>
     public async Task GetNPoints(Player player)
     {
-        var points = await NPoint.Query(e => e.TypeName == GetType().Name);
+        var points = await NPoint.Query(e => e.TypeName == nameof(MyPointPattern));
         SelectNPoint(player, points);
     }
 
@@ -356,7 +356,7 @@ panel.TextLines.Add($"{mk.Align($"{mk.Color("Créer:", mk.Colors.Info)} définir
     public async void SelectNPoint(Player player, List<NPoint> points)
     {
         var patterns = await QueryAll();
-        Panel panel = Context.PanelHelper.Create($"Points de type {GetType().Name}", UIPanel.PanelType.Tab, player, () => SelectNPoint(player, points));
+        Panel panel = Context.PanelHelper.Create($"Points de type {nameof(MyPointPattern)}", UIPanel.PanelType.Tab, player, () => SelectNPoint(player, points));
 
         if (points.Count > 0)
         {

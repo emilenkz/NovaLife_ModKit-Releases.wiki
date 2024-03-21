@@ -9,6 +9,18 @@ Chacune de vos classes doit hériter de l'interface ${\color{LimeGreen}\normalsi
 Cette interface garantit à ModKit que votre classe respecte une certaine structure:
 
 ```c#
+//Vous aurez probablement des références suviantes:
+using Life.Network;
+using Life.UI;
+using SQLite;
+using System.Threading.Tasks;
+using ModKit.Helper;
+using ModKit.Helper.PointHelper;
+using mk = ModKit.Helper.TextFormattingHelper;
+using System.Collections.Generic;
+using System.Linq;
+// - - - - - - - - - - - - - - - - -
+
 public interface PatternData
 {
     //Identifiant unique de l'instance de votre modèle

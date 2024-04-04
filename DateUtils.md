@@ -1,5 +1,5 @@
 ## DateUtils
-Quelques fonctions simplifiant l'utilisation du type ${\color{LimeGreen}\normalsize{\textsf{DateTime}}}$ et son enregistrement avec l'ORM.
+Quelques fonctions simplifiant l'utilisation du type ${\color{LimeGreen}\normalsize{\textsf{DateTime}}}$.
 
 ## Obtenir une date numérique
 Une méthode consistant à récupérer la date  d'aujourd'hui au format "ddMMyyyy".  

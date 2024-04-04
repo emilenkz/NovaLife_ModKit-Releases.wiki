@@ -1,23 +1,66 @@
-en cours de rédac...
+## Introduction
+EventHelper permet d'accéder plus facilement à certains événements qui ne sont pas nécessairement disponible depuis la classe "Plugin".  
+
+## Getting Started
+Nous allons commencer par créer une classe dans un nouveau fichier.  
+Cette classe va hériter de ${\color{LimeGreen}\normalsize{\textsf{ModKit.Helper.Events}}}$  
+C'est dans ce fichier que nous allons inscrire nos événements.  
 
 ```c#
- public class MyPlugin: ModKit.ModKit
- {
-     private readonly Events events;
+using Life;
 
-     public Prestige(IGameAPI api) : base(api)
-     {
-         PluginInformations = new PluginInformations(AssemblyHelper.GetName(), "1.0.0", "Aarnow");
-         events = new Events(api);
-     }
-
-     public override void OnPluginInit()
-     {
-         base.OnPluginInit();
-         events.Init(Nova.server);
-     }
+namespace MyPlugin
+{
+    public class MyEvents : ModKit.Helper.Events
+    {
+        public Events(IGameAPI api) : base(api)
+        {
+        }
+    }
 }
 ```
+
+## Activer vos événements
+Pour que les événements de notre classe ${\color{LimeGreen}\normalsize{\textsf{MyEvents}}}$ soient captés, nous devons ajouter une propriété à notre fichier principale qui sera du type de ${\color{LimeGreen}\normalsize{\textsf{MyEvents}}}$.  
+N'oublions pas de lui donner une valeur en l'instanciant dans notre constructeur.  
+
+```c#
+namespace Myplugin
+{
+    public class Myplugin: ModKit.ModKit
+    {        
+        private readonly MyEvents events;
+      
+        public Myplugin(IGameAPI api) : base(api)
+        {
+            PluginInformations = new PluginInformations(AssemblyHelper.GetName(), "1.0.0", "Aarnow");
+            events = new MyEvents(api);
+        }
+    }
+}
+```
+
+## Inscrire un événement
+Imaginons que vous voulez envoyer un message en console toute les minutes.  
+Il suffit d'override l'événement ${\color{NavyBlue}\normalsize{\textsf{OnMinutePassed()}}}$  et d'y développer votre logique.  
+
+```c#
+public class MyEvents : ModKit.Helper.Events
+{
+    public Events(IGameAPI api) : base(api)
+    {
+    }
+
+    public override void OnMinutePassed()
+    {
+        Console.WriteLine("Une minte vient de s'écouler"); 
+    }
+}
+```
+
+## Liste des événements
+Cette liste peut évoluer dans le temps.  
+Pour chaque événement, vous avez un petit exemple de manière à l'illustrer.  
 
 ```c#
 public class Events : ModKit.Helper.Events

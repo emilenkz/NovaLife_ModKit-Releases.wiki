@@ -14,7 +14,7 @@ ListConverter.WriteJson(list);
 Cette fonction prend en paramètre un ${\color{LimeGreen}\normalsize{\textsf{string}}}$ et retourne une ${\color{LimeGreen}\normalsize{\textsf{List<int>}}}$.
 
 Voici les paramètres de cette fonction.  
-- ${\color{Goldenrod}\normalsize{\textsf{list}}}$ : JSON à convertir en liste
+- ${\color{Goldenrod}\normalsize{\textsf{json}}}$ : JSON à convertir en liste
 ```c#
 ListConverter.ReadJson(list);
 ```

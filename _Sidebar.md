@@ -18,7 +18,11 @@
   - [Manipuler la donnée](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ORM#manipuler-la-donn%C3%A9e)
 
 ### ⚡️ EventHelper
-  - [en cours...](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/EventHelper)
+  - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/EventHelper#introduction)
+  - [Getting Started](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/EventHelper#getting-started)
+  - [Activer vos événements](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/EventHelper#activer-vos-%C3%A9v%C3%A9nements)
+  - [Inscrire un événement](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/EventHelper#inscrire-un-%C3%A9v%C3%A9nement)
+  - [Liste des événements](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/EventHelper#liste-des-%C3%A9v%C3%A9nements)
 
 ### 🚚 JobHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/JobHelper#introduction)

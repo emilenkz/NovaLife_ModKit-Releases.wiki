@@ -53,7 +53,7 @@
   - [Affichage](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/PanelHelper#affichage)
   - [Exemple d'un panel](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/PanelHelper#exemple-dun-panel)
 
-### ✒️ TextFformattingHelper
+### ✒️ TextFormattingHelper
   - [Fonctions](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/TextFormattingHelper#fonctions)
   - [Colors](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/TextFormattingHelper#colors)
   - [Aligns](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/TextFormattingHelper#aligns)

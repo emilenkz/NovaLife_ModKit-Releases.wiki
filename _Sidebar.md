@@ -65,7 +65,7 @@
   - [Messages](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/Logger#messages)
 - [ItemUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ItemUtils)
 - [InventoryUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/InventoryUtils)
-- [DateUtils - en cours...](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/DateUtils)
+- [DateUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/DateUtils)
 - [VehicleUtils- en cours...](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/VehicleUtils)
 - [ListConverter - en cours...](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ListConverter)
 - [Vector3Converter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/Vector3Converter)

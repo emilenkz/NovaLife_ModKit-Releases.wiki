@@ -9,17 +9,7 @@ Chacune de vos classes doit hériter de l'interface ${\color{LimeGreen}\normalsi
 Cette interface garantit à ModKit que votre classe respecte une certaine structure:
 
 ```c#
-//Vous aurez probablement des références suviantes:
-using Life.Network;
-using Life.UI;
-using SQLite;
-using System.Threading.Tasks;
-using ModKit.Helper;
-using ModKit.Helper.PointHelper;
-using mk = ModKit.Helper.TextFormattingHelper;
-using System.Collections.Generic;
-using System.Linq;
-// - - - - - - - - - - - - - - - - -
+//Inutile de créer l'interface, elle est déjà dans modKit prêt à l'emploi, je l'expose uniquement pour faciliter votre compréhension.
 
 public interface PatternData
 {
@@ -64,6 +54,19 @@ Les fonctions englobés dans la ${\color{Goldenrod}\normalsize{\textsf{region RE
 Vous pouvez copier/coller ce code pour chaque type de point que vous souhaitez réaliser.  
 
 ```c#
+
+//Vous aurez probablement des références suviantes:
+using Life.Network;
+using Life.UI;
+using SQLite;
+using System.Threading.Tasks;
+using ModKit.Helper;
+using ModKit.Helper.PointHelper;
+using mk = ModKit.Helper.TextFormattingHelper;
+using System.Collections.Generic;
+using System.Linq;
+// - - - - - - - - - - - - - - - - -
+
 public class MyPointPattern : ModKit.ORM.ModEntity<MyPointPattern>, PatternData
 {
     [AutoIncrement][PrimaryKey] public int Id { get; set; }

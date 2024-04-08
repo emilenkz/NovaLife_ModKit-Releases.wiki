@@ -36,6 +36,13 @@ namespace Myplugin
             PluginInformations = new PluginInformations(AssemblyHelper.GetName(), "1.0.0", "Aarnow");
             events = new MyEvents(api);
         }
+
+        public override void OnPluginInit()
+        {
+            base.OnPluginInit();
+            _events.Init(Nova.server);
+            ModKit.Internal.Logger.LogSuccess($"{PluginInformations.SourceName} v{PluginInformations.Version}", "initialisé");
+        }
     }
 }
 ```

@@ -47,7 +47,7 @@ Il suffit d'override l'événement ${\color{NavyBlue}\normalsize{\textsf{OnMinut
 ```c#
 public class MyEvents : ModKit.Helper.Events
 {
-    public Events(IGameAPI api) : base(api)
+    public MyEvents(IGameAPI api) : base(api)
     {
     }
 

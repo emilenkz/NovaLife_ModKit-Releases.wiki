@@ -13,7 +13,7 @@ namespace MyPlugin
 {
     public class MyEvents : ModKit.Helper.Events
     {
-        public Events(IGameAPI api) : base(api)
+        public MyEvents(IGameAPI api) : base(api)
         {
         }
     }

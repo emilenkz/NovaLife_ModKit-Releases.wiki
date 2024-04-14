@@ -29,12 +29,12 @@ namespace Myplugin
 {
     public class Myplugin: ModKit.ModKit
     {        
-        private readonly MyEvents events;
+        private readonly MyEvents _events;
       
         public Myplugin(IGameAPI api) : base(api)
         {
             PluginInformations = new PluginInformations(AssemblyHelper.GetName(), "1.0.0", "Aarnow");
-            events = new MyEvents(api);
+            _events = new MyEvents(api);
         }
 
         public override void OnPluginInit()

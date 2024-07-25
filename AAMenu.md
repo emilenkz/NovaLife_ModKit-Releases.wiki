@@ -4,6 +4,8 @@ Ensuite, je vous recommande de créer une fonction dans laquelle vous y référe
 
 ```c#
 using _menu = AAMenu.Menu;
+using ModKit.Helper;
+using ModKit.Interfaces;
 
 public class MyPlugin : ModKit.ModKit
 {

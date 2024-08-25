@@ -59,6 +59,15 @@
   - [Aligns](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/TextFormattingHelper#aligns)
   - [Emojis](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/TextFormattingHelper#emojis)
 
+### 🌱 NetworkAreaHelper
+  - [A VENIR](#)
+
+### 🧰 CraftHelper
+  - [A VENIR](#)
+
+### 📡 ProximityHelper
+  - [A VENIR](#)
+
 ## 📦 Utilitaires
 - [Logger](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/Logger)
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/Logger#introduction)
@@ -70,3 +79,4 @@
 - [ListConverter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ListConverter)
 - [Vector3Converter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/Vector3Converter)
 - [KeyCodeConverter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/KeyCodeConverter)
+- [IconUtils - A VENIR](#)

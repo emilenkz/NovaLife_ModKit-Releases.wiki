@@ -40,6 +40,12 @@ panel.AddButton("Retour", ui =>
 {
     otherPlugin.PanelFunction(player);
 });
+
+//Exemple pour revenir au panel "métier" de AAMenu:
+panel.AddButton("Retour", ui =>
+{
+    AAMenu.AAMenu.menu.BizPanel(player, AAMenu.AAMenu.menu.BizTabLines);
+});
 ```
 
 ${\color{Goldenrod}\normalsize{\textsf{Suivant}}}$

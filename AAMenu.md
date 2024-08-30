@@ -41,6 +41,13 @@ public void InsertMenu()
         Player player = PanelHelper.ReturnPlayerFromPanel(ui);
         //votre code
     });
+    
+    // Pour les compétences communes à tous les métiers
+    _menu.AddBizTabLine(PluginInformations, new List<Activity.Type> { Activity.Type.None},null, "Nom de la compétence", (ui) =>
+    {
+        Player player = PanelHelper.ReturnPlayerFromPanel(ui);
+        //votre code
+    });
         
     //Pour les plugins intégrant un nouveau métier:
     _menu.AddBizTabLine(PluginInformations, null, _customActivity, "Nom de la compétence", (ui) =>

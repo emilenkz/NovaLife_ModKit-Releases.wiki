@@ -36,7 +36,7 @@ Voici une explication simple de chaque énumération :
 
 #### Emojis
 
-![Emojis](https://imgur.com/Yq4LOHl)
+![Emojis](https://i.imgur.com/Yq4LOHl.png)
 
 - ${\color{Goldenrod}\normalsize{\textsf{SmilingFaceWithSmilingEyes}}}$ : Visage souriant avec des yeux souriants.
 - ${\color{Goldenrod}\normalsize{\textsf{FaceSavoringFood}}}$ : Visage appréciant la nourriture.

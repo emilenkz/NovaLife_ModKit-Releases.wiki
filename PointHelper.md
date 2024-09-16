@@ -239,7 +239,7 @@ public class MyPointPattern : ModKit.ORM.ModEntity<MyPointPattern>, PatternData
 
         panel.AddButton("Retour", ui =>
         {
-            AAMenu.AAMenu.menu.InteractionPanel(player, AAMenu.AAMenu.menu.InteractionTabLines);
+            AAMenu.AAMenu.menu.AdminPointsSettingPanel(player);
         });
         panel.CloseButton();
 

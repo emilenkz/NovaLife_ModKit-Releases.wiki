@@ -16,6 +16,7 @@
 - ${\color{NavyBlue}\normalsize{\textsf{Mark(string text, Colors color, int percent)}}}$ : Permet de marquer le texte avec une couleur spécifiée et une opacité.
 - ${\color{NavyBlue}\normalsize{\textsf{Mark(string text, string customColor, int percent)}}}$ : Permet de marquer le texte avec une couleur personnalisée et une opacité.
 - ${\color{NavyBlue}\normalsize{\textsf{NoParse(string text)}}}$ : Permet d'exempter le texte de l'interprétation par d'autres fonctions de formatage.
+- ${\color{NavyBlue}\normalsize{\textsf{Truncate(string value, int maxLength)}}}$ : Permet de tronquer un texte.
 - ${\color{NavyBlue}\normalsize{\textsf{Rotate(string text, int percent)}}}$ : Permet de faire pivoter le texte d'un pourcentage spécifié.
 
 ### Enum
@@ -28,6 +29,9 @@ Voici une explication simple de chaque énumération :
 - ${\color{BrickRed}\normalsize{\textsf{Error }}}$ : Représente la couleur de l'erreur, généralement utilisée pour indiquer une opération échouée.
 - ${\color{BrickRed}\normalsize{\textsf{Warning}}}$ : Représente la couleur de l'avertissement, généralement utilisée pour indiquer une situation potentiellement dangereuse ou non souhaitée.
 - ${\color{BrickRed}\normalsize{\textsf{Info}}}$ : Représente la couleur de l'information, généralement utilisée pour indiquer des informations importantes ou des messages informatifs.
+- ${\color{BrickRed}\normalsize{\textsf{Verbose}}}$ : Couleur lambda, blanche généralement utilisée par défaut.
+- ${\color{BrickRed}\normalsize{\textsf{Grey}}}$ : Couleur grise pour les informations secondaires/supplémentaires.
+- ${\color{BrickRed}\normalsize{\textsf{Orange}}}$ : Couleur orange, généralement utilisée pour mettre en évidence une portion de texte.
 
 #### Aligns
 - ${\color{ForestGreen}\normalsize{\textsf{Left}}}$ : Aligne le texte à gauche.

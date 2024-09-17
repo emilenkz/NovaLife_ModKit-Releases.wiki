@@ -37,3 +37,15 @@ Voici les paramètres de cette fonction.
 ```c#
 InventoryUtils.TargetOpenPlayerInventory(player, target)
 ```
+
+## Vérifier si l'inventaire contient l'objet
+La fonction ${\color{NavyBlue}\normalsize{\textsf{CheckInventoryContainsItem(Player player, int itemId, int quantity)}}}$ vérifie si le joueur a une quantité spécifiée d'un objet spécifique dans son inventaire.
+
+Voici les paramètres de cette fonction.  
+- ${\color{Goldenrod}\normalsize{\textsf{player}}}$ : Instance du joueur dont l'inventaire sera vérifié.
+- ${\color{Goldenrod}\normalsize{\textsf{itemId}}}$ : ID de l'élément à vérifier.
+- ${\color{Goldenrod}\normalsize{\textsf{quantity}}}$ : La quantité requise de l'article.
+```c#
+//vérifie si le joueur en paramètre possède 15 nuggets
+CheckInventoryContainsItem(player, 2, 15)
+```

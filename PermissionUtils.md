@@ -2,8 +2,10 @@
 Permet d'interagir plus facilement avec les ${\color{LimeGreen}\normalsize{\textsf{permissions d'entreprise}}}$ des joueurs.
 
 ## Récupérer les permissions d'un joueur
-Permet d'ajouter un attribut utilisé pour associer un texte compréhensible et plus explicite lorsqu'une valeur de l'énumération est appelée.
+La fonction ${\color{NavyBlue}\normalsize{\textsf{GetPlayerPermission(Player player)}}}$ permet de récupérer les permissions du joueur sur sa société.
 
+Voici les paramètres de cette fonction.  
+- ${\color{Goldenrod}\normalsize{\textsf{player}}}$ : Instance du joueur.
 ```c#
 //récupère les permissions du joueur en paramètre
 var permissions = await PermissionUtils.GetPlayerPermission(player);

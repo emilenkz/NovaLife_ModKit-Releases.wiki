@@ -1,12 +1,17 @@
-## Vector3Converter
-Un convertisseur de Vector3 simplifiant la lecture et l'écriture d'une ${\color{Goldenrod}\normalsize{\textsf{position}}}$ en base de données avec les fonctions ${\color{NavyBlue}\normalsize{\textsf{WriteJson}}}$ et ${\color{NavyBlue}\normalsize{\textsf{ReadJson}}}$.  
-Par exemple, les points qui sont généré avec PointHelper ont une propriété "VPosition" utilisant cette classe utilitaire:
+## EnumUtils
+Permet d'interagir plus facilement avec les enums ${\color{LimeGreen}\normalsize{\textsf{List}}}$.
+
+## Ajouter un texte personnalisé associé à une valeur d'un enum
+Permet d'ajouter un attribut utilisé pour associer un texte compréhensible et plus explicite lorsqu'une valeur de l'énumération est appelée.
 
 ```c#
- public string Position { get; set; }
- [Ignore]public Vector3 VPosition
- {
-     get => Vector3Converter.ReadJson(Position);
-     set => Position = Vector3Converter.WriteJson(value);
- }
+//déclarer les valeurs d'un enum en spécifiant le texte que vous souhaitez afficher à son appel 
+public enum MaListe
+{
+    [EnumDisplayName("Mon super choix dans ma liste")]
+    MonChoix
+}
+
+//afficher le texte personnalisé
+MaListe.MonChoix.GetDisplayName()
 ```

@@ -7,7 +7,7 @@ IconUtils.Foods.NuggetBurnt.Id //21
 IconUtils.Foods.NuggetBurnt.Name //Nugget brûlé
 ```
 
-### Foods (Nourritures)
+### Foods (nourritures)
 - ${\color{Goldenrod}\normalsize{\textsf{NuggetRaw}}}$ : Nugget cru
 - ${\color{Goldenrod}\normalsize{\textsf{NuggetCooked}}}$ : Nugget cuit
 - ${\color{Goldenrod}\normalsize{\textsf{NuggetBurnt}}}$ : Nugget brûlé
@@ -15,7 +15,7 @@ IconUtils.Foods.NuggetBurnt.Name //Nugget brûlé
 ### Vehicles (véhicules)
 - ${\color{Goldenrod}\normalsize{\textsf{C4Blue}}}$ : C4 bleu
 
-### Others (Autres)
+### Others (autres)
 - ${\color{Goldenrod}\normalsize{\textsf{None}}}$ : None
 - ${\color{Goldenrod}\normalsize{\textsf{Boy}}}$ : Homme
 - ${\color{Goldenrod}\normalsize{\textsf{Girl}}}$ : Femme

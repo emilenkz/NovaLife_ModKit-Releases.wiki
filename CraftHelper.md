@@ -50,7 +50,7 @@ public async void CraftPizza(Player player)
     var recipes = await CraftHelper.GetRecipesByCategoryName("pizza");
 
     //Déclaration
-    Panel panel = PanelHelper.Create("Four", UIPanel.PanelType.TabPrice, player, () => CraftOven(player));
+    Panel panel = PanelHelper.Create("Four", UIPanel.PanelType.TabPrice, player, () => CraftPizza(player));
 
     //Corps
     foreach (var recipe in recipes)
@@ -67,12 +67,12 @@ public async void CraftPizza(Player player)
 }
 ```
 
-Ensuite, après avoir sélectionné la pizza que je souhaite réaliser, je consulte sa recette et je la réalise.
+Ensuite, après avoir sélectionné la pizza que je souhaite réaliser, je consulte sa recette et je m'assure que le joueur possède bien tous les ingrédients nécessaires avant de la préparer.
 ```c#
- public void CraftOvenRecipe(Player player, Recipe recipe)
+ public void CraftPizzaRecipe(Player player, Recipe recipe)
  {
      //Déclaration
-     Panel panel = PanelHelper.Create($"{recipe.Name}", UIPanel.PanelType.TabPrice, player, () => CraftOvenRecipe(player, recipe));
+     Panel panel = PanelHelper.Create($"{recipe.Name}", UIPanel.PanelType.TabPrice, player, () => CraftPizzaRecipe(player, recipe));
 
      //Corps
 

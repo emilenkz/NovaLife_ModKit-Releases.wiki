@@ -1,5 +1,5 @@
 ## EnumUtils
-Permet d'interagir plus facilement avec les enums ${\color{LimeGreen}\normalsize{\textsf{List}}}$.
+Permet d'interagir plus facilement avec les ${\color{LimeGreen}\normalsize{\textsf{Enum}}}$.
 
 ## Ajouter un texte personnalisé associé à une valeur d'un enum
 Permet d'ajouter un attribut utilisé pour associer un texte compréhensible et plus explicite lorsqu'une valeur de l'énumération est appelée.

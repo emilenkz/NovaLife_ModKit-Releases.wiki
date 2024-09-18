@@ -1,17 +1,17 @@
 ## PermissionUtils
-Permet d'interagir plus facilement avec les ${\color{LimeGreen}\normalsize{\textsf{Enum}}}$.
+Permet d'interagir plus facilement avec les ${\color{LimeGreen}\normalsize{\textsf{permissions d'entreprise}}}$ des joueurs.
 
-## Ajouter un texte personnalisé associé à une valeur d'un enum
+## Récupérer les permissions d'un joueur
 Permet d'ajouter un attribut utilisé pour associer un texte compréhensible et plus explicite lorsqu'une valeur de l'énumération est appelée.
 
 ```c#
-//déclarer les valeurs d'un enum en spécifiant le texte que vous souhaitez afficher à son appel 
-public enum MaListe
-{
-    [EnumDisplayName("Mon super choix dans ma liste")]
-    MonChoix
-}
+//récupère les permissions du joueur en paramètre
+var permissions = await PermissionUtils.GetPlayerPermission(player);
 
-//afficher le texte personnalisé
-MaListe.MonChoix.GetDisplayName()
+//vérifier si le joueur possède le droit de virer et de recruter dans sa société
+if (permissions.virerPermission && permissions.recruterPermission)
+{
+    //votre code
+}
+else player.Notify("PermissionUtils", "Vous ne disposez pas des droits permissions", Life.NotificationManager.Type.Warning)
 ```

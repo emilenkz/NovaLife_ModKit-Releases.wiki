@@ -80,5 +80,5 @@
 - [Vector3Converter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/Vector3Converter)
 - [KeyCodeConverter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/KeyCodeConverter)
 - [IconUtils - A VENIR](#)
-- [EnumUtils- A VENIR](#)
+- [EnumUtils- A VENIR](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/EnumUtils)
 - [PermissionUtils- A VENIR](#)

@@ -63,7 +63,11 @@
   - [A VENIR](#)
 
 ### 🧰 CraftHelper
-  - [A VENIR](#)
+  - [Recipe & Ingredient](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/CraftHelper#recipe--ingredient-recette-et-ingr%C3%A9dient)
+  - [Récupérer les recettes](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/CraftHelper#r%C3%A9cup%C3%A9rer-les-recettes)
+  - [Récupérer les recettes selon la catégorie](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/CraftHelper#r%C3%A9cup%C3%A9rer-les-recettes-selon-la-cat%C3%A9gorie)
+  - [Ajouter une recette](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/CraftHelper#ajouter-une-recette)
+  - [Comment l'utiliser](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/CraftHelper#comment-utiliser-ce-syst%C3%A8me-de-recette-pour-mon-plugin-)
 
 ### 📡 ProximityHelper
   - [A VENIR](#)

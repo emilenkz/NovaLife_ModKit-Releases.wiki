@@ -38,3 +38,80 @@ var query = await CraftHelper.GetRecipesByCategoryName("jardiland");
 ```c#
 var query = await CraftHelper.AddRecipe(recipe);
 ```
+
+## Comment utiliser ce système de recette pour mon plugin ?
+Imaginons que vous souhaitez créer un plugin permettant de craft plusieurs pizza.
+Partons du principe que vous avez réalisé vos recettes avec le plugin "BetterRecipe".
+
+Nous commençons par récupérer vos recettes de la catégorie "pizza".
+```c#
+public async void CraftPizza(Player player)
+{
+    var recipes = await CraftHelper.GetRecipesByCategoryName("pizza");
+
+    //Déclaration
+    Panel panel = PanelHelper.Create("Four", UIPanel.PanelType.TabPrice, player, () => CraftOven(player));
+
+    //Corps
+    foreach (var recipe in recipes)
+    {
+        panel.AddTabLine($"{recipe.Name}", $"{recipe.Category}", ItemUtils.GetIconIdByItemId(recipe.ObjectId), ui => CraftPizzaRecipe(player, recipe));
+    }
+
+    //Boutons
+    panel.NextButton("Consulter", () => panel.SelectTab());
+    panel.CloseButton();
+
+    //Affichage
+    panel.Display();
+}
+```
+
+Ensuite, après avoir sélectionné la pizza que je souhaite réaliser, je consulte sa recette et je la réalise.
+```c#
+ public void CraftOvenRecipe(Player player, Recipe recipe)
+ {
+     //Déclaration
+     Panel panel = PanelHelper.Create($"{recipe.Name}", UIPanel.PanelType.TabPrice, player, () => CraftOvenRecipe(player, recipe));
+
+     //Corps
+
+     if (recipe.LIngredientList != null)
+     {
+         foreach (var ingredient in recipe.LIngredientList)
+         {
+             panel.AddTabLine($"{ItemUtils.GetItemById(ingredient.ItemId)?.itemName}", $"{ingredient.Count}", ItemUtils.GetIconIdByItemId(ingredient.ItemId), _ =>{});
+         }
+     }
+     else panel.AddTabLine($"Aucun ingrédients", _ => { });
+
+     //Boutons
+     panel.PreviousButtonWithAction("Fabriquer", () =>
+     {
+         //check si le joueur possède les ingrédients avant retrait
+         foreach (var ingredient in recipe.LIngredientList)
+         {
+             if(!InventoryUtils.CheckInventoryContainsItem(player, ingredient.ItemId, ingredient.Count))
+             {
+                 player.Notify("Recette incomplète", $"Vous n'avez pas suffisament de {ItemUtils.GetItemById(ingredient.ItemId).itemName}", Life.NotificationManager.Type.Warning);
+                 return Task.FromResult(false);
+             }
+         }
+
+         foreach (var ingredient in recipe.LIngredientList)
+         {
+             InventoryUtils.RemoveFromInventory(player, ingredient.ItemId, ingredient.Count);
+         }
+
+         InventoryUtils.AddItem(player, recipe.ObjectId, 1);
+
+         player.Notify("Nouvel objet", $"Vous venez de cuisiner une belle {ItemUtils.GetItemById(recipe.ObjectId).itemName}", Life.NotificationManager.Type.Success);
+         return Task.FromResult(true);
+     });
+     panel.PreviousButton();
+     panel.CloseButton();
+
+     //Affichage
+     panel.Display();
+ }
+```

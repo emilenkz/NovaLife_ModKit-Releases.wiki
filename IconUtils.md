@@ -12,7 +12,7 @@ IconUtils.Foods.NuggetBurnt.Name //Nugget brûlé
 - ${\color{Goldenrod}\normalsize{\textsf{NuggetCooked}}}$ : Nugget cuit
 - ${\color{Goldenrod}\normalsize{\textsf{NuggetBurnt}}}$ : Nugget brûlé
 
-### Foods (Nourritures)
+### Vehicles (véhicules)
 - ${\color{Goldenrod}\normalsize{\textsf{C4Blue}}}$ : C4 bleu
 
 ### Others (Autres)

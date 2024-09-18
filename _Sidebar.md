@@ -71,7 +71,9 @@
   - [Comment l'utiliser](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/CraftHelper#comment-utiliser-ce-syst%C3%A8me-de-recette-pour-mon-plugin-)
 
 ### 📡 ProximityHelper
-  - [A VENIR](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ProximityHelper)
+  - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ProximityHelper#introduction)
+  - [Récupérer les objets à proximité](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ProximityHelper#r%C3%A9cup%C3%A9rer-les-objets-%C3%A0-proximit%C3%A9)
+  - [Savoir si un objet spécifique est à proximité](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ProximityHelper#savoir-si-un-objet-sp%C3%A9cifique-est-%C3%A0-proximit%C3%A9)
 
 ## 📦 Utilitaires
 - [Logger](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/Logger)

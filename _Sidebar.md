@@ -60,7 +60,7 @@
   - [Emojis](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/TextFormattingHelper#emojis)
 
 ### 🌱 NetworkAreaHelper
-  - [A VENIR](#)
+  - [A VENIR](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/NetworkAreaHelper#)
 
 ### 🧰 CraftHelper
   - [Recipe & Ingredient](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/CraftHelper#recipe--ingredient-recette-et-ingr%C3%A9dient)

@@ -8,3 +8,11 @@ La méthode ${\color{NavyBlue}\normalsize{\textsf{GetNearbyObjectsId(Player play
 ```c#
 List<int> objects= ProximityHelper.GetNearbyObjectsId(player);
 ```
+
+## Savoir si un objet spécifique est à proximité
+La méthode ${\color{NavyBlue}\normalsize{\textsf{IsObjectNearby(Player player, int id)}}}$ retourne vrai si l'objet ayant l'ID renseigné en paramètre correspond à un objet à proximité.
+
+```c#
+//retourne vrai s'il y a un vase à proximité du joueur
+List<int> objects= ProximityHelper.IsObjectNearby(player, 21);
+```

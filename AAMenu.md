@@ -76,6 +76,22 @@ public void InsertMenu()
 }
 ```
 
+## Ajouter une proximité
+Ajoute une nouvelle TabLine pour interagir avec un objet à proximité
+${\color{NavyBlue}\normalsize{\textsf{AddProximityTabLine(pluginInformations, objectId, name, action)}}}$  
+- ${\color{Goldenrod}\normalsize{\textsf{pluginInformations}}}$ : Informations sur le plugin
+- ${\color{Goldenrod}\normalsize{\textsf{objectId}}}$ : ID de l'objet
+- ${\color{Goldenrod}\normalsize{\textsf{name}}}$ : Nom de l'action
+- ${\color{Goldenrod}\normalsize{\textsf{action}}}$ : Action à exécuter lorsque la ligne de l'onglet est sélectionné
+
+```c#
+_menu.AddProximityTabLine(PluginInformations, 1651, "PANNEAU", (ui) =>
+{
+    Player player = PanelHelper.ReturnPlayerFromPanel(ui);
+    //votre code
+});
+```
+
 ## Ajouter une action pour les admins
 Ajoute une nouvelle TabLine pour les admins selon leurs niveau.
 ${\color{NavyBlue}\normalsize{\textsf{AddAdminTabLine(PluginInformations, int, string, Action<UIPanel>)}}}$  

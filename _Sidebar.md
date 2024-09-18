@@ -81,4 +81,4 @@
 - [KeyCodeConverter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/KeyCodeConverter)
 - [IconUtils - A VENIR](#)
 - [EnumUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/EnumUtils)
-- [PermissionUtils- A VENIR](#)
+- [PermissionUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/PermissionUtils)

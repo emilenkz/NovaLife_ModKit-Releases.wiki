@@ -70,7 +70,7 @@
   - [Comment l'utiliser](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/CraftHelper#comment-utiliser-ce-syst%C3%A8me-de-recette-pour-mon-plugin-)
 
 ### 📡 ProximityHelper
-  - [A VENIR](#)
+  - [A VENIR](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ProximityHelper)
 
 ## 📦 Utilitaires
 - [Logger](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/Logger)

@@ -9,6 +9,7 @@
   - [Getting Started](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/AAMenu#getting-started)
   - [Ajouter une compétence métier](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/AAMenu#ajouter-une-comp%C3%A9tence-m%C3%A9tier)
   - [Ajouter une interaction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/AAMenu#ajouter-une-interaction)
+  - [Ajouter une proximité](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/AAMenu#ajouter-une-proximite)
   - [Ajouter une action admin](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/AAMenu#ajouter-une-action-pour-les-admins)
 
 ### 🔗 ORM

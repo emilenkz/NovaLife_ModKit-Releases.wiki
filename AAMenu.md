@@ -76,6 +76,24 @@ public void InsertMenu()
 }
 ```
 
+## Ajouter un document
+Ajoute une nouvelle TabLine pour consulter un document.  
+${\color{NavyBlue}\normalsize{\textsf{AddInteractionTabLine(PluginInformations, string, action)}}}$  
+- ${\color{Goldenrod}\normalsize{\textsf{pluginInformations}}}$ : Informations sur le plugin
+- ${\color{Goldenrod}\normalsize{\textsf{name}}}$ : Nom du document
+- ${\color{Goldenrod}\normalsize{\textsf{action}}}$ : Action à exécuter lorsque la ligne de l'onglet est sélectionné
+
+```c#
+public void InsertMenu()
+{
+    _menu.AddDocumentTabLine(PluginInformations, "Nom du document", (ui) =>
+    {
+        Player player = PanelHelper.ReturnPlayerFromPanel(ui);
+        //votre code
+    });
+}
+```
+
 ## Ajouter une proximité
 Ajoute une nouvelle TabLine pour interagir avec un objet à proximité
 ${\color{NavyBlue}\normalsize{\textsf{AddProximityTabLine(pluginInformations, objectId, name, action)}}}$  

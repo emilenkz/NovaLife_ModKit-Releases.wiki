@@ -1,8 +1,6 @@
 ## ModKit
 ModKit est un outil permettant de simplifier la création de plugins sur Nova Life.  
 Il s'adresse aux développeurs et permet de gagner en productivité, flexibilité ainsi qu'en maintenabilité.  
-- Les développeurs externes à MOD souhaitant utiliser ModKit devront nous contacter par ticket.
-- Les serveurs souhaitant installer des plugins développés sous ModKit devront également formuler une demande via un ticket pour obtenir une licence d'exploitation.
 
 ## Installation
 [Retrouvez ModKit.dll ainsi que le module externe AAMenu.dll](https://github.com/Aarnow/NovaLife_ModKit-Releases/releases/latest)

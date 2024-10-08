@@ -85,6 +85,7 @@
 - [VehicleUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/VehicleUtils)
 - [ListConverter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ListConverter)
 - [Vector3Converter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/Vector3Converter)
+- [QuarternionConverter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/QuaternionConverter)
 - [KeyCodeConverter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/KeyCodeConverter)
 - [IconUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/IconUtils)
 - [EnumUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/EnumUtils)

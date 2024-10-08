@@ -15,5 +15,18 @@ if (permissions.virerPermission && permissions.recruterPermission)
 {
     //votre code
 }
-else player.Notify("PermissionUtils", "Vous ne disposez pas des droits permissions", Life.NotificationManager.Type.Warning)
+else player.Notify("PermissionUtils", "Vous ne disposez pas des permissions", Life.NotificationManager.Type.Warning)
+```
+
+## Le joueur est il propriétaire de la société
+La fonction ${\color{NavyBlue}\normalsize{\textsf{PlayerIsOwner(Player player)}}}$ permet de savoir si le joueur en paramètre est propriétaire de la société dans laquelle il se trouve.
+
+Voici les paramètres de cette fonction.  
+- ${\color{Goldenrod}\normalsize{\textsf{player}}}$ : Instance du joueur.
+```c#
+if (PermissionUtils.PlayerIsOwner(player))
+{
+    //votre code
+}
+else player.Notify("PermissionUtils", "Vous n'êtes pas le propriétaire de votre société", Life.NotificationManager.Type.Warning)
 ```

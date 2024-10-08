@@ -18,7 +18,7 @@ if (permissions.virerPermission && permissions.recruterPermission)
 else player.Notify("PermissionUtils", "Vous ne disposez pas des permissions", Life.NotificationManager.Type.Warning)
 ```
 
-## Le joueur est il propriétaire de la société
+## Le joueur est il propriétaire de sa société
 La fonction ${\color{NavyBlue}\normalsize{\textsf{PlayerIsOwner(Player player)}}}$ permet de savoir si le joueur en paramètre est propriétaire de la société dans laquelle il se trouve.
 
 Voici les paramètres de cette fonction.  
@@ -29,4 +29,32 @@ if (PermissionUtils.PlayerIsOwner(player))
     //votre code
 }
 else player.Notify("PermissionUtils", "Vous n'êtes pas le propriétaire de votre société", Life.NotificationManager.Type.Warning)
+```
+
+## Le joueur peut-il accéder à la banque de sa société ?
+La fonction ${\color{NavyBlue}\normalsize{\textsf{PlayerCanManageTheBank(Player player)}}}$ permet de savoir si le joueur en paramètre possède les permissions pour déposer/retirer de l'argent dans la banque de sa société.
+
+Voici les paramètres de cette fonction.  
+- ${\color{Goldenrod}\normalsize{\textsf{player}}}$ : Instance du joueur.
+```c#
+bool canManageTheBank = await PermissionUtils.PlayerCanManageTheBank(player);
+if (canManageTheBank )
+{
+    //votre code
+}
+else player.Notify("PermissionUtils", "Vous n'avez pas la permission d'agir sur la banque de votre société", Life.NotificationManager.Type.Warning)
+```
+
+## Le joueur peut-il accéder à la gestion des employés de sa société ?
+La fonction ${\color{NavyBlue}\normalsize{\textsf{PlayerCanManageTheBank(Player player)}}}$ permet de savoir si le joueur en paramètre possède les permissions pour déposer/retirer de l'argent dans la banque de sa société.
+
+Voici les paramètres de cette fonction.  
+- ${\color{Goldenrod}\normalsize{\textsf{player}}}$ : Instance du joueur.
+```c#
+bool canManageTheBank = await PermissionUtils.PlayerCanManageTheBank(player);
+if (canManageTheBank )
+{
+    //votre code
+}
+else player.Notify("PermissionUtils", "Vous n'avez pas la permission d'agir sur la banque de votre société", Life.NotificationManager.Type.Warning)
 ```

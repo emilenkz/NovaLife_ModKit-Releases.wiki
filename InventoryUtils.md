@@ -49,3 +49,12 @@ Voici les paramètres de cette fonction.
 //vérifie si le joueur en paramètre possède 15 nuggets
 CheckInventoryContainsItem(player, 2, 15)
 ```
+
+## Retourner l'inventaire du joueur
+La fonction ${\color{NavyBlue}\normalsize{\textsf{ReturnPlayerInventory(Player player)}}}$ renvoie l'inventaire du joueur sous forme de dictionnaire, les clés étant les identifiants des objets et les valeurs représentant leurs quantités.
+
+Voici les paramètres de cette fonction.  
+- ${\color{Goldenrod}\normalsize{\textsf{player}}}$ : Instance du joueur.
+```c#
+Dictionary<int, int> playerIvnetory = ReturnPlayerInventory(Player player);
+```

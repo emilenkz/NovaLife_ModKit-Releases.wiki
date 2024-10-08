@@ -38,7 +38,7 @@ Voici les paramètres de cette fonction.
 - ${\color{Goldenrod}\normalsize{\textsf{player}}}$ : Instance du joueur.
 ```c#
 bool canManageTheBank = await PermissionUtils.PlayerCanManageTheBank(player);
-if (canManageTheBank )
+if (canManageTheBank)
 {
     //votre code
 }
@@ -46,15 +46,29 @@ else player.Notify("PermissionUtils", "Vous n'avez pas la permission d'agir sur 
 ```
 
 ## Le joueur peut-il accéder à la gestion des employés de sa société ?
-La fonction ${\color{NavyBlue}\normalsize{\textsf{PlayerCanManageTheBank(Player player)}}}$ permet de savoir si le joueur en paramètre possède les permissions pour déposer/retirer de l'argent dans la banque de sa société.
+La fonction ${\color{NavyBlue}\normalsize{\textsf{PlayerCanManageTheEmployees(Player player)}}}$ permet de savoir si le joueur en paramètre possède les permissions pour gérer les employés de sa société.
 
 Voici les paramètres de cette fonction.  
 - ${\color{Goldenrod}\normalsize{\textsf{player}}}$ : Instance du joueur.
 ```c#
-bool canManageTheBank = await PermissionUtils.PlayerCanManageTheBank(player);
-if (canManageTheBank )
+bool canManageTheEmployees = await PermissionUtils.PlayerCanManageTheEmployees(player);
+if (canManageTheEmployees)
 {
     //votre code
 }
-else player.Notify("PermissionUtils", "Vous n'avez pas la permission d'agir sur la banque de votre société", Life.NotificationManager.Type.Warning)
+else player.Notify("PermissionUtils", "Vous n'avez pas la permission d'agir sur les employés de votre société", Life.NotificationManager.Type.Warning)
+```
+
+## Le joueur peut-il accéder à la gestion des rangs de sa société ?
+La fonction ${\color{NavyBlue}\normalsize{\textsf{PlayerCanManageTheRanks(Player player)}}}$ permet de savoir si le joueur en paramètre possède les permissions pour gérer les rangs de sa société.
+
+Voici les paramètres de cette fonction.  
+- ${\color{Goldenrod}\normalsize{\textsf{player}}}$ : Instance du joueur.
+```c#
+bool canManageTheRanks= await PermissionUtils.PlayerCanManageTheRanks(player);
+if (canManageTheRanks)
+{
+    //votre code
+}
+else player.Notify("PermissionUtils", "Vous n'avez pas la permission d'agir sur les rangs de votre société", Life.NotificationManager.Type.Warning)
 ```

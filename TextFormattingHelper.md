@@ -18,6 +18,8 @@
 - ${\color{NavyBlue}\normalsize{\textsf{NoParse(string text)}}}$ : Permet d'exempter le texte de l'interprétation par d'autres fonctions de formatage.
 - ${\color{NavyBlue}\normalsize{\textsf{Truncate(string value, int maxLength)}}}$ : Permet de tronquer un texte.
 - ${\color{NavyBlue}\normalsize{\textsf{Rotate(string text, int percent)}}}$ : Permet de faire pivoter le texte d'un pourcentage spécifié.
+- ${\color{NavyBlue}\normalsize{\textsf{ReturnTextWithOccurence(string text, string searchText, Colors color)}}}$ : Renvoie une chaîne dans laquelle la partie du texte correspondant au terme de recherche est mise en surbrillance avec une couleur spécifiée.
+- ${\color{NavyBlue}\normalsize{\textsf{DisplayData(string name, double percent, string color)}}}$ : Permet de mettre en forme un texte incluant une barre de progression selon le pourcentage en paramètre.
 
 ### Enum
 

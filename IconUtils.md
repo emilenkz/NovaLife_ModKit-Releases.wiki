@@ -7,13 +7,191 @@ IconUtils.Foods.NuggetBurnt.Id //21
 IconUtils.Foods.NuggetBurnt.Name //Nugget brûlé
 ```
 
-### Foods (nourritures)
-- ${\color{Goldenrod}\normalsize{\textsf{NuggetRaw}}}$ : Nugget cru
-- ${\color{Goldenrod}\normalsize{\textsf{NuggetCooked}}}$ : Nugget cuit
-- ${\color{Goldenrod}\normalsize{\textsf{NuggetBurnt}}}$ : Nugget brûlé
+### Vehicles
+- ${\color{Goldenrod}\normalsize{\textsf{Premier}}}$ : Premier
+- ${\color{Goldenrod}\normalsize{\textsf{Master}}}$ : Master
+- ${\color{Goldenrod}\normalsize{\textsf{PremierLimo}}}$ : Premier Limo
+- ${\color{Goldenrod}\normalsize{\textsf{BusLionSCity}}}$ : Bus Lion'S City
+- ${\color{Goldenrod}\normalsize{\textsf{MasterPolice}}}$ : Master Police
+- ${\color{Goldenrod}\normalsize{\textsf{MasterVSAV}}}$ : Master VSAV
+- ${\color{Goldenrod}\normalsize{\textsf{MeganeIVPolice}}}$ : Megane IV Police
+- ${\color{Goldenrod}\normalsize{\textsf{Balayeuse}}}$ : Balayeuse
+- ${\color{Goldenrod}\normalsize{\textsf{Berlingo}}}$ : Berlingo
+- ${\color{Goldenrod}\normalsize{\textsf{CamionPoubelle}}}$ : Camion Poubelle
+- ${\color{Goldenrod}\normalsize{\textsf{OlympiaA7}}}$ : Olympia A7
+- ${\color{Goldenrod}\normalsize{\textsf{BerlingoPolice}}}$ : Berlingo Police
+- ${\color{Goldenrod}\normalsize{\textsf{Depanneuse}}}$ : Depanneuse
+- ${\color{Goldenrod}\normalsize{\textsf{MeganeIV}}}$ : Megane IV
+- ${\color{Goldenrod}\normalsize{\textsf{MazdaRX7}}}$ : Mazda RX7
+- ${\color{Goldenrod}\normalsize{\textsf{C4GrandPicasso}}}$ : C4 Grand Picasso
+- ${\color{Goldenrod}\normalsize{\textsf{RenaudExpres}}}$ : Renaud Expres
+- ${\color{Goldenrod}\normalsize{\textsf{OlympiaA7IGPN}}}$ : Olympia A7 IGPN
+- ${\color{Goldenrod}\normalsize{\textsf{Camion}}}$ : Camion
+- ${\color{Goldenrod}\normalsize{\textsf{MasterPoliceManif}}}$ : Master Police Manif
+- ${\color{Goldenrod}\normalsize{\textsf{DeloreanCMD12}}}$ : Delorean CMD-12
+- ${\color{Goldenrod}\normalsize{\textsf{BerlingoPoste}}}$ : Berlingo Poste
+- ${\color{Goldenrod}\normalsize{\textsf{RangeRiver}}}$ : Range River
+- ${\color{Goldenrod}\normalsize{\textsf{MercoVarioBrinks}}}$ : Merco Vario Brinks
+- ${\color{Goldenrod}\normalsize{\textsf{MasterSAMU}}}$ : Master SAMU
+- ${\color{Goldenrod}\normalsize{\textsf{StellarCoupe}}}$ : Stellar Coupé
+- ${\color{Goldenrod}\normalsize{\textsf{DeloreanCMD12BTTF}}}$ : Delorean CMD-12 BTTF
+- ${\color{Goldenrod}\normalsize{\textsf{DodgeCharger}}}$ : Dodge Charger 1970
+- ${\color{Goldenrod}\normalsize{\textsf{FastScoler4}}}$ : Fast Scoler 4
+- ${\color{Goldenrod}\normalsize{\textsf{MasterDDE}}}$ : Master DDE
+- ${\color{Goldenrod}\normalsize{\textsf{VModelS}}}$ : V Model S
+- ${\color{Goldenrod}\normalsize{\textsf{P5008}}}$ : 5008 Civil
+- ${\color{Goldenrod}\normalsize{\textsf{P5008Police}}}$ : 5008 Police
+- ${\color{Goldenrod}\normalsize{\textsf{P5008IGPN}}}$ : 5008 IGPN
+- ${\color{Goldenrod}\normalsize{\textsf{P5008SAMU}}}$ : 5008 SAMU
+- ${\color{Goldenrod}\normalsize{\textsf{Kark}}}$ : Kark
+- ${\color{Goldenrod}\normalsize{\textsf{LeafGolster}}}$ : Leaf Golster 1981
+- ${\color{Goldenrod}\normalsize{\textsf{P206}}}$ : 206
+- ${\color{Goldenrod}\normalsize{\textsf{Stellar911}}}$ : Stellar 911 RS
+- ${\color{Goldenrod}\normalsize{\textsf{KornRanger}}}$ : Korn Ranger 2021
 
-### Vehicles (véhicules)
-- ${\color{Goldenrod}\normalsize{\textsf{C4Blue}}}$ : C4 bleu
+### Objets
+- ${\color{Goldenrod}\normalsize{\textsf{Bed}}}$ : Lit
+- ${\color{Goldenrod}\normalsize{\textsf{BedTeamNova}}}$ : Lit TeamNova
+- ${\color{Goldenrod}\normalsize{\textsf{Bench}}}$ : Banc
+- ${\color{Goldenrod}\normalsize{\textsf{BirdWaterer}}}$ : Abreuvoir à oiseaux
+- ${\color{Goldenrod}\normalsize{\textsf{BirdShelter}}}$ : Abris à oiseaux
+- ${\color{Goldenrod}\normalsize{\textsf{GardenSofa}}}$ : Canapé de jardin
+- ${\color{Goldenrod}\normalsize{\textsf{GardenChair}}}$ : Chaise de jardin
+- ${\color{Goldenrod}\normalsize{\textsf{WoodChair}}}$ : Chaise en bois
+- ${\color{Goldenrod}\normalsize{\textsf{Lounger}}}$ : Transat
+- ${\color{Goldenrod}\normalsize{\textsf{DeskOffice}}}$ : Bureau
+- ${\color{Goldenrod}\normalsize{\textsf{Piano}}}$ : Piano
+- ${\color{Goldenrod}\normalsize{\textsf{Vase}}}$ : Vase
+- ${\color{Goldenrod}\normalsize{\textsf{FlowerPot}}}$ : Pot de fleur
+- ${\color{Goldenrod}\normalsize{\textsf{ScreenOAC}}}$ : Ecran OAC
+- ${\color{Goldenrod}\normalsize{\textsf{BlueSofa}}}$ : Canapé bleu
+- ${\color{Goldenrod}\normalsize{\textsf{Swing}}}$ : Balançoire
+- ${\color{Goldenrod}\normalsize{\textsf{CoffeeTable}}}$ : Table basse
+- ${\color{Goldenrod}\normalsize{\textsf{RedSquareRug}}}$ : Tapis carré rouge
+- ${\color{Goldenrod}\normalsize{\textsf{WaterTank}}}$ : Cuve d'eau
+- ${\color{Goldenrod}\normalsize{\textsf{ClayPot}}}$ : Pot de terre
+- ${\color{Goldenrod}\normalsize{\textsf{Dispenser}}}$ : Distributeur
+- ${\color{Goldenrod}\normalsize{\textsf{MobileRadar}}}$ : Radar Mobile
+- ${\color{Goldenrod}\normalsize{\textsf{Locker}}}$ : Casier
+- ${\color{Goldenrod}\normalsize{\textsf{Lamp}}}$ : Lampe
+- ${\color{Goldenrod}\normalsize{\textsf{Cooktop}}}$ : Plaque de cuisson
+- ${\color{Goldenrod}\normalsize{\textsf{TrafficCone}}}$ : Cône de signalisation
+- ${\color{Goldenrod}\normalsize{\textsf{Coffie}}}$ : Machine à café
+- ${\color{Goldenrod}\normalsize{\textsf{ChairRXR}}}$ : Chaise RXRager
+- ${\color{Goldenrod}\normalsize{\textsf{EcranOAC}}}$ : Ecran OAC
+- ${\color{Goldenrod}\normalsize{\textsf{EcranWall}}}$ : Ecran Mural
+- ${\color{Goldenrod}\normalsize{\textsf{OldEcran}}}$ : Old Ecran
+- ${\color{Goldenrod}\normalsize{\textsf{RedSofa}}}$ : Canapé Rouge
+- ${\color{Goldenrod}\normalsize{\textsf{TableWood}}}$ : Table en bois
+- ${\color{Goldenrod}\normalsize{\textsf{OldTV}}}$ : OldTV
+- ${\color{Goldenrod}\normalsize{\textsf{WashingMachine}}}$ : Machine à Laver
+- ${\color{Goldenrod}\normalsize{\textsf{WheelBarrow}}}$ : Brouette
+- ${\color{Goldenrod}\normalsize{\textsf{BarrelBleu}}}$ : Tonneau
+- ${\color{Goldenrod}\normalsize{\textsf{ElectricalCabinet}}}$ : Armoire électrique
+- ${\color{Goldenrod}\normalsize{\textsf{WoodenFence}}}$ : Barrière en bois
+- ${\color{Goldenrod}\normalsize{\textsf{WoodenFence2}}}$ : Barrière en bois2
+- ${\color{Goldenrod}\normalsize{\textsf{WoodenFence3Tournee}}}$ : Barrière en bois 90°
+- ${\color{Goldenrod}\normalsize{\textsf{WoodPile}}}$ : Pile de bois
+- ${\color{Goldenrod}\normalsize{\textsf{BillBoard}}}$ : Panneau publicitaire
+- ${\color{Goldenrod}\normalsize{\textsf{DAB}}}$ : ATM
+- ${\color{Goldenrod}\normalsize{\textsf{Shelter}}}$ : Abri
+- ${\color{Goldenrod}\normalsize{\textsf{Shelter2}}}$ : Abri2
+- ${\color{Goldenrod}\normalsize{\textsf{DeskOffice2}}}$ : Bureau
+- ${\color{Goldenrod}\normalsize{\textsf{Caisse}}}$ : Caisse
+- ${\color{Goldenrod}\normalsize{\textsf{DispenserDeco}}}$ : Distributeur décoratif
+- ${\color{Goldenrod}\normalsize{\textsf{ConcreteBarrier}}}$ : Barrière en béton
+- ${\color{Goldenrod}\normalsize{\textsf{ConcreteBarrier2}}}$ : Barrière en béton2
+- ${\color{Goldenrod}\normalsize{\textsf{Barrier}}}$ : Barrière
+- ${\color{Goldenrod}\normalsize{\textsf{Barrier2}}}$ : Barrière2
+- ${\color{Goldenrod}\normalsize{\textsf{ConstructionBarrier}}}$ : Barrière de chantier
+- ${\color{Goldenrod}\normalsize{\textsf{BarrierCity}}}$ : Barrière urbaine
+- ${\color{Goldenrod}\normalsize{\textsf{KeyBoard}}}$ : Clavier
+- ${\color{Goldenrod}\normalsize{\textsf{Rebord}}}$ : Rebord
+- ${\color{Goldenrod}\normalsize{\textsf{Library}}}$ : Bibliothèque
+- ${\color{Goldenrod}\normalsize{\textsf{BookCase}}}$ : Meuble à livres
+- ${\color{Goldenrod}\normalsize{\textsf{Neons}}}$ : Néons
+- ${\color{Goldenrod}\normalsize{\textsf{RadioSet}}}$ : Poste Radio
+- ${\color{Goldenrod}\normalsize{\textsf{SilverBriefcase}}}$ : Mallette d'argent
+- ${\color{Goldenrod}\normalsize{\textsf{ChairBlack}}}$ : Chaise Noir
+- ${\color{Goldenrod}\normalsize{\textsf{Laptop}}}$ : Ordinateur portable
+- ${\color{Goldenrod}\normalsize{\textsf{WallGreen}}}$ : Mur Végétal
+- ${\color{Goldenrod}\normalsize{\textsf{WoodenOutDoorTable}}}$ : Table d'extérieur en bois
+- ${\color{Goldenrod}\normalsize{\textsf{ConferenceTable}}}$ : Table de conférence
+- ${\color{Goldenrod}\normalsize{\textsf{StopPoliceSign}}}$ : Panneau Halte Police
+- ${\color{Goldenrod}\normalsize{\textsf{WarningTriangle}}}$ : Triangle de présignalisation
+- ${\color{Goldenrod}\normalsize{\textsf{Sign90}}}$ : Panneau 90
+- ${\color{Goldenrod}\normalsize{\textsf{Sign50}}}$ : Panneau 50
+- ${\color{Goldenrod}\normalsize{\textsf{Sign30}}}$ : Panneau 30
+- ${\color{Goldenrod}\normalsize{\textsf{Sign70}}}$ : Panneau 70
+- ${\color{Goldenrod}\normalsize{\textsf{Stool}}}$ : Tabouret
+- ${\color{Goldenrod}\normalsize{\textsf{Microwave}}}$ : Micro-ondes
+- ${\color{Goldenrod}\normalsize{\textsf{RacletteMachine}}}$ : Appareil à reclette
+- ${\color{Goldenrod}\normalsize{\textsf{Printer}}}$ : Imprimante
+- ${\color{Goldenrod}\normalsize{\textsf{Suitcase}}}$ : Valise
+- ${\color{Goldenrod}\normalsize{\textsf{ToolTrolley}}}$ : Servante
+- ${\color{Goldenrod}\normalsize{\textsf{GlassCoffeeTable}}}$ : Table basse en verre
+- ${\color{Goldenrod}\normalsize{\textsf{GlassWall}}}$ : Mur en verre
+- ${\color{Goldenrod}\normalsize{\textsf{WallModule}}}$ : Module de mur
+- ${\color{Goldenrod}\normalsize{\textsf{Microphone}}}$ : Micro
+- ${\color{Goldenrod}\normalsize{\textsf{Washbasin}}}$ : Lavabo
+- ${\color{Goldenrod}\normalsize{\textsf{WC}}}$ : WC
+- ${\color{Goldenrod}\normalsize{\textsf{Fridge}}}$ : Réfrigérateur
+- ${\color{Goldenrod}\normalsize{\textsf{ComputerTower}}}$ : Tour d'ordinateur
+- ${\color{Goldenrod}\normalsize{\textsf{OutdoorChair}}}$ : Chaise d'extérieur
+- ${\color{Goldenrod}\normalsize{\textsf{FlowerPot2}}}$ : Pot de fleur
+- ${\color{Goldenrod}\normalsize{\textsf{HairdresserChair}}}$ : Siège de coiffeur
+- ${\color{Goldenrod}\normalsize{\textsf{TV}}}$ : TV
+- ${\color{Goldenrod}\normalsize{\textsf{Shelf}}}$ : Étagère
+- ${\color{Goldenrod}\normalsize{\textsf{LGBTFlag}}}$ : Drapeau LGBT
+- ${\color{Goldenrod}\normalsize{\textsf{RedPot}}}$ : Pot Rouge
+- ${\color{Goldenrod}\normalsize{\textsf{Tent}}}$ : Tente
+- ${\color{Goldenrod}\normalsize{\textsf{StoolBar}}}$ : Tabouret
+- ${\color{Goldenrod}\normalsize{\textsf{Jacuzzi}}}$ : Jacuzzi
+- ${\color{Goldenrod}\normalsize{\textsf{BrickWall}}}$ : Mur en brique
+- ${\color{Goldenrod}\normalsize{\textsf{BigShelf}}}$ : Étagère
+- ${\color{Goldenrod}\normalsize{\textsf{HeartBed}}}$ : Lit Coeur
+- ${\color{Goldenrod}\normalsize{\textsf{RollingChair}}}$ : Chaise Roulante
+- ${\color{Goldenrod}\normalsize{\textsf{Handkerchiefs}}}$ : Mouchoirs
+- ${\color{Goldenrod}\normalsize{\textsf{Billiards}}}$ : Billard
+- ${\color{Goldenrod}\normalsize{\textsf{WoodenBarrel}}}$ : Tonneau
+- ${\color{Goldenrod}\normalsize{\textsf{WoodenPallet}}}$ : Palette
+- ${\color{Goldenrod}\normalsize{\textsf{TVCabinet}}}$ : Meuble TV
+- ${\color{Goldenrod}\normalsize{\textsf{Barnum}}}$ : Barnum
+- ${\color{Goldenrod}\normalsize{\textsf{ArrowMarking}}}$ : Marquage flèche
+- ${\color{Goldenrod}\normalsize{\textsf{LeftDeviation}}}$ : Déviation gauche
+- ${\color{Goldenrod}\normalsize{\textsf{RightDeviation}}}$ : Déviation droite
+- ${\color{Goldenrod}\normalsize{\textsf{WardrobeEmpty}}}$ : Penderie Vide
+- ${\color{Goldenrod}\normalsize{\textsf{Wardrobe}}}$ : Penderie
+- ${\color{Goldenrod}\normalsize{\textsf{WallShelf}}}$ : Étagère murale
+- ${\color{Goldenrod}\normalsize{\textsf{BoutiqueOffice}}}$ : Bureau de boutique
+- ${\color{Goldenrod}\normalsize{\textsf{BusMarking}}}$ : Marquage bus
+- ${\color{Goldenrod}\normalsize{\textsf{BusStopSign}}}$ : Panneau arrêt de bus
+- ${\color{Goldenrod}\normalsize{\textsf{CurvedDesk}}}$ : Bureau incurvé
+- ${\color{Goldenrod}\normalsize{\textsf{Telescope}}}$ : Téléscope
+- ${\color{Goldenrod}\normalsize{\textsf{Painting}}}$ : Tableau
+- ${\color{Goldenrod}\normalsize{\textsf{Painting2}}}$ : Tableau
+- ${\color{Goldenrod}\normalsize{\textsf{Plate}}}$ : Assiette
+- ${\color{Goldenrod}\normalsize{\textsf{CupOfCoffee}}}$ : Tasse de café
+- ${\color{Goldenrod}\normalsize{\textsf{Pan}}}$ : Casserole
+- ${\color{Goldenrod}\normalsize{\textsf{SpeedBump}}}$ : Dos d'âne
+- ${\color{Goldenrod}\normalsize{\textsf{OutDoorTable}}}$ : Table d'extérieur
+- ${\color{Goldenrod}\normalsize{\textsf{Speaker}}}$ : Enceinte
+- ${\color{Goldenrod}\normalsize{\textsf{WoodenBarrier}}}$ : Barrière en bois
+
+### Items (objets)
+- ${\color{Goldenrod}\normalsize{\textsf{SparkPlug}}}$ : Bougie d'allumage
+- ${\color{Goldenrod}\normalsize{\textsf{TimingBelt}}}$ : Courroie de distribution
+- ${\color{Goldenrod}\normalsize{\textsf{Battery}}}$ : Batterie
+- ${\color{Goldenrod}\normalsize{\textsf{GunSP2022}}}$ : SP 2022
+- ${\color{Goldenrod}\normalsize{\textsf{Log}}}$ : Bûche
+- ${\color{Goldenrod}\normalsize{\textsf{Axe}}}$ : Hache
+- ${\color{Goldenrod}\normalsize{\textsf{Pickaxe}}}$ : Pioche
+- ${\color{Goldenrod}\normalsize{\textsf{MunSP357}}}$ : Munitions SP 2022
+- ${\color{Goldenrod}\normalsize{\textsf{Cuivre}}}$ : Cuivre
+- ${\color{Goldenrod}\normalsize{\textsf{Pierre}}}$ : Pierre
+- ${\color{Goldenrod}\normalsize{\textsf{Diamant}}}$ : Diamant
+- ${\color{Goldenrod}\normalsize{\textsf{Cannabis}}}$ : Cannabis
+- ${\color{Goldenrod}\normalsize{\textsf{CannabisSeed}}}$ : Graine de Cannabis
 
 ### Others (autres)
 - ${\color{Goldenrod}\normalsize{\textsf{None}}}$ : None

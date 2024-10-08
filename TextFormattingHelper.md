@@ -32,6 +32,7 @@ Voici une explication simple de chaque énumération :
 - ${\color{BrickRed}\normalsize{\textsf{Verbose}}}$ : Couleur lambda, blanche généralement utilisée par défaut.
 - ${\color{BrickRed}\normalsize{\textsf{Grey}}}$ : Couleur grise pour les informations secondaires/supplémentaires.
 - ${\color{BrickRed}\normalsize{\textsf{Orange}}}$ : Couleur orange, généralement utilisée pour mettre en évidence une portion de texte.
+- ${\color{BrickRed}\normalsize{\textsf{Purple}}}$ : Couleur violette, généralement utilisée pour mettre en évidence une portion de texte.
 
 #### Aligns
 - ${\color{ForestGreen}\normalsize{\textsf{Left}}}$ : Aligne le texte à gauche.

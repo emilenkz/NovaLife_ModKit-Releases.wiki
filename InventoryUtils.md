@@ -56,5 +56,5 @@ La fonction ${\color{NavyBlue}\normalsize{\textsf{ReturnPlayerInventory(Player p
 Voici les paramètres de cette fonction.  
 - ${\color{Goldenrod}\normalsize{\textsf{player}}}$ : Instance du joueur.
 ```c#
-Dictionary<int, int> playerIvnetory = ReturnPlayerInventory(Player player);
+Dictionary<int, int> playerInventory = ReturnPlayerInventory(Player player);
 ```

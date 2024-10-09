@@ -168,6 +168,31 @@ public void InsertMenu()
 }
 ```
 
+## Ajouter une proximité pour un administrateur
+Ajoute une nouvelle TabLine pour interagir avec un plugin ou son fichier config, avec une restriction sur le niveau minimum d'administration requis.
+
+- ${\color{NavyBlue}\normalsize{\textsf{AddAdminPluginTabLine(pluginInformations, minAdminLevel, name, action, index)}}}$
+- ${\color{Goldenrod}\normalsize{\textsf{pluginInformations}}}$ : Informations sur le plugin.
+- ${\color{Goldenrod}\normalsize{\textsf{minAdminLevel}}}$ : Niveau minimum d'administration requis pour exécuter cette action.
+- ${\color{Goldenrod}\normalsize{\textsf{name}}}$ : Nom de l'action (qui sera affiché dans l'onglet).
+- ${\color{Goldenrod}\normalsize{\textsf{action}}}$ : Action à exécuter lorsque la ligne de l'onglet est sélectionnée.
+- ${\color{Goldenrod}\normalsize{\textsf{index}}}$ : Position de l'élément dans la liste des actions (0 pour le haut de la liste).
+```C#
+/ Ajout simple d'une ligne d'onglet avec une restriction de niveau d'administration
+_menu.AddAdminPluginTabLine(PluginInformations, 1, "ACTION ADMIN", (ui) =>
+{
+    Player player = PanelHelper.ReturnPlayerFromPanel(ui);
+    // votre code pour l'action
+}, 0);
+
+// Ajout avec un niveau minimum d'administration élevé
+_menu.AddAdminPluginTabLine(PluginInformations, 3, "ACTION SUPER ADMIN", (ui) =>
+{
+    Player player = PanelHelper.ReturnPlayerFromPanel(ui);
+    // votre code pour l'action
+}, 1);
+```
+
 ## Retourner vers l'un des panels d'AAMENU
 Pour revenir depuis votre plugin vers l'un des panels de AAMENU, vous devez déclencher la méthode du panel souhaité depuis un bouton lambda.
 

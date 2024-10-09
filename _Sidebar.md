@@ -62,6 +62,7 @@
 
 ### 🌱 NetworkAreaHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/NetworkAreaHelper#introduction)
+  - [Fonctions](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/NetworkAreaHelper#introduction)
 
 ### 🧰 CraftHelper
   - [Recipe & Ingredient](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/CraftHelper#recipe--ingredient-recette-et-ingr%C3%A9dient)

@@ -136,3 +136,11 @@ public void InsertMenu()
     });
 }
 ```
+
+## Retourner vers l'un des panels d'AAMENU
+Pour revenir depuis votre plugin vers l'un des panels de AAMENU, vous devez déclencher la méthode du panel souhaité depuis un bouton lambda.
+
+```c#
+//exemple pour revenir au panel d'interaction
+panel.AddButton("Retour", ui => AAMenu.AAMenu.menu.InteractionPanel(player));
+```

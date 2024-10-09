@@ -9,3 +9,40 @@ Voici la structure d'un véhicule dans la base de données de ModKit:
 - ${\color{Goldenrod}\normalsize{\textsf{Name}}}$ : Le nom du véhicule.
 - ${\color{Goldenrod}\normalsize{\textsf{ModelId}}}$ : ID du modèle du véhicule.
 - ${\color{Goldenrod}\normalsize{\textsf{Price}}}$ : Prix du modèle de véhicule
+
+### Récupérer la liste de tous les véhicules
+Cette fonction permet de récupérer la liste de tous les véhicules disponibles.
+
+```c#
+List<Vehicle> vehicles = await VehicleManager.GetVehicles();
+```
+
+### Récupérer la liste des véhicules par modèle
+Cette fonction permet de récupérer une liste de véhicules correspondant à un modèle spécifique.
+
+**Paramètres :**
+- ${\color{Goldenrod}\normalsize{\textsf{model}}}$ : L'ID du modèle à utiliser pour filtrer les véhicules.
+```C#
+List<Vehicle> vehiclesByModel = await VehicleManager.GetVehiculesByModel(123);
+```
+
+### Ajouter un nouveau véhicule (par nom, modèle et prix)
+Cette fonction permet d'ajouter un nouveau véhicule en spécifiant son nom, l'ID du modèle et le prix.
+
+**Paramètres :**
+- ${\color{Goldenrod}\normalsize{\textsf{name}}}$ : Le nom du véhicule.
+- ${\color{Goldenrod}\normalsize{\textsf{modelId}}}$ : L'ID du modèle du véhicule.
+- ${\color{Goldenrod}\normalsize{\textsf{price}}}$ : Le prix du véhicule.
+```C#
+bool success = await VehicleManager.AddVehicle("Car Name", 123, 25000.0);
+```
+
+### Ajouter un nouveau véhicule (par objet véhicule)
+Cette fonction permet d'ajouter un nouveau véhicule en passant un objet Vehicle déjà instancié.
+
+**Paramètres :**
+- ${\color{Goldenrod}\normalsize{\textsf{vehicle}}}$ : L'objet Vehicle à ajouter.
+```C#
+Vehicle newVehicle = new Vehicle { Name = "Car Name", ModelId = 123, Price = 25000.0 };
+bool success = await VehicleManager.AddVehicle(newVehicle);
+```

@@ -27,3 +27,14 @@ Cette fonction permet de retirer un objet d'une zone spécifiée en utilisant so
 // Exemple d'utilisation :
 RemoveObject(1, 100);
 ```
+
+### Retirer un objet d'une zone (par netId)
+Cette fonction permet de retirer un objet d'une zone spécifiée en utilisant son ID réseau.
+
+**Paramètres:**
+-${\color{Goldenrod}\normalsize{\textsf{areaId}}}$ : L'ID de la zone d'où l'objet sera retiré.
+-${\color{Goldenrod}\normalsize{\textsf{netId}}}$ : L'ID réseau de l'objet à retirer.
+```c#
+// Exemple d'utilisation :
+RemoveObject(1, 123456);
+```

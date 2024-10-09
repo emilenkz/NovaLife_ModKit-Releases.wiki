@@ -15,6 +15,7 @@ Cette fonction permet de placer un objet sur un terrain, avec l'ID de l'objet, l
 ```c#
 // Exemple d'utilisation :
 PlaceObject(1, 100, new Vector3(0, 0, 0), new Quaternion(0, 0, 0, 0), true, player.steamId);
+```
 
 ### Retirer un objet d'un terrain
 Cette fonction permet de retirer un objet d'une zone spécifiée en utilisant son ID.

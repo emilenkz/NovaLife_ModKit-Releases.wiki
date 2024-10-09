@@ -2,7 +2,7 @@
 NetworkAreaHelper est une classe utilitaire mettant à votre disposition de nombreuses fonctions simplifiant votre interaction avec les terrains et leurs objets.
 
 ### Placer un objet dans une zone
-Cette fonction permet de placer un objet dans une zone spécifiée avec l'ID de l'objet, la position, la rotation, l'état intérieur et l'ID Steam.
+Cette fonction permet de placer un objet sur un terrain, avec l'ID de l'objet, la position, la rotation, l'état "intérieur" et le steamId du joueur.
 
 **Paramètres :**
 - ${\color{Goldenrod}\normalsize{\textsf{areaId}}}$ : L'ID de la zone où l'objet sera placé.
@@ -14,4 +14,4 @@ Cette fonction permet de placer un objet dans une zone spécifiée avec l'ID de 
 
 ```c#
 // Exemple d'utilisation :
-PlaceObject(1, 100, new Vector3(0, 0, 0), Quaternion.identity, true, "STEAM_123456");
+PlaceObject(1, 100, new Vector3(0, 0, 0), new Quaternion(0, 0, 0, 0), true, player.steamId);

@@ -108,6 +108,15 @@ _menu.AddProximityTabLine(PluginInformations, 1651, "PANNEAU", (ui) =>
     Player player = PanelHelper.ReturnPlayerFromPanel(ui);
     //votre code
 });
+
+//Si vous voulez indexer votre tabline en haut de la liste et limiter les interactions à certains terrains
+// 0 = en haut
+// 1 = terrain de la Mairie pour Amboise par exemple
+_menu.AddProximityTabLine(PluginInformations, 1651, "PANNEAU", (ui) =>
+{
+    Player player = PanelHelper.ReturnPlayerFromPanel(ui);
+    //votre code
+}, 0, 1);
 ```
 
 ## Ajouter une action pour les admins

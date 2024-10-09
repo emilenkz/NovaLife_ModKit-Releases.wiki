@@ -26,7 +26,7 @@ Cette fonction permet de récupérer une liste de véhicules correspondant à un
 List<Vehicle> vehiclesByModel = await VehicleManager.GetVehiculesByModel(123);
 ```
 
-### Ajouter un nouveau véhicule (par nom, modèle et prix)
+### Ajouter un nouveau véhicule
 Cette fonction permet d'ajouter un nouveau véhicule en spécifiant son nom, l'ID du modèle et le prix.
 
 **Paramètres :**
@@ -37,7 +37,7 @@ Cette fonction permet d'ajouter un nouveau véhicule en spécifiant son nom, l'I
 bool success = await VehicleManager.AddVehicle("Car Name", 1, 25000);
 ```
 
-### Ajouter un nouveau véhicule (par objet véhicule)
+### Ajouter un nouveau véhicule (instancié)
 Cette fonction permet d'ajouter un nouveau véhicule en passant un objet Vehicle déjà instancié.
 
 **Paramètres :**

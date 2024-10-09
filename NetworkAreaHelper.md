@@ -38,3 +38,18 @@ Cette fonction permet de retirer un objet d'une zone spécifiée en utilisant so
 // Exemple d'utilisation :
 RemoveObject(1, 123456);
 ```
+
+### Créer un objet dans une zone
+Cette fonction permet de créer un objet dans une zone spécifiée avec l'ID de l'objet, la position, la rotation (Euler angles) et l'état intérieur.
+
+**Paramètres :**
+- ${\color{Goldenrod}\normalsize{\textsf{itemId}}}$ : L'ID de l'objet à créer.
+- ${\color{Goldenrod}\normalsize{\textsf{areaId}}}$ : L'ID de la zone où l'objet sera créé.
+- ${\color{Goldenrod}\normalsize{\textsf{position}}}$ : La position où l'objet sera créé.
+- ${\color{Goldenrod}\normalsize{\textsf{eulerAngles}}}$ : Les angles de rotation de l'objet en degrés.
+- ${\color{Goldenrod}\normalsize{\textsf{interior}}}$ : Indique si l'objet est à l'intérieur ou non.
+- ${\color{Goldenrod}\normalsize{\textsf{steamId}}}$ : L'ID Steam du joueur créant l'objet.
+```c#
+// Exemple d'utilisation :
+CreateObject(1, 100, new Vector3(0, 0, 0), new Quaternion(0, 0, 0, 0), true, player.steamId);
+```

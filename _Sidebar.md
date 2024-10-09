@@ -60,6 +60,10 @@
   - [Aligns](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/TextFormattingHelper#aligns)
   - [Emojis](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/TextFormattingHelper#emojis)
 
+### 💜 DiscordHelper
+  - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/DiscordHelper#introduction)
+  - [Envoyer un message](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/DiscordHelper#envoyer-un-message-dans-un-canal)
+
 ### 🌱 NetworkAreaHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/NetworkAreaHelper#introduction)
   - [Placer un objet](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/NetworkAreaHelper#placer-un-objet-dans-une-zone)

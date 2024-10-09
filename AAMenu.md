@@ -168,7 +168,7 @@ public void InsertMenu()
 }
 ```
 
-## Ajouter une proximité pour un administrateur
+## Ajouter un plugin dans l'espace administratif
 Ajoute une nouvelle TabLine pour interagir avec un plugin ou son fichier config, avec une restriction sur le niveau minimum d'administration requis.
 
 - ${\color{NavyBlue}\normalsize{\textsf{AddAdminPluginTabLine(pluginInformations, minAdminLevel, name, action, index)}}}$

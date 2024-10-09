@@ -10,7 +10,10 @@
   - [Ajouter une compétence métier](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/AAMenu#ajouter-une-comp%C3%A9tence-m%C3%A9tier)
   - [Ajouter une interaction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/AAMenu#ajouter-une-interaction)
   - [Ajouter une proximité](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/AAMenu#ajouter-une-proximit%C3%A9)
+  - [Ajouter une proximité d'activité](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/AAMenu#ajouter-une-proximit%C3%A9-aux-soci%C3%A9t%C3%A9s)
   - [Ajouter une action admin](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/AAMenu#ajouter-une-action-pour-les-admins)
+  - [Ajouter un plugin](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/AAMenu#ajouter-un-plugin-dans-lespace-administratif)
+  - [Retourner vers AAMenu](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/AAMenu#retourner-vers-lun-des-panels-daamenu)
 
 ### 🔗 ORM
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ORM#introduction)

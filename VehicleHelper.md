@@ -1,4 +1,4 @@
-## VehicleHelper
+## Introduction
 Permet de sauvegarder en base de données des modèles de véhicules afin d'en fixer le prix.
 Le plugin "BetterVehicle" intègre VehicleHelper dans AAMenu simplifiant son utilisation.
 Je vous recommandes d'utiliser ce plugin pour gérer votre catalogue des véhicules.

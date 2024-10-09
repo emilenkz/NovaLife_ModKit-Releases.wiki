@@ -6,5 +6,5 @@ Un convertisseur de Quaternion simplifiant la lecture et l'écriture d'une ${\co
 [Ignore] public Quaternion Rotation{ get; set; }
 
 StringRotation = QuaternionConverter.WriteJson(Rotation);
-Rotation= QuaternionConverter.ReadJson(StringRotation);
+Rotation = QuaternionConverter.ReadJson(StringRotation);
 ```

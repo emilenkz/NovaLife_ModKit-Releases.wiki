@@ -120,6 +120,36 @@ _menu.AddProximityTabLine(PluginInformations, 1651, "PANNEAU", (ui) =>
 }, 0, 1);
 ```
 
+## Ajouter une proximité aux sociétés
+Ajoute une nouvelle TabLine pour interagir avec un objet lié à une activité professionnelle, avec des conditions basées sur les activités autorisées et les zones spécifiques.
+
+${\color{NavyBlue}\normalsize{\textsf{AddProximityBizTabLine(pluginInformations, activitiesAllowed, customActivity, objectId, name, action, index, areasId)}}}$
+
+- ${\color{Goldenrod}\normalsize{\textsf{pluginInformations}}}$ : Informations sur le plugin.
+- ${\color{Goldenrod}\normalsize{\textsf{activitiesAllowed}}}$ : Liste des types d'activités autorisées pour cette action.
+- ${\color{Goldenrod}\normalsize{\textsf{customActivity}}}$ : Activité personnalisée qui peut déclencher cette action.
+- ${\color{Goldenrod}\normalsize{\textsf{objectId}}}$ : ID de l'objet lié à l'action.
+- ${\color{Goldenrod}\normalsize{\textsf{name}}}$ : Nom de l'action (s'il n'est pas fourni, le nom de l'objet sera utilisé).
+- ${\color{Goldenrod}\normalsize{\textsf{action}}}$ : Action à exécuter lorsque la ligne de l'onglet est sélectionnée.
+- ${\color{Goldenrod}\normalsize{\textsf{index}}}$ : Position de l'élément dans la liste des actions (0 pour le haut de la liste).
+- ${\color{Goldenrod}\normalsize{\textsf{areasId}}}$ : (Optionnel) Liste des IDs de zones spécifiques où cette action est disponible.
+
+```C#
+// Ajout simple d'une ligne d'onglet avec des conditions d'activité
+_menu.AddProximityBizTabLine(PluginInformations, new List<Activity.Type> { Activity.Type.None }, null, 1651, "INTERAGIR", (ui) =>
+{
+    Player player = PanelHelper.ReturnPlayerFromPanel(ui);
+    // votre code pour l'action
+}, 0);
+
+// Ajout avec restrictions d'activités et de zones spécifiques
+_menu.AddProximityBizTabLine(PluginInformations, new List<Activity.Type> { Activity.Type.Business }, myCustomActivity, 1651, "INTERAGIR", (ui) =>
+{
+    Player player = PanelHelper.ReturnPlayerFromPanel(ui);
+    // votre code pour l'action
+}, 0, new List<int> { 1, 2, 3 });
+```
+
 ## Ajouter une action pour les admins
 Ajoute une nouvelle TabLine pour les admins selon leurs niveau.
 ${\color{NavyBlue}\normalsize{\textsf{AddAdminTabLine(PluginInformations, int, string, Action<UIPanel>)}}}$  

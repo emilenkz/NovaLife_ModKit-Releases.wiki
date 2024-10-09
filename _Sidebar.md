@@ -76,6 +76,13 @@
   - [Ajouter une recette](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/CraftHelper#ajouter-une-recette)
   - [Comment l'utiliser](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/CraftHelper#comment-utiliser-ce-syst%C3%A8me-de-recette-pour-mon-plugin-)
 
+### 🚕 VehicleHelper
+  - [Véhicules](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/VehicleHelper#v%C3%A9hicules)
+  - [Récupérer les véhicules](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/VehicleHelper#r%C3%A9cup%C3%A9rer-la-liste-de-tous-les-v%C3%A9hicules)
+  - [Récupérer les véhicules selon le modèle](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/VehicleHelper#r%C3%A9cup%C3%A9rer-la-liste-de-tous-les-v%C3%A9hicules)
+  - [Ajouter un véhicule](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/VehicleHelper#ajouter-un-nouveau-v%C3%A9hicule)
+  - [Ajouter un véhicule instancié](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/VehicleHelper#ajouter-un-nouveau-v%C3%A9hicule-instanci%C3%A9)
+
 ### 📡 ProximityHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ProximityHelper#introduction)
   - [Récupérer les objets à proximité](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ProximityHelper#r%C3%A9cup%C3%A9rer-les-objets-%C3%A0-proximit%C3%A9)

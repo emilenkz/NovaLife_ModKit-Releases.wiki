@@ -16,3 +16,13 @@ namespace MyPlugin
     }
 }
 ```
+
+### Envoyer un message dans un canal
+Lorsque vous avez votre webhook, vous pouvez utiliser la méthode asynchrone ${\color{NavyBlue}\normalsize{\textsf{SendMsg(DiscordWebhookClient webhookClient, string msg)}}}$ pour envoyer un message dans votre canal discord.
+
+```c#
+public async void votreFonction()
+{
+    await DiscordHelper.SendMsg(DiscordPlugin.WebhookClient, $"votre message");
+}
+```

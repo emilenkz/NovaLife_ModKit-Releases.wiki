@@ -62,7 +62,8 @@
 
 ### 🌱 NetworkAreaHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/NetworkAreaHelper#introduction)
-  - [Fonctions](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/NetworkAreaHelper#introduction)
+  - [Placer un objet](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/NetworkAreaHelper#placer-un-objet-dans-une-zone)
+  - [Retirer un objet](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/NetworkAreaHelper#retirer-un-objet-dun-terrain)
 
 ### 🧰 CraftHelper
   - [Recipe & Ingredient](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/CraftHelper#recipe--ingredient-recette-et-ingr%C3%A9dient)

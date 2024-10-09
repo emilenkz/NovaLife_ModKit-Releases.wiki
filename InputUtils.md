@@ -6,12 +6,11 @@ Cette fonction permet de vérifier si une URL est valide et bien formatée en ta
 
 **Paramètres :**
 - ${\color{Goldenrod}\normalsize{\textsf{url}}}$ : L'URL à vérifier.
-
 ```c#
 bool isValid = UrlUtils.IsValidUrl("https://example.com");
 ```
 
-Vérifier si un lien est une URL d'image valide
+### Vérifier si un lien est une URL d'image valide
 Cette fonction combine plusieurs vérifications pour savoir si un lien est une URL d'image valide : elle vérifie si le lien est une URL valide, si elle pointe vers une image, et si l'image n'est pas corrompue.
 
 **Paramètres :**

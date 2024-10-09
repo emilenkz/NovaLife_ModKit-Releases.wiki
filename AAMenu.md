@@ -36,6 +36,7 @@ Ajoute une nouvelle TabLine pour les entreprises dont les activités sont autori
 ```c#
 public void InsertMenu()
 {
+    // Pour les compétences propres à un ou plusieurs métiers
     _menu.AddBizTabLine(PluginInformations, new List<Activity.Type> { Activity.Type.Chef },null, "Nom de la compétence", (ui) =>
     {
         Player player = PanelHelper.ReturnPlayerFromPanel(ui);
@@ -49,7 +50,7 @@ public void InsertMenu()
         //votre code
     });
         
-    //Pour les plugins intégrant un nouveau métier:
+    //Pour les compétences dédiés aux métiers customs:
     _menu.AddBizTabLine(PluginInformations, null, _customActivity, "Nom de la compétence", (ui) =>
     {
         Player player = PanelHelper.ReturnPlayerFromPanel(ui);

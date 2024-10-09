@@ -34,7 +34,7 @@ Cette fonction permet d'ajouter un nouveau véhicule en spécifiant son nom, l'I
 - ${\color{Goldenrod}\normalsize{\textsf{modelId}}}$ : L'ID du modèle du véhicule.
 - ${\color{Goldenrod}\normalsize{\textsf{price}}}$ : Le prix du véhicule.
 ```C#
-bool success = await VehicleManager.AddVehicle("Car Name", 123, 25000.0);
+bool success = await VehicleManager.AddVehicle("Car Name", 1, 25000);
 ```
 
 ### Ajouter un nouveau véhicule (par objet véhicule)
@@ -43,6 +43,10 @@ Cette fonction permet d'ajouter un nouveau véhicule en passant un objet Vehicle
 **Paramètres :**
 - ${\color{Goldenrod}\normalsize{\textsf{vehicle}}}$ : L'objet Vehicle à ajouter.
 ```C#
-Vehicle newVehicle = new Vehicle { Name = "Car Name", ModelId = 123, Price = 25000.0 };
+Vehicle vehicle = new Vehicle();
+vehicle.Name = "Car Name";
+vehicle.ModelId = 1;
+vehicle.Price = 25000;
+await vehicle.Save();
 bool success = await VehicleManager.AddVehicle(newVehicle);
 ```

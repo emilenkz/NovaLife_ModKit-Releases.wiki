@@ -53,3 +53,21 @@ Cette fonction permet de créer un objet dans une zone spécifiée avec l'ID de 
 // Exemple d'utilisation :
 CreateObject(1, 100, new Vector3(0, 0, 0), new Quaternion(0, 0, 0, 0), true, player.steamId);
 ```
+
+// Reste à documenter:
+- DisableContainer(int areaId)
+- EnableContainer(int areaId)
+- LoadAreas()
+- LoadAreasForPlayer(CharacterSetup setup)
+- OnAddObject(int areaId, int key, LifeObject lifeObject)
+- RebakeInteriors()
+- RegisterInterior(AreaInterior interior)
+- RpcAddObject(int areaId, int key, LifeObject item)
+- RpcRemoveObject(int areaId, int key)
+- RpcSetNetObject(uint key, LifeObject item, bool updateOnlyPosRot)
+- RpcSetObject(int areaId, int key, LifeObject item, bool updateOnlyPosRot)
+- SetServerDoorState(string guid, bool isOpen, bool isLocked)
+- StartDownloadImage(ScreenRP screenRP, string url)
+- GetNetworkAreaById(int areaId)
+- CountObject(int areaId, int objectId)
+- CountNetworkObject(int areaId, int objectId)

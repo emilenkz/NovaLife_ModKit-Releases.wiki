@@ -30,10 +30,10 @@ bool isHexValid = ColorUtils.IsValidHexCode("#FFFFFF");
 ```
 
 ### Vérifier si une URL est un webhook Discord valide
-Cette fonction permet de vérifier si une URL est un webhook Discord valide en utilisant une expression régulière.
+Cette fonction permet de vérifier si une URL est un webhook Discord valide en utilisant une regex.
 
 **Paramètres :**
 - ${\color{Goldenrod}\normalsize{\textsf{url}}}$ : L'URL du webhook à vérifier.
 ```C#
-bool isWebhookValid = WebhookUtils.IsValidDiscordWebhook("https://discord.com/api/webhooks/1234567890123
+bool isWebhookValid = WebhookUtils.IsValidDiscordWebhook("https://discord.com/api/webhooks/123456789012345678/abcd1234");
 ```

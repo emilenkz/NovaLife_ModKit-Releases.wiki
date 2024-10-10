@@ -25,7 +25,7 @@ Cette fonction permet de retirer un objet d'une zone spécifiée en utilisant so
 - ${\color{Goldenrod}\normalsize{\textsf{id}}}$ : L'ID de l'objet à retirer.
 ```c#
 // Exemple d'utilisation :
-RemoveObject(1, 100);
+NetworkAreaHelper.RemoveObject(1, 100);
 ```
 
 ### Retirer un objet d'une zone (par netId)
@@ -36,7 +36,7 @@ Cette fonction permet de retirer un objet d'une zone spécifiée en utilisant so
 - ${\color{Goldenrod}\normalsize{\textsf{netId}}}$ : L'ID réseau de l'objet à retirer.
 ```c#
 // Exemple d'utilisation :
-RemoveObject(1, 123456);
+NetworkAreaHelper.RemoveObject(1, 123456);
 ```
 
 ### Créer un objet dans une zone
@@ -51,7 +51,7 @@ Cette fonction permet de créer un objet dans une zone spécifiée avec l'ID de 
 - ${\color{Goldenrod}\normalsize{\textsf{steamId}}}$ : L'ID Steam du joueur créant l'objet.
 ```c#
 // Exemple d'utilisation :
-CreateObject(1, 100, new Vector3(0, 0, 0), new Quaternion(0, 0, 0, 0), true, player.steamId);
+NetworkAreaHelper.CreateObject(1, 100, new Vector3(0, 0, 0), new Quaternion(0, 0, 0, 0), true, player.steamId);
 ```
 
 // Reste à documenter:

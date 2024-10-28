@@ -178,7 +178,7 @@ Ajoute une nouvelle TabLine pour interagir avec un plugin ou son fichier config,
 - ${\color{Goldenrod}\normalsize{\textsf{action}}}$ : Action à exécuter lorsque la ligne de l'onglet est sélectionnée.
 - ${\color{Goldenrod}\normalsize{\textsf{index}}}$ : Position de l'élément dans la liste des actions (0 pour le haut de la liste).
 ```C#
-/ Ajout simple d'une ligne d'onglet avec une restriction de niveau d'administration
+// Ajout simple d'une ligne d'onglet avec une restriction de niveau d'administration
 _menu.AddAdminPluginTabLine(PluginInformations, 1, "ACTION ADMIN", (ui) =>
 {
     Player player = PanelHelper.ReturnPlayerFromPanel(ui);

@@ -6,7 +6,6 @@ Afin de stocker vos données avec l'ORM dans une base de donnée il va falloir s
 Premièrement, vous devrez commencer par créer votre classe représentant vos table, voici ce qu'elle doit contenir :
 
 - Votre classe doit hérité de ModEntity. Cela permettra à votre classe d'être managé par l'ORM.
-ex: 
 ```cs
 public class VotreClasse : ModEntity<VotreClasse>
 ```
@@ -22,7 +21,7 @@ public string Nom { get; set; }
 public int Chiffre { get; set; }
 ```
 
-Voici un exemple d'une table :
+Voici un exemple d'une table à son globale :
 ```cs
 using SQLite;
 

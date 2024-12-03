@@ -67,7 +67,7 @@ public override void OnPluginInit()
 
 Une fois votre base de données initialisée, vous pouvez interagir avec vos données sans problème en utilisant les méthodes suivantes.
 
-### Création d'une instance de votre table
+### ●  Création d'une instance de votre table
 Pour créer une nouvelle entrée dans votre table, vous pouvez utiliser le modèle ci-dessous :
 
 ```c#
@@ -87,7 +87,7 @@ else
 }
 ```
 
-### Rechercher un enregistrement par ID
+### ●  Rechercher un enregistrement par ID
 Pour trouver un enregistrement précis via son ID :
 
 ```c#
@@ -95,21 +95,21 @@ int idToQuery = 15;
 var queriedElement = await VotreClasse.Query(idToQuery);
 ```
 
-### Récupérer tous les enregistrements
+### ●  Récupérer tous les enregistrements
 Pour récupérer tous les enregistrements de la table :
 
 ```c#
 var allElements = await VotreClasse.QueryAll();
 ```
 
-### Rechercher avec une condition
+### ●  Rechercher avec une condition
 Pour rechercher un enregistrement précis en utilisant des conditions :
 
 ```c#
 var queriedElements = await VotreClasse.Query(elmt => elmt.Chiffre > 10 && elmt.Nom == "Triple Monstre !");
 ```
 
-### Supprimer un enregistrement
+### ●  Supprimer un enregistrement
 Pour supprimer un enregistrement existant :
 
 ```c#
@@ -117,7 +117,7 @@ VotreClasse instance = new VotreClasse(...);
 var result = await instance.Delete();
 ```
 
-### Modifier une donnée d'un enregistrement
+### ●  Modifier une donnée d'un enregistrement
 Pour modifier les données d'un ou plusieurs enregistrements existants :
 
 __Modifier un seul enregistrement__

@@ -109,14 +109,6 @@ Pour rechercher un enregistrement précis en utilisant des conditions :
 var queriedElements = await VotreClasse.Query(elmt => elmt.Chiffre > 10 && elmt.Nom == "Triple Monstre !");
 ```
 
-### ●  Supprimer un enregistrement
-Pour supprimer un enregistrement existant :
-
-```c#
-VotreClasse instance = new VotreClasse(...);
-var result = await instance.Delete();
-```
-
 ### ●  Modifier une donnée d'un enregistrement
 Pour modifier les données d'un ou plusieurs enregistrements existants :
 
@@ -143,4 +135,13 @@ foreach (var element in queriedElements)
     element.Chiffre = 0;
     await element.Save();
 }
+```
+
+### ●  Supprimer un enregistrement
+Pour supprimer un enregistrement existant :
+
+```c#
+//Vous recherchez votre element comme précédement et vous le supprimer
+//Passez par queriedElements.FirstOrDefault() ou par un foreach
+var result = await instance.Delete();
 ```

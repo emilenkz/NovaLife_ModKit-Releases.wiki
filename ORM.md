@@ -2,6 +2,7 @@
 __Prérequis :__ SQLite est disponible dans l'`Assembly-CSharp-firstpass` que vous retrouverez au même endroit que l'Assembly-CSharp.
 
 Afin de stocker vos données avec l'ORM dans une base de donnée il va falloir suivre quelques règles du au SQLite et du a l'Orm de ModKit.
+
 Premièrement, vous devrez commencer par créer votre classe représentant vos table, voici ce qu'elle doit contenir :
 
 - Votre classe doit hérité de ModEntity. Cela permettra à votre classe d'être managé par l'ORM.

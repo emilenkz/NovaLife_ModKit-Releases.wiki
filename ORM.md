@@ -1,5 +1,5 @@
 ## Introduction
-__Prérequis :__ SQLite est disponible dans l'`Assembly-CSharp-firstpass` que vous retrouverez au même endroit que l'Assembly-CSharp.
+__Prérequis :__ Veuillez utiliser la référence `Assembly-CSharp-firstpass` qui contient SQLite. Vous la retrouverez au même endroit que l'Assembly-CSharp.
 
 Afin de stocker vos données avec l'ORM dans une base de donnée il va falloir suivre quelques règles du au SQLite et du a l'Orm de ModKit.
 

@@ -7,23 +7,23 @@ Afin de stocker vos données avec l'ORM dans une base de donnée il va falloir s
 Premièrement, vous devrez commencer par créer votre classe représentant vos table, voici ce qu'elle doit contenir :
 
 - Votre classe doit hérité de ModEntity. Cela permettra à votre classe d'être managé par l'ORM.
-```cs
+```c#
 public class VotreClasse : ModEntity<VotreClasse>
 ```
 
 - Votre classe doit avoir une propriété `Id` (un identifiant unique) avec l'attribut obligatoire `[PrimaryKey]`. Vous pouvez ajouter l'attribut `[AutoIncrement]` pour que les identifiants soient générés automatiquement.
-```cs
+```c#
 [AutoIncrement] [PrimaryKey] public int Id { get; set; }
 ```
 
 - Votre classe doit contenir toutes les propriétés nécessaires pour votre table. Ils doivent d'être Public et avec un getter et setter accessible.
-```cs
+```c#
 public string Nom { get; set; }
 public int Chiffre { get; set; }
 ```
 
 Voici un exemple d'une table à son globale :
-```cs
+```c#
 using SQLite;
 
 namespace ModAdmin.Entities
@@ -42,17 +42,17 @@ namespace ModAdmin.Entities
 }
 ```
 
-## Les attributs Optionnel
+### Les attributs Optionnel
 Les attributs sont des annotations que vous ajoutez à vos champs ou propriétés dans le code. Ils donnent des instructions spécifiques à l'ORM.
 
 - **`[NonSerialized]` ou `[Ignore]`** : Ces attributs indiquent à l'ORM de ne pas inclure un champ dans la base de données. Parfait pour des valeurs temporaires ou calculées.  
 - **`[Unique]`** : Garantit que la valeur d’un champ soit unique dans la table. Attention, cela peut empêcher l’ajout ou la modification si une valeur identique existe déjà.  
 - **`[NotNull]`** : Empêche qu'un champ ait une valeur nulle.
 
-## Getting started
+## Initialisation
 
-Depuis votre plugin, si vous souhaitez utilisé l'ORM, il faudra créer vos classes représentant vos tables puis les enregistrer:
-Voici les exemples:
+Après avoir crée votre Table, vous devrez faire en sorte que celle ci soit crée par l'ORM dans la DB ModKit.
+Rajoutez simplement `Orm.RegisterTable<VotreClasse>();` dans `OnPluginInit()` et votre Table a bien été crée !
 
 ```c#
 public override void OnPluginInit()
@@ -60,32 +60,87 @@ public override void OnPluginInit()
     base.OnPluginInit();
     Orm.RegisterTable<TestClassOrm>();
     Orm.RegisterTable<ChildTestClassOrm>();
+}
 ```
-La méthode `RegisterTable<VotreClasse>();` permet elle de créer la représentation de votre classe auprès de la base de données.
 
-## Manipuler la donnée
+## Manipulation des Données
 
-Voici quelques exemples:
+Une fois votre base de données initialisée, vous pouvez interagir avec vos données sans problème en utilisant les méthodes suivantes.
 
-<details><summary>Await ?</summary>
-En C#, le mot-clé await est utilisé dans le contexte des méthodes asynchrones pour indiquer au compilateur que l'appel de la méthode doit être traité de manière asynchrone. L'utilisation de await est associée aux tâches (Task) et est généralement utilisée dans le contexte de la programmation asynchrone pour améliorer l'efficacité de l'utilisation des ressources en permettant au thread appelant de continuer son exécution pendant que l'opération asynchrone est en cours.
-</details>
+### Création d'une instance de votre table
+Pour créer une nouvelle entrée dans votre table, vous pouvez utiliser le modèle ci-dessous :
 
 ```c#
-// Renvoie true si la sauvegarde s'est bien faite
 VotreClasse instance = new VotreClasse(...);
 instance.Nom = "Triple Monstre !";
 instance.Chiffre = 20;
-var result = await instance.Save();
+bool result = await instance.Save();
 
+// Optionnel en fonction de l'état de la sauvegarde
+if (result)
+{
+    // Sauvegarde effectuée avec succès
+}
+else
+{
+    // Sauvegarde impossible
+}
+```
+
+### Rechercher un enregistrement par ID
+Pour trouver un enregistrement précis via son ID :
+
+```c#
 int idToQuery = 15;
 var queriedElement = await VotreClasse.Query(idToQuery);
+```
 
+### Récupérer tous les enregistrements
+Pour récupérer tous les enregistrements de la table :
+
+```c#
 var allElements = await VotreClasse.QueryAll();
+```
 
+### Rechercher avec une condition
+Pour rechercher un enregistrement précis en utilisant des conditions :
+
+```c#
 var queriedElements = await VotreClasse.Query(elmt => elmt.Chiffre > 10 && elmt.Nom == "Triple Monstre !");
+```
 
-// Renvoie true si la suppression s'est bien faite
+### Supprimer un enregistrement
+Pour supprimer un enregistrement existant :
+
+```c#
 VotreClasse instance = new VotreClasse(...);
 var result = await instance.Delete();
+```
+
+### Modifier une donnée d'un enregistrement
+Pour modifier les données d'un ou plusieurs enregistrements existants :
+
+__Modifier un seul enregistrement__
+
+```c#
+var queriedElements = await VotreClasse.Query(elmt => elmt.Chiffre > 10);
+
+// Cela vous retourne tous les enregistrements avec `Chiffre > 10`
+// Pour modifier uniquement le premier enregistrement trouvé
+VotreClasse element = queriedElements.FirstOrDefault();
+if (element != null)
+{
+    element.Chiffre = 0;
+    await element.Save();
+}
+```
+
+__Modifier plusieurs enregistrements__
+
+```c#
+foreach (var element in queriedElements)
+{
+    element.Chiffre = 0;
+    await element.Save();
+}
 ```

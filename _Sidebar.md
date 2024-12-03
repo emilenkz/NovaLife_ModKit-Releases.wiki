@@ -19,7 +19,7 @@
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ORM#introduction)
   - [Définir une Table](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ORM#définir-une-table)
   - [Initialisation](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ORM#initialisation)
-  - [Manipulation des Données](https://https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ORM#manipulation-des-données)
+  - [Manipulation des Données](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ORM#manipulation-des-données)
 
 ### ⚡️ EventHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/EventHelper#introduction)

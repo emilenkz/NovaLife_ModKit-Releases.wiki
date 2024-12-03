@@ -18,7 +18,8 @@ public class VotreClasse : ModEntity<VotreClasse>
 - Votre classe doit contenir toutes les propriétés nécessaires pour votre table. Ils doivent d'être Public et avec un getter et setter accessible.
 ```cs
 public string Nom { get; set; }
-        public int Chiffre { get; set; }
+public int Chiffre { get; set; }
+```
 
 Voici un exemple d'une table :
 ```cs

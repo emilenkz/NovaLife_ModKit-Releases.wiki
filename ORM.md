@@ -9,6 +9,26 @@ ex : `[AutoIncrement] [PrimaryKey] public int Id { get; set; }`
 
 - Tous les champs se doivent d'être Public et avec un getter et setter accessible. A l'image de Id.
 
+Voici un exemple d'une table :
+```cs
+using SQLite;
+
+namespace ModAdmin.Entities
+{
+    public class VotreClasse : ModKit.ORM.ModEntity<VotreClasse>
+    {
+        [AutoIncrement][PrimaryKey] public int Id { get; set; }
+
+        public string Nom { get; set; }
+        public int Chiffre { get; set; }
+
+        public VotreClasse()
+        {
+        }
+    }
+}
+```
+
 ## Les attributs Optionnel
 - `[NonSerialized]` ou `[Ignore]`, permet à l'ORM de ne pas prendre en compte un champ, par exemple si c'est une valeur qui n'a pas pour but d'être stocké ou une valeur calculé.
 - `[Unique]` permet d'assurer que cette valeur soit Unique dans la table (Attention a son utilisation cela peut bloqué complètement un ajout ou un update dans votre table)
@@ -16,12 +36,15 @@ ex : `[AutoIncrement] [PrimaryKey] public int Id { get; set; }`
 
 ## Getting started
 
-Depuis votre plugin, si vous souhaitez utilisé l'ORM, il faudra créer vos classes représentant vos table puis les enregistrer:
+Depuis votre plugin, si vous souhaitez utilisé l'ORM, il faudra créer vos classes représentant vos tables puis les enregistrer:
 Voici les exemples:
 
 ```c#
-this.Orm.RegisterTable<TestClassOrm>();
-this.Orm.RegisterTable<ChildTestClassOrm>();
+public override void OnPluginInit()
+{
+    base.OnPluginInit();
+    Orm.RegisterTable<TestClassOrm>();
+    Orm.RegisterTable<ChildTestClassOrm>();
 ```
 La méthode `RegisterTable<VotreClasse>();` permet elle de créer la représentation de votre classe auprès de la base de données.
 
@@ -36,6 +59,8 @@ En C#, le mot-clé await est utilisé dans le contexte des méthodes asynchrones
 ```c#
 // Renvoie true si la sauvegarde s'est bien faite
 VotreClasse instance = new VotreClasse(...);
+instance.Nom = "Triple Monstre !";
+instance.Chiffre = 20;
 var result = await instance.Save();
 
 int idToQuery = 15;
@@ -43,7 +68,7 @@ var queriedElement = await VotreClasse.Query(idToQuery);
 
 var allElements = await VotreClasse.QueryAll();
 
-var queriedElements = await VotreClasse.Query(elmt => elmt.chiffre > 10 && elmt.nom == "Triple Monstre !");
+var queriedElements = await VotreClasse.Query(elmt => elmt.Chiffre > 10 && elmt.Nom == "Triple Monstre !");
 
 // Renvoie true si la suppression s'est bien faite
 VotreClasse instance = new VotreClasse(...);

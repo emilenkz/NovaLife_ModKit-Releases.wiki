@@ -43,6 +43,7 @@ namespace ModAdmin.Entities
 ```
 
 ## Les attributs Optionnel
+Les attributs sont des annotations que vous ajoutez à vos champs ou propriétés dans le code. Ils donnent des instructions spécifiques à l'ORM.
 - `[NonSerialized]` ou `[Ignore]`, permet à l'ORM de ne pas prendre en compte un champ, par exemple si c'est une valeur qui n'a pas pour but d'être stocké ou une valeur calculé.
 - `[Unique]` permet d'assurer que cette valeur soit Unique dans la table (Attention a son utilisation cela peut bloqué complètement un ajout ou un update dans votre table)
 - `[NotNull]` permet de refuser les valeurs null pour un champ.

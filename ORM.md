@@ -1,13 +1,24 @@
 ## Introduction
-Afin de stocker vos données avec l'ORM dans une base de donnée il va falloir suivre quelque règle, du au SQLite et du a l'Orm de ModKit.
+__Prérequis :__ SQLite est disponible dans l'`Assembly-CSharp-firstpass` que vous retrouverez au même endroit que l'Assembly-CSharp.
+
+Afin de stocker vos données avec l'ORM dans une base de donnée il va falloir suivre quelques règles du au SQLite et du a l'Orm de ModKit.
+Premièrement, vous devrez commencer par créer votre classe représentant vos table, voici ce qu'elle doit contenir :
 
 - Votre classe doit hérité de ModEntity. Cela permettra à votre classe d'être managé par l'ORM.
-ex: `public class VotreClasse: ModEntity<VotreClasse>`
+ex: 
+```cs
+public class VotreClasse : ModEntity<VotreClasse>
+```
 
-- Votre classe doit avoir un Id (Un identifiant Unique). Cette propriétés se doit d'avoir un attribut **obligatoire** [PrimaryKey]. Aussi un attribut [AutoIncrement] qui n'est pas obligatoire, mais si vous voulez pas compter les ID vous mêmes c'est mieux !
-ex : `[AutoIncrement] [PrimaryKey] public int Id { get; set; }`
+- Votre classe doit avoir une propriété `Id` (un identifiant unique) avec l'attribut obligatoire `[PrimaryKey]`. Vous pouvez ajouter l'attribut `[AutoIncrement]` pour que les identifiants soient générés automatiquement.
+```cs
+[AutoIncrement] [PrimaryKey] public int Id { get; set; }
+```
 
-- Tous les champs se doivent d'être Public et avec un getter et setter accessible. A l'image de Id.
+- Votre classe doit contenir toutes les propriétés nécessaires pour votre table. Ils doivent d'être Public et avec un getter et setter accessible.
+```cs
+public string Nom { get; set; }
+        public int Chiffre { get; set; }
 
 Voici un exemple d'une table :
 ```cs

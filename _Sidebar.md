@@ -4,6 +4,7 @@
   - [ModKit](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki#modkit)
   - [Installation](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki#installation)
   - [Getting Started](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki#getting-started)
+  - [Sommaire](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki#-sommaire)
 
 ### 🧱 AAMenu
   - [Getting Started](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/AAMenu#getting-started)

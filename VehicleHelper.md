@@ -50,3 +50,7 @@ vehicle.Price = 25000;
 await vehicle.Save();
 bool success = await VehicleManager.AddVehicle(newVehicle);
 ```
+
+## Utilitaires concernant les véhicules :
+Quelques fonctions permettant de manipuler ou/et d'interagir avec les véhicules.
+[VehicleUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/VehicleUtils)

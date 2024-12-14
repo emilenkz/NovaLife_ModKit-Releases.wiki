@@ -28,3 +28,47 @@ public class MyPlugin: ModKit.ModKit
     }
 }
 ```
+
+## 📒 Sommaire
+
+1. **[🧱 AAMenu](#-aamenu)**  
+   Guide sur l'utilisation d'AAMenu, y compris l'ajout de compétences et d'interactions.
+
+2. **[🔗 ORM](#-orm)**  
+   Introduction, initialisation et manipulation de l'ORM.
+
+3. **[⚡️ EventHelper](#-eventhelper)**  
+   Gestion des événements non disponible depuis la classe plugin.
+
+4. **[🚚 JobHelper](#-jobhelper)**  
+   Introduction des activités personnalisés.
+
+5. **[🌀 PointHelper](#-pointhelper)**  
+   Introduction, simplification à la création et gestion des points dynamique. 
+
+6. **[🎭 SkinHelper](#-skinhelper)**  
+   Gestion des vêtements.
+
+7. **[📂 PanelHelper](#-panelhelper)**  
+    Création et gestion de panels avec simplication.
+
+8. **[✒️ TextFormattingHelper](#-textformattinghelper)**  
+    Outils pour le formatage de texte avec des balises de mise en forme HTML pour Unity.
+
+9. **[💜 DiscordHelper](#-discordhelper)**  
+    Interaction avec votre serveur discord grâce aux webhooks.
+
+10. **[🌱 NetworkAreaHelper](#-networkareahelper)**  
+    Fonctions de NetworkAreaHelper qui a été rendu privé par NL.
+
+11. **[🧰 CraftHelper](#-crafthelper)**  
+    Outils pour gérer des crafts / recettes pour concevoir des objets et des véhicules.
+
+12. **[🚕 VehicleHelper](#-vehiclehelper)**  
+    Sauvegarde des modèles de véhicules en base de données et de fixation de prix.
+
+13. **[📡 ProximityHelper](#-proximityhelper)**  
+    Outils pour récupérer la proximité des objets.
+
+17. **[📦 Utilitaires](#-utilitaires)**  
+    Outils supplémentaires pour faciliter le développement.

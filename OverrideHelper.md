@@ -1,7 +1,7 @@
 ## Introduction
 
 Cette méthode permet de **remplacer dynamiquement une méthode** définie dans une classe du jeu par une autre méthode, définie dans une classe de remplacement.  
-En utilisant cette méthode, vous acceptez les règles suivantes : [responsabilité](https://chatgpt.com/c/lien).
+En utilisant cette méthode, vous acceptez les règles suivantes : [Conditions D'utilisation](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/OverrideHelper#conditions-dutilisation--précautions).
 
 ---
 

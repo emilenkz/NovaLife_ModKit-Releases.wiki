@@ -123,7 +123,7 @@ namespace OverrideExample
 ---
 
 # Conditions d'utilisation & précautions
-L’utilisation de la méthode `OverrideMethod` est **tolérée** uniquement dans un cadre de développement de plugins. Toute utilisation nuisant à l’expérience des joueurs sur Nova-Life est **strictement interdite**.
+La Team Nova régie les règles lié à ’utilisation de la méthode `OverrideMethod`. En effet, elle est **tolérée** uniquement dans un cadre de développement de plugins. Toute utilisation nuisant à l’expérience des joueurs sur Nova-Life est **strictement interdite**.
 
 En utilisant cette méthode, vous acceptez les conditions suivantes :
 

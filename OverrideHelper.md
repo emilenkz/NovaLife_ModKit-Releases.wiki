@@ -114,7 +114,6 @@ namespace OverrideExample
             {
                 // Code personnalisé
                 // Exemple : Envoi d’un message à un joueur
-                player.SendMessage("C'est l'heure de votre paiement !");
             }
         }
     }

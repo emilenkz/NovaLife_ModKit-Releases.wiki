@@ -48,7 +48,7 @@ Pour identifier les paramètres de la méthode cible à remplacer, faites un dou
 
 Dans cet exemple, nous souhaitons remplacer la méthode `PayDay` de la classe `SEconomy`.
 
-Dans l’explorateur d’objets, vous devez repérer le `nom de la classe initiale`, le `nom de la méthode initiale` et ses `paramètres` pour les reporter dans votre classe de remplacement (sinon quoi cela ne fonctionnera pas) :  
+Dans l’explorateur d’objets, vous devez repérer le `nom de la classe initiale`, le `nom de la méthode initiale` et ses `paramètres` pour les reporter dans votre méthode de remplacement (sinon quoi cela ne fonctionnera pas) :  
 
 - **Nom de la classe** : `SEconomy`  
 - **Nom de la méthode** : `PayDay`

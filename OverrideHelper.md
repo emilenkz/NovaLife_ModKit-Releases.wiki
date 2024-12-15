@@ -42,7 +42,7 @@ Pour identifier la méthode cible à remplacer, utilisez l’**Explorateur d’o
 
 ![Explorateur d'objets](https://i.ibb.co/xhDTNZX/image-2024-12-15-175407737.png)
 
-Pour identifier les paramètres de la méthode cible à remplacer, faites un double clique sur cette méthode et repérer faites défiler pour trouver la méthode cible (Attention, le code du jeu est offusquée)
+Pour identifier les paramètres de la méthode cible à remplacer, faites un double clique sur cette méthode et faites défiler les méthodes pour trouver la méthode cible (Attention, le code du jeu est offusquée)
 
 ![Parametres](https://i.ibb.co/LC7tVhW/image-2024-12-15-184009314.png)
 

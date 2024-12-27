@@ -30,3 +30,23 @@ Voici les paramètres de cette fonction.
 //Si je souhaite ignore le véhicule "premier"
 Vehicle vehicle = VehicleUtils.GetClosestVehicle(player, 4, new List<int> {0});
 ```
+
+## Récupérer la vitesse d'un véhicule par le joueur
+La fonction ${\color{NavyBlue}\normalsize{\textsf{GetVehiculeSpeedByPlayer(Player player)}}}$ permet de récupérer la vitesse du véhicule du joueur, qui est en paramètre.
+
+Voici le paramètre de cette fonction.  
+- ${\color{Goldenrod}\normalsize{\textsf{player}}}$ : Instance du joueur
+
+```c#
+int speed = GetVehiculeSpeedByPlayer(player);
+```
+
+## Récupérer la vitesse d'un véhicule par le vehicle
+La fonction ${\color{NavyBlue}\normalsize{\textsf{GetVehicleSpeedByVehicle(Vehicle vehicle)}}}$ permet de récupérer la vitesse du véhicule en paramètre.
+
+Voici le paramètre de cette fonction.  
+- ${\color{Goldenrod}\normalsize{\textsf{vehicle}}}$ : Instance du vehicule
+
+```c#
+int speed = GetVehicleSpeedByVehicle(vehicle);
+```

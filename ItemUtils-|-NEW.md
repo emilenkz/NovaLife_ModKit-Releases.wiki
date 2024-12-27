@@ -30,3 +30,10 @@ Voici les paramètres de cette fonction.
 ```c#
 ItemUtils.GetItemById(1);
 ```
+
+## Supprimer les objets au sol
+Une fonction permettant de supprimer tous les objets drop, aucun paramètre n'est requis.
+
+```c#
+ClearAllDroppedItems()
+```

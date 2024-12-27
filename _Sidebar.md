@@ -99,7 +99,7 @@
 - [ItemUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ItemUtils)
 - [InventoryUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/InventoryUtils)
 - [DateUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/DateUtils)
-- [VehicleUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/VehicleUtils)
+- [VehicleUtils | NEW](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/VehicleUtils)
 - [ListConverter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ListConverter)
 - [Vector3Converter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/Vector3Converter)
 - [QuarternionConverter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/QuaternionConverter)

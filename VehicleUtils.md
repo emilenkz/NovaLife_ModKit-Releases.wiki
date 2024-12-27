@@ -36,6 +36,7 @@ La fonction ${\color{NavyBlue}\normalsize{\textsf{GetVehiculeSpeedByPlayer(Playe
 
 Voici le paramètre de cette fonction.  
 - ${\color{Goldenrod}\normalsize{\textsf{player}}}$ : Instance du joueur
+Si aucun véhicule n'est trouvé ou en cas d'erreur, la vitesse renvoyé sera de 0.
 
 ```c#
 int speed = GetVehiculeSpeedByPlayer(player);
@@ -43,6 +44,7 @@ int speed = GetVehiculeSpeedByPlayer(player);
 
 ## Récupérer la vitesse d'un véhicule par le vehicle
 La fonction ${\color{NavyBlue}\normalsize{\textsf{GetVehicleSpeedByVehicle(Vehicle vehicle)}}}$ permet de récupérer la vitesse du véhicule en paramètre.
+Si aucun véhicule n'est trouvé ou en cas d'erreur, la vitesse renvoyé sera de 0.
 
 Voici le paramètre de cette fonction.  
 - ${\color{Goldenrod}\normalsize{\textsf{vehicle}}}$ : Instance du vehicule

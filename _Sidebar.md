@@ -92,7 +92,7 @@
   - [Récupérer les objets à proximité](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ProximityHelper#r%C3%A9cup%C3%A9rer-les-objets-%C3%A0-proximit%C3%A9)
   - [Savoir si un objet spécifique est à proximité](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ProximityHelper#savoir-si-un-objet-sp%C3%A9cifique-est-%C3%A0-proximit%C3%A9)
 
-### ⚙️ OverrideHelper
+### ⚙️ OverrideHelper | NEW
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/OverrideHelper#introduction)
   - [Utilisation](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/OverrideHelper#utilisation-de-la-méthode-overridemethod)
   - [Conditions d'utilisation & précautions](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/OverrideHelper#conditions-dutilisation--précautions)
@@ -104,7 +104,7 @@
 - [ItemUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ItemUtils)
 - [InventoryUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/InventoryUtils)
 - [DateUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/DateUtils)
-- [VehicleUtils | NEW](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/VehicleUtils)
+- [VehicleUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/VehicleUtils)
 - [ListConverter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ListConverter)
 - [Vector3Converter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/Vector3Converter)
 - [QuarternionConverter](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/QuaternionConverter)

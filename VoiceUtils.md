@@ -1,4 +1,3 @@
-# VoiceUtils
 Quelques fonctions permettant de manipuler ou/et d'interagir avec les voix des joueurs.
 
 **Un exemple d'utilisation est disponible dans ce plugin de radio talkie walkie open source :**  

@@ -70,5 +70,8 @@ public class MyPlugin: ModKit.ModKit
 13. **[📡 ProximityHelper](#-proximityhelper)**  
     Outils pour récupérer la proximité des objets.
 
-17. **[📦 Utilitaires](#-utilitaires)**  
+14. **[⚙️ OverrideHelper](#-OverrideHelper)**  
+    Outils pour récupérer la proximité des objets.
+
+15. **[📦 Utilitaires](#-utilitaires)**  
     Outils supplémentaires pour faciliter le développement.

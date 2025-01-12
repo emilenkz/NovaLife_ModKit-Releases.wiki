@@ -108,3 +108,4 @@
 - [InputUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/InputUtils)
 - [EnumUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/EnumUtils)
 - [PermissionUtils](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/PermissionUtils)
+- [VoiceUtils | NEW](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/VoiceUtils-%7C-NEW#voiceutils)

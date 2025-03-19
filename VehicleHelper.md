@@ -14,7 +14,7 @@ Voici la structure d'un véhicule dans la base de données de ModKit:
 Cette fonction permet de récupérer la liste de tous les véhicules disponibles.
 
 ```c#
-List<Vehicle> vehicles = await VehicleManager.GetVehicles();
+List<Vehicle> vehicles = await VehicleHelper.GetVehicles();
 ```
 
 ### Récupérer la liste des véhicules par modèle
@@ -23,7 +23,7 @@ Cette fonction permet de récupérer une liste de véhicules correspondant à un
 **Paramètres :**
 - ${\color{Goldenrod}\normalsize{\textsf{model}}}$ : L'ID du modèle à utiliser pour filtrer les véhicules.
 ```C#
-List<Vehicle> vehiclesByModel = await VehicleManager.GetVehiculesByModel(123);
+List<Vehicle> vehiclesByModel = await VehicleHelper.GetVehiculesByModel(123);
 ```
 
 ### Ajouter un nouveau véhicule
@@ -34,7 +34,7 @@ Cette fonction permet d'ajouter un nouveau véhicule en spécifiant son nom, l'I
 - ${\color{Goldenrod}\normalsize{\textsf{modelId}}}$ : L'ID du modèle du véhicule.
 - ${\color{Goldenrod}\normalsize{\textsf{price}}}$ : Le prix du véhicule.
 ```C#
-bool success = await VehicleManager.AddVehicle("Car Name", 1, 25000);
+bool success = await VehicleHelper.AddVehicle("Car Name", 1, 25000);
 ```
 
 ### Ajouter un nouveau véhicule (instancié)
@@ -48,7 +48,7 @@ vehicle.Name = "Car Name";
 vehicle.ModelId = 1;
 vehicle.Price = 25000;
 await vehicle.Save();
-bool success = await VehicleManager.AddVehicle(newVehicle);
+bool success = await VehicleHelper.AddVehicle(newVehicle);
 ```
 
 ## Utilitaires concernant les véhicules :

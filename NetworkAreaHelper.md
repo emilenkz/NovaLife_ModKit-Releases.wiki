@@ -7,10 +7,12 @@ Cette fonction permet de placer un objet sur un terrain, avec l'ID de l'objet, l
 **Paramètres :**
 - ${\color{Goldenrod}\normalsize{\textsf{areaId}}}$ : L'ID de la zone où l'objet sera placé.
 - ${\color{Goldenrod}\normalsize{\textsf{itemId}}}$ : L'ID de l'objet à placer.
+- ${\color{Goldenrod}\normalsize{\textsf{modelId}}}$ : L'ID du model de l'objet à placer.
 - ${\color{Goldenrod}\normalsize{\textsf{position}}}$ : La position où l'objet sera placé.
 - ${\color{Goldenrod}\normalsize{\textsf{rotation}}}$ : La rotation de l'objet.
 - ${\color{Goldenrod}\normalsize{\textsf{interior}}}$ : Indique si l'objet est à l'intérieur ou non.
 - ${\color{Goldenrod}\normalsize{\textsf{steamId}}}$ : L'ID Steam du joueur plaçant l'objet.
+- ${\color{Goldenrod}\normalsize{\textsf{itemId}}}$ : La data de l'objet à placer.
 
 ```c#
 // Exemple d'utilisation :

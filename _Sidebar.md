@@ -67,6 +67,7 @@
 ### 💜 DiscordHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/DiscordHelper#introduction)
   - [Envoyer un message](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/DiscordHelper#envoyer-un-message-dans-un-canal)
+  - [Envoyer un embed](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/DiscordHelper#envoyer-un-embed-dans-un-canal)
 
 ### 🌱 NetworkAreaHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/NetworkAreaHelper#introduction)

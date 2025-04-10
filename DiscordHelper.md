@@ -65,6 +65,6 @@ public async void VotreFonction()
     bool showFooter = true;   // Affiche un pied de page
     string footerText = "Texte du pied de page";
 
-    await WebhookHelper.SendEmbed(DiscordPlugin.WebhookClient, hexColor, title, description, fieldNames, fieldValues, inlineFields, showFooter, footerText);
+    await DiscordHelper.SendEmbed(DiscordPlugin.WebhookClient, hexColor, title, description, fieldNames, fieldValues, inlineFields, showFooter, footerText);
 }
 ```

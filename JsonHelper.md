@@ -3,8 +3,8 @@
 `JsonHelper` permet de faciliter la gestion de vos fichiers JSON dans vos plugins : création, chargement, sauvegarde, et mise à jour des données.
 Pour ceux utilisant déjà l'ORM de Modkit, le JsonHelper est basé sur une approche similaire à l'ORM.
 
-Lors de l'initialisation d'un JSON, un dossier sera automatiquement créé dans le répertoire ModKit sous le nom de la classe. À l'intérieur de ce dossier, un fichier .json portant également le nom de la classe sera généré.
-`Exemple : /Plugins/Modkit/VotreClasse/VotreClasse.json`
+Lors de l'initialisation d'un JSON, un dossier sera automatiquement créé dans le répertoire ModKit sous le nom de votre plugin. À l'intérieur de ce dossier, un fichier .json portant le nom de la classe sera généré.
+`Exemple : /Plugins/Modkit/LeNomDeVotrePlugin/LeNomDeVotreClasse.json`
 
 ## 🛠️ Définir une classe de données JSON
 Premièrement, vous devrez commencer par créer votre classe de données :

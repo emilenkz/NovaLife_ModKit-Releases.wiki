@@ -29,6 +29,11 @@ ${\color{Goldenrod}\normalsize{\textsf{Fermer}}}$
 //Fermer le panel
 panel.CloseButton();
 ```
+${\color{Goldenrod}\normalsize{\textsf{Fermer avec nom custom}}}$
+```c#
+//Fermer le panel
+panel.CloseButton("Exemple");
+```
 
 ${\color{Goldenrod}\normalsize{\textsf{Précédent}}}$
 ```c#
@@ -91,6 +96,16 @@ panel.CloseButtonWithAction("Ajouter", async () =>
 {
     return await MyFunction();
 });
+```
+
+${\color{Goldenrod}\normalsize{\textsf{SelectTab}}}$
+```c#
+panel.SelectTabButton();
+```
+
+${\color{Goldenrod}\normalsize{\textsf{SelectTab avec nom custom}}}$
+```c#
+panel.SelectTabButton("Exemple");
 ```
 
 ## Affichage

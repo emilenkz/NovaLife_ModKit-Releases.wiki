@@ -105,7 +105,7 @@ panel.SelectTabButton();
 
 ${\color{Goldenrod}\normalsize{\textsf{Sélectionner avec nom custom}}}$
 ```c#
-panel.SelectTabButton();
+panel.SelectTabButton("Exemple");
 ```
 
 ## Affichage

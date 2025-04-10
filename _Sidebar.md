@@ -93,10 +93,17 @@
   - [Récupérer les objets à proximité](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ProximityHelper#r%C3%A9cup%C3%A9rer-les-objets-%C3%A0-proximit%C3%A9)
   - [Savoir si un objet spécifique est à proximité](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/ProximityHelper#savoir-si-un-objet-sp%C3%A9cifique-est-%C3%A0-proximit%C3%A9)
 
-### ⚙️ OverrideHelper | NEW
+### ⚙️ OverrideHelper
   - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/OverrideHelper#introduction)
   - [Utilisation](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/OverrideHelper#utilisation-de-la-méthode-overridemethod)
   - [Conditions d'utilisation & précautions](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/OverrideHelper#conditions-dutilisation--précautions)
+
+### 🧾 JsonHelper
+  - [Introduction](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/JsonHelper#introduction)
+  - [Définir classe de données](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/JsonHelper#%EF%B8%8F-définir-une-classe-de-données-json)
+  - [Initialisation](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/JsonHelper#%EF%B8%8F-initialisation)
+  - [Manipulation des Données](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/JsonHelper#%EF%B8%8F-initialisation)
+
 
 ## 📦 Utilitaires
 - [Logger](https://github.com/Aarnow/NovaLife_ModKit-Releases/wiki/Logger)

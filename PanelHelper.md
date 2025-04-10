@@ -98,14 +98,14 @@ panel.CloseButtonWithAction("Ajouter", async () =>
 });
 ```
 
-${\color{Goldenrod}\normalsize{\textsf{SelectTab}}}$
+${\color{Goldenrod}\normalsize{\textsf{Sélectionner}}}$
 ```c#
 panel.SelectTabButton();
 ```
 
-${\color{Goldenrod}\normalsize{\textsf{SelectTab avec nom custom}}}$
+${\color{Goldenrod}\normalsize{\textsf{Sélectionner avec nom custom}}}$
 ```c#
-panel.SelectTabButton("Exemple");
+panel.SelectTabButton();
 ```
 
 ## Affichage

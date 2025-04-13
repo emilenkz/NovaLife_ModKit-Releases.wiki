@@ -1,4 +1,6 @@
 ## Getting Started
+AAMenu 
+
 Commencer par importer ${\color{LimeGreen}\normalsize{\textsf{AAMenu.Menu}}}$, vous en aurez besoin pour ajouter vos TabLines.  
 Ensuite, je vous recommande de créer une fonction dans laquelle vous y référencer toute vos insertions dans le menu de manière à ne pas surcharger votre fonction ${\color{NavyBlue}\normalsize{\textsf{OnPluginInit()}}}$;
 

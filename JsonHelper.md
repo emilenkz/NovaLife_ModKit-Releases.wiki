@@ -18,7 +18,7 @@ public class VotreClasse : JsonEntity<VotreClasse>
   -> Info : Vous pouvez définir des valeurs par défaut dans vos propriétés en les initialisant directement lors de leur déclaration
 ```c#
 public string Nom = "Test"; //De cette manière vous pourrez mettre une valeur par défaut à vos différentes propriétés.
-public string Chiffre = 100;
+public int Chiffre = 100;
 ```
 
 Voici un exemple à son globale :
